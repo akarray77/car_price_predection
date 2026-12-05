@@ -1,0 +1,1159 @@
+﻿listing_id,scraped_at_utc,region,color,condition,transmission,year,engine_size,brand,model,fiscal_power,body_type,fuel,price_tnd,mileage_km,vehicle_age,price_corrected
+6ad8d81aedf59475163dba39,2026-11-24T23:14:37.980050+00:00,nabeul,Noir,Avec kilométrage,Manuelle,2013.0,1.6L,Mercedes-Benz,Classe A,5.0,Compacte,Diesel,47500.0,280000.0,13.0,0
+6b049e8f28cf9f77de93b2bb,2026-11-24T23:14:46.176712+00:00,gabs,Noir,Avec kilométrage,Automatique,2020.0,1.9L,Mercedes-Benz,Classe GLC,12.0,Berline,Hybride essence,139000.0,123000.0,6.0,0
+6ab9115892f69e6be24c1b40,2026-11-24T23:14:55.942765+00:00,tunis,Gris,Avec kilométrage,Automatique,2021.0,1.6L,BMW,Serie 3,9.0,Berline,Essence,145000.0,70000.0,5.0,0
+6af6d23093934e16d5b2ac2b,2026-11-24T23:15:21.441778+00:00,tunis,Corail,Avec kilométrage,Manuelle,2018.0,<1.0L,Seat,Ibiza,4.0,Berline,Essence,36000.0,122000.0,8.0,0
+6ac808f1cdf7e8adb5f07fc1,2026-11-24T23:15:30.171431+00:00,tunis,Blanc,Avec kilométrage,Automatique,2012.0,3.0L,Porsche,Cayenne,15.0,4 x 4,Diesel,100000.0,,14.0,0
+6b0029cc856ce79226c0cfbd,2026-11-24T23:15:38.957346+00:00,tunis,Blanc,Avec kilométrage,Automatique,2024.0,2.0L,Kia,Sportage,10.0,4 x 4,Hybride essence,139000.0,50000.0,2.0,0
+6afeb0ca93934e16d5b63516,2026-11-24T23:15:46.262027+00:00,tunis,Noir,Avec kilométrage,Manuelle,2013.0,1.8L,Mercedes-Benz,Classe A,7.0,Berline,Essence,51500.0,120000.0,13.0,0
+6b06194a93934e16d5b94900,2026-11-24T23:15:52.132820+00:00,mdenine,Blanc,Avec kilométrage,Automatique,2023.0,2.5L,Mercedes-Benz,Classe GLC,12.0,Berline,Hybride essence,155000.0,135000.0,3.0,0
+6b04c62b28cf9f77de93c5dd,2026-11-24T23:15:58.529371+00:00,tunis,Gris,Nouveau,Automatique,2026.0,1.6L,Hyundai,Tucson,10.0,4 x 4,Essence,135000.0,13000.0,0.0,0
+6b061d5793934e16d5b94a1d,2026-11-24T23:41:11.331796+00:00,sfax,Rouge,Nouveau,Automatique,2025.0,1.5L,Geely,MK-GT,10.0,4 x 4,Essence,77000.0,,1.0,0
+6b060b5e28cf9f77de94582f,2026-11-24T23:42:13.532478+00:00,ariana,Noir,Avec kilométrage,Automatique,2023.0,2.0L,Audi,Q5,16.0,4 x 4,Hybride essence,128000.0,78000.0,3.0,0
+6b05fddb28cf9f77de9451eb,2026-11-24T23:42:45.532632+00:00,monastir,Blanc,Avec kilométrage,Manuelle,2020.0,1.6L,Hyundai,I 30,6.0,Berline,Diesel,67000.0,95000.0,6.0,0
+6b05fa4693934e16d5b93b9b,2026-11-24T23:43:24.261341+00:00,sfax,Blanc,Nouveau,Manuelle,2021.0,<1.0L,Seat,Ibiza,4.0,Autres,Essence,49500.0,16550.0,5.0,0
+6b05f89e28cf9f77de944f1f,2026-11-24T23:43:55.693665+00:00,siliana,Beige,Avec kilométrage,Manuelle,2008.0,1.2L,Renault,Clio,5.0,Compacte,Essence,25500.0,257000.0,18.0,0
+6b05f4ed28cf9f77de944cf1,2026-11-24T23:44:11.745656+00:00,bizerte,Gris,Avec kilométrage,Automatique,2023.0,1.2L,Suzuki,Swift,5.0,Berline,Essence,39500.0,80000.0,3.0,0
+6b05f4bb28cf9f77de944cc7,2026-11-24T23:44:20.382466+00:00,ariana,Noir,Avec kilométrage,Automatique,2023.0,1.2L,Hyundai,Grand i10,5.0,Berline,Essence,40500.0,86000.0,3.0,0
+6b05f2a028cf9f77de944b05,2026-11-24T23:44:27.265134+00:00,ariana,Blanc,Avec kilométrage,Manuelle,2022.0,<1.0L,Volkswagen,T-ROC,5.0,Autres,Essence,78000.0,66620.0,4.0,0
+6b05f20f28cf9f77de944a8e,2026-11-24T23:44:36.773587+00:00,sfax,Blanc,Nouveau,Automatique,2014.0,1.6L,Kia,Sportage,8.0,4 x 4,Essence,69000.0,,12.0,0
+6b05ed4793934e16d5b933b9,2026-11-24T23:44:59.203425+00:00,gafsa,Bleu,Nouveau,Manuelle,2015.0,1.6L,Ford,Mondeo,7.0,Berline,Essence,32500.0,172000.0,11.0,0
+6b05ebb928cf9f77de9446e1,2026-11-24T23:45:28.189333+00:00,sfax,Multicolore,Avec kilométrage,Manuelle,2022.0,1.2L,Hyundai,Grand i10,5.0,Compacte,Essence,37000.0,95000.0,4.0,0
+6b05da5393934e16d5b92998,2026-11-25T00:06:36.393023+00:00,gafsa,Noir,Avec kilométrage,Automatique,2023.0,1.4L,Kia,Rio,6.0,Berline,Essence,57000.0,88000.0,3.0,0
+6b05d83c93934e16d5b9285e,2026-11-25T00:06:52.367388+00:00,bizerte,Autre,Avec kilométrage,Manuelle,2009.0,1.6L,Peugeot,308,6.0,Berline,Diesel,25000.0,395000.0,17.0,0
+6b05d6b893934e16d5b92784,2026-11-25T00:07:07.740769+00:00,nabeul,Noir,Nouveau,Manuelle,2010.0,1.6L,Volkswagen,Golf 6,5.0,Compacte,Diesel,41700.0,243000.0,16.0,0
+6b05d52093934e16d5b92689,2026-11-25T00:07:24.895889+00:00,bizerte,Rouge,Avec kilométrage,Manuelle,2020.0,1.2L,Hyundai,I 20,5.0,Compacte,Essence,53000.0,50000.0,6.0,0
+6b05d27a93934e16d5b92559,2026-11-25T00:07:58.169267+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2010.0,1.4L,Ford,Mondeo,7.0,Berline,Essence,22800.0,250000.0,16.0,0
+6b05cf6528cf9f77de9437f2,2026-11-25T00:08:16.229403+00:00,tunis,Blanc,Avec kilométrage,Automatique,2017.0,1.4L,BMW,Serie 1,,Autres,Essence,55000.0,151000.0,9.0,0
+6b05cc5893934e16d5b92242,2026-11-25T00:08:33.173787+00:00,tunis,Jaune,Avec kilométrage,Manuelle,2008.0,2.2L,Renault,Trafic,6.0,Compacte,Diesel,11500.0,,18.0,0
+6b05c04393934e16d5b91aaa,2026-11-25T00:09:12.808979+00:00,tunis,Gris,Avec kilométrage,Manuelle,2020.0,<1.0L,Seat,Ibiza,4.0,Compacte,Essence,49500.0,112000.0,6.0,0
+6b05b79a28cf9f77de9429ee,2026-11-25T00:09:30.234343+00:00,gafsa,Noir,Inconnu,Automatique,,Inconnu,Haval,H6,,4 x 4,Essence,54000.0,91000.0,,0
+6b05b65c93934e16d5b91499,2026-11-25T00:09:35.967211+00:00,tunis,Blanc,Nouveau,Manuelle,2015.0,1.2L,Kia,Rio,5.0,Berline,Essence,37000.0,110000.0,11.0,0
+6b05b47293934e16d5b91330,2026-11-25T00:09:59.190445+00:00,gafsa,Noir,Nouveau,Manuelle,2010.0,2.0L,Renault,Grand Espace,9.0,Monospace,Diesel,35000.0,272000.0,16.0,0
+6b05b38c93934e16d5b91262,2026-11-25T00:10:04.891330+00:00,monastir,Gris,Inconnu,Manuelle,2010.0,1.2L,Ford,Fiesta,4.0,Inconnu,Essence,21000.0,183000.0,16.0,0
+6b05b32193934e16d5b91219,2026-11-25T00:10:10.604714+00:00,ariana,Noir,Avec kilométrage,Automatique,2013.0,1.6L,BMW,Serie 3 GT,7.0,Berline,Essence,45000.0,300000.0,13.0,0
+6b05b2bc28cf9f77de94261b,2026-11-25T00:10:16.452848+00:00,sfax,Argent,Nouveau,Manuelle,2006.0,<1.0L,Toyota,Yaris,4.0,Compacte,Essence,20000.0,190000.0,20.0,0
+6b05ae7293934e16d5b90e92,2026-11-25T00:10:33.964713+00:00,tunis,Noir,Avec kilométrage,Automatique,2021.0,1.5L,Haval,jolion,9.0,Autres,Essence,72000.0,111503.0,5.0,0
+6b05adf028cf9f77de9422e0,2026-11-25T00:10:39.563276+00:00,tunis,Gris,Avec kilométrage,Manuelle,2013.0,1.6L,Peugeot,Partner,7.0,Utilitaire,Diesel,14000.0,482946.0,13.0,0
+6b05ac6393934e16d5b90d49,2026-11-25T00:10:56.641951+00:00,tunis,Noir,Avec kilométrage,Manuelle,2013.0,1.4L,Peugeot,308,6.0,Berline,Essence,22000.0,283920.0,13.0,0
+6b05ac4928cf9f77de9421e3,2026-11-25T00:11:02.105594+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2023.0,1.2L,Opel,Antara,5.0,Berline,Essence,53000.0,61500.0,3.0,0
+6b05a63928cf9f77de941e45,2026-11-25T00:12:05.615329+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2013.0,1.2L,Seat,Ibiza,5.0,Inconnu,Essence,32000.0,135000.0,13.0,0
+6b05954a93934e16d5b8fff2,2026-11-25T01:09:31.468348+00:00,ariana,Noir,Avec kilométrage,Automatique,2014.0,1.6L,Mercedes-Benz,Classe A,7.0,Compacte,Essence,54000.0,95000.0,12.0,0
+6b05949993934e16d5b8ff7f,2026-11-25T01:09:37.016133+00:00,ariana,Gris,Avec kilométrage,Automatique,2021.0,1.2L,Toyota,C-HR,6.0,Compacte,Essence,83000.0,153000.0,5.0,0
+6b058f4328cf9f77de941107,2026-11-25T01:09:48.341103+00:00,tunis,Bleu,Avec kilométrage,Automatique,2017.0,1.6L,Mercedes-Benz,Classe C,8.0,Berline,Essence,78000.0,175000.0,9.0,0
+6b0589ec93934e16d5b8f8e9,2026-11-25T01:09:59.369338+00:00,tunis,Bleu,Avec kilométrage,Manuelle,1997.0,2.5L,Mitsubishi,Pajero Sport,10.0,4 x 4,Diesel,26500.0,350000.0,29.0,0
+6b0558ec93934e16d5b8da49,2026-11-25T01:10:11.245320+00:00,tunis,Noir,Avec kilométrage,Automatique,2021.0,1.9L,Chery,A3,5.0,Autres,Essence,43000.0,110000.0,5.0,0
+6b05865d28cf9f77de940c23,2026-11-25T01:10:16.765148+00:00,mdenine,Noir,Avec kilométrage,Automatique,,Inconnu,Audi,Q3,,Inconnu,Hybride,115000.0,132000.0,,0
+6b05849328cf9f77de940aeb,2026-11-25T01:10:28.110747+00:00,tunis,Bleu,Nouveau,Automatique,2023.0,1.6L,BMW,Serie 3 GT,10.0,Berline,Essence,137000.0,59000.0,3.0,0
+6b0580c693934e16d5b8f320,2026-11-25T01:10:38.997950+00:00,tunis,Autre,Avec kilométrage,Manuelle,1994.0,1.2L,Opel,Corsa,4.0,Compacte,Essence,8900.0,111111.0,32.0,0
+6b057fe893934e16d5b8f2a3,2026-11-25T01:10:44.672040+00:00,gabs,Bleu,Nouveau,Manuelle,2009.0,2.0L,Volkswagen,Passat,10.0,Inconnu,Diesel,49900.0,,17.0,0
+6b0576a428cf9f77de9402ad,2026-11-25T01:11:01.320019+00:00,sousse,Noir,Avec kilométrage,Manuelle,2012.0,1.2L,Peugeot,208,4.0,Compacte,Essence,15900.0,207000.0,14.0,0
+6b05744428cf9f77de94016e,2026-11-25T01:11:12.272967+00:00,ariana,Noir,Avec kilométrage,Manuelle,2024.0,1.2L,Citroen,C35,4.0,Compacte,Essence,37900.0,49000.0,2.0,0
+6b05731528cf9f77de94009f,2026-11-25T01:11:18.070920+00:00,sousse,Noir,Avec kilométrage,Manuelle,2011.0,1.4L,Fiat,Grande Punto,,Autres,Essence,24000.0,290000.0,15.0,0
+6b05720f93934e16d5b8eb23,2026-11-25T01:11:29.065944+00:00,tunis,Gris,Avec kilométrage,Manuelle,2017.0,1.2L,Seat,Leon,6.0,Compacte,Essence,46500.0,152000.0,9.0,0
+6b05708493934e16d5b8ea1b,2026-11-25T01:11:34.696324+00:00,ariana,Blanc,Nouveau,Manuelle,2019.0,<1.0L,Volkswagen,Polo,4.0,Compacte,Essence,46000.0,106000.0,7.0,0
+6b056fd293934e16d5b8e9ac,2026-11-25T01:11:40.114616+00:00,mdenine,Noir,Avec kilométrage,Manuelle,2013.0,2.5L,Mitsubishi,L200,10.0,4 x 4,Diesel,49500.0,,13.0,0
+6b056a6928cf9f77de93fae7,2026-11-25T01:11:56.407335+00:00,tunis,Noir,Avec kilométrage,Automatique,2019.0,1.5L,Haval,H6,9.0,Autres,Essence,62000.0,225000.0,7.0,0
+6b05692293934e16d5b8e522,2026-11-25T01:12:01.786963+00:00,sfax,Blanc,Avec kilométrage,Automatique,2010.0,1.8L,Mercedes-Benz,Classe C,9.0,Berline,Essence,47000.0,300000.0,16.0,0
+6b0567e028cf9f77de93f928,2026-11-25T01:12:07.169787+00:00,tunis,Autre,Avec kilométrage,Manuelle,2019.0,1.2L,Renault,Clio,4.0,Autres,Essence,38000.0,70000.0,7.0,0
+6b0566a493934e16d5b8e396,2026-11-25T01:12:25.831844+00:00,monastir,Bleu,Avec kilométrage,Manuelle,2023.0,<1.0L,Suzuki,Celerio,4.0,Compacte,Essence,34500.0,55700.0,3.0,0
+6b055f8d28cf9f77de93f417,2026-11-25T01:12:58.925125+00:00,ariana,Marron,Nouveau,Manuelle,2024.0,<1.0L,Hyundai,I 10,4.0,Compacte,Essence,43900.0,30000.0,2.0,0
+6b055de528cf9f77de93f2f1,2026-11-25T01:13:04.379876+00:00,tunis,Argent,Nouveau,Automatique,2012.0,1.2L,Ford,Fiesta,5.0,Compacte,Essence,24800.0,,14.0,0
+6b055ddd93934e16d5b8ddc7,2026-11-25T01:13:09.813581+00:00,tunis,Noir,Nouveau,Automatique,2009.0,1.6L,Hyundai,Ix 35,7.0,4 x 4,Diesel,45800.0,,17.0,0
+6b055da728cf9f77de93f2c1,2026-11-25T11:47:33.667791+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2013.0,1.2L,Fiat,Grande Punto,4.0,Compacte,Essence,24890.0,236000.0,13.0,0
+6b055d3428cf9f77de93f26c,2026-11-25T11:47:39.375965+00:00,tunis,Marron,Avec kilométrage,Manuelle,2010.0,1.6L,Citroen,C5,6.0,Compacte,Diesel,25000.0,290000.0,16.0,0
+6b055c4d93934e16d5b8dc93,2026-11-25T11:47:55.191879+00:00,tunis,Gris,Avec kilométrage,Automatique,2021.0,1.5L,mini,Country Man,6.0,4 x 4,Hybride essence,108000.0,57800.0,5.0,0
+6b0557c828cf9f77de93ee51,2026-11-25T11:48:24.850910+00:00,ariana,Noir,Nouveau,Manuelle,2015.0,1.5L,Renault,Clio,4.0,Monospace,Diesel,38000.0,160000.0,11.0,0
+6b05554c28cf9f77de93ecb4,2026-11-25T11:48:55.276386+00:00,ariana,Gris,Avec kilométrage,Manuelle,2011.0,1.2L,Seat,Ibiza,5.0,Compacte,Essence,28497.0,215000.0,15.0,0
+6b0553ed93934e16d5b8d696,2026-11-25T11:49:08.957291+00:00,ariana,Marron,Nouveau,Automatique,2021.0,1.6L,Suzuki,Carry,6.0,Berline,Essence,39499.0,,5.0,0
+6b05525828cf9f77de93ead0,2026-11-25T11:49:14.473981+00:00,ariana,Blanc,Avec kilométrage,Manuelle,2011.0,1.6L,Nissan,Qashqai,6.0,Autres,Diesel,38500.0,400000.0,15.0,0
+6b05522093934e16d5b8d58f,2026-11-25T11:49:19.745480+00:00,sousse,Gris,Nouveau,Automatique,2025.0,1.3L,Mercedes-Benz,Classe E,9.0,Compacte,Essence,150000.0,30000.0,1.0,0
+6b054f0b93934e16d5b8d3c6,2026-11-25T11:49:30.374979+00:00,monastir,Vert,Avec kilométrage,Manuelle,1998.0,1.8L,Ford,Mondeo,5.0,Compacte,Diesel,12000.0,250000.0,28.0,0
+6b054ada28cf9f77de93e68b,2026-11-25T11:50:03.948815+00:00,tunis,Noir,Avec kilométrage,Manuelle,2008.0,1.2L,Chevrolet,Aveo,6.0,Berline,Essence,14700.0,200000.0,18.0,0
+6b0548c393934e16d5b8d02c,2026-11-25T11:50:14.642724+00:00,ben-arous,Gris,Nouveau,Manuelle,2021.0,2.0L,Volkswagen,Caddy,7.0,Utilitaire,Diesel,55800.0,,5.0,0
+6b0548c228cf9f77de93e54e,2026-11-25T11:50:21.256015+00:00,ariana,Noir,Avec kilométrage,Automatique,2008.0,2.0L,Mercedes-Benz,Classe E,10.0,Berline,Diesel,47000.0,195000.0,18.0,0
+6b0548ac93934e16d5b8d022,2026-11-25T11:50:26.888049+00:00,tunis,Rouge,Nouveau,Manuelle,2021.0,<1.0L,Hyundai,Grand i10,4.0,Compacte,Essence,40500.0,,5.0,0
+6b05488493934e16d5b8d009,2026-11-25T11:50:32.269609+00:00,sousse,Gris,Avec kilométrage,Manuelle,2023.0,<1.0L,Kia,Picanto,4.0,Berline,Essence,38700.0,,3.0,0
+6b05452293934e16d5b8ce49,2026-11-25T11:50:37.528874+00:00,tunis,Noir,Avec kilométrage,Manuelle,2015.0,1.2L,Seat,Leon,6.0,Compacte,Essence,38700.0,,11.0,0
+6b05421693934e16d5b8cd02,2026-11-25T11:50:56.559132+00:00,ariana,Noir,Avec kilométrage,Manuelle,2012.0,1.2L,Fiat,Panda,4.0,Autres,Essence,12345.0,160000.0,14.0,0
+6b0473c728cf9f77de939a2a,2026-11-25T11:51:01.966723+00:00,tunis,Gris,Avec kilométrage,Automatique,2023.0,1.8L,Toyota,Corolla,5.0,4 x 4,Hybride essence,126500.0,138700.0,3.0,0
+6b053b1028cf9f77de93dea3,2026-11-25T11:51:12.607853+00:00,sousse,Beige,Avec kilométrage,Manuelle,2018.0,<1.0L,Ford,Fiesta,5.0,Compacte,Essence,36500.0,89000.0,8.0,0
+6b05356993934e16d5b8c70c,2026-11-25T12:02:51.193743+00:00,ben-arous,Gris,Nouveau,Manuelle,2024.0,1.2L,Peugeot,208,4.0,Berline,Essence,39000.0,45090.0,2.0,0
+6b03e5aa28cf9f77de934196,2026-11-25T12:02:57.212530+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2011.0,1.6L,Nissan,Qashqai,6.0,Inconnu,Diesel,37500.0,374000.0,15.0,0
+6b04dab928cf9f77de93cad4,2026-11-25T12:03:19.819152+00:00,monastir,Noir,Inconnu,Manuelle,2005.0,2.0L,Volkswagen,Passat,8.0,Inconnu,Diesel,34000.0,380000.0,21.0,0
+6b04d1a693934e16d5b8b41d,2026-11-25T12:03:41.595754+00:00,tunis,Blanc,Nouveau,Automatique,2024.0,Inconnu,Autres,Autres,,Autres,Essence,79000.0,45000.0,2.0,0
+6b04c5cb93934e16d5b8b0eb,2026-11-25T12:03:46.871843+00:00,tunis,Argent,RS,Automatique,2015.0,1.6L,Hyundai,Creta,7.0,Autres,Essence,70000.0,214000.0,11.0,0
+6b04c15928cf9f77de93c490,2026-11-25T12:03:52.219448+00:00,sfax,Gris,Avec kilométrage,Manuelle,2011.0,1.5L,Renault,Megane,6.0,Compacte,Diesel,33000.0,380000.0,15.0,0
+6b04b7be28cf9f77de93c0eb,2026-11-25T12:04:11.334016+00:00,sfax,Blanc,Nouveau,Manuelle,2024.0,2.0L,Volkswagen,Crafter,7.0,Utilitaire,Diesel,86000.0,83500.0,2.0,0
+6b04b41293934e16d5b8a994,2026-11-25T12:04:22.011773+00:00,tunis,Noir,Avec kilométrage,Automatique,2016.0,1.5L,BMW,X1,,Autres,Essence,67000.0,143000.0,10.0,0
+6b04b12528cf9f77de93bd46,2026-11-25T12:04:32.461117+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2012.0,1.4L,Peugeot,Peugeot.207,5.0,Compacte,Essence,25500.0,240000.0,14.0,0
+6b04a67c28cf9f77de93b728,2026-11-25T12:04:45.953072+00:00,ariana,Gris,Avec kilométrage,Manuelle,2011.0,1.4L,Peugeot,207,6.0,Berline,Essence,22500.0,195000.0,15.0,0
+6b04a45f28cf9f77de93b5f9,2026-11-25T12:05:01.019394+00:00,mahdia,Blanc,Non dédouanné,Automatique,2025.0,2.5L,Toyota,RAV 4,,Monospace,Hybride essence,150000.0,,1.0,0
+6b01cf0628cf9f77de927eac,2026-11-25T12:05:06.321003+00:00,la-manouba,Jaune,Avec kilométrage,Manuelle,2013.0,1.6L,Seat,Ibiza,6.0,Berline,Diesel,21000.0,,13.0,0
+6b04989428cf9f77de93af0f,2026-11-25T12:05:25.134597+00:00,nabeul,Beige,Avec kilométrage,Manuelle,2011.0,1.6L,Volkswagen,Passat,5.0,Berline,Diesel,46000.0,,15.0,0
+6b04948d93934e16d5b896d5,2026-11-25T12:06:13.919051+00:00,sousse,Noir,Nouveau,Manuelle,2013.0,2.2L,Mercedes-Benz,Classe C,6.0,Berline,Diesel,49000.0,159000.0,13.0,0
+6b0492d193934e16d5b8959c,2026-11-25T12:06:35.801305+00:00,nabeul,Bleu,Avec kilométrage,Automatique,2023.0,1.4L,Autres,Autres,8.0,Berline,Hybride essence,89500.0,128000.0,3.0,0
+6b04903793934e16d5b893ee,2026-11-25T12:07:17.285743+00:00,tunis,Gris,Nouveau,Automatique,2009.0,1.2L,Renault,Clio,5.0,Compacte,Essence,27500.0,286000.0,17.0,0
+6b0489b393934e16d5b89047,2026-11-25T12:08:05.888902+00:00,gafsa,Marron,Avec kilométrage,Manuelle,2019.0,1.4L,Volkswagen,Polo,5.0,Berline,Essence,42000.0,120435.0,7.0,0
+6b04826293934e16d5b88bc6,2026-11-25T12:08:48.938034+00:00,tunis,Noir,Nouveau,Automatique,2020.0,1.6L,Kia,Sportage,11.0,4 x 4,Essence,79000.0,122000.0,6.0,0
+6b0481f293934e16d5b88b86,2026-11-25T12:09:11.439694+00:00,tunis,Gris,Avec kilométrage,Manuelle,2014.0,1.5L,Renault,Fluence,6.0,Berline,Diesel,33000.0,396000.0,12.0,0
+6b047eb293934e16d5b889db,2026-11-25T12:20:17.131612+00:00,kasserine,Gris,Avec kilométrage,Manuelle,2009.0,1.9L,Volkswagen,Passat,6.0,Berline,Diesel,28000.0,,17.0,0
+6b047e6493934e16d5b889b4,2026-11-25T12:20:22.587708+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2008.0,1.4L,Peugeot,206+,5.0,Compacte,Essence,21800.0,147000.0,18.0,0
+6b04785528cf9f77de939c69,2026-11-25T12:20:42.832558+00:00,ben-arous,Bleu,Avec kilométrage,Manuelle,2012.0,Inconnu,Kia,Rio,5.0,Inconnu,Essence,28000.0,160000.0,14.0,0
+6b0470c793934e16d5b88384,2026-11-25T12:21:04.304292+00:00,tunis,Noir,Avec kilométrage,Automatique,2022.0,1.5L,BMW,X1,6.0,4 x 4,Hybride essence,95000.0,179000.0,4.0,0
+6b046f3993934e16d5b882c1,2026-11-25T12:21:09.718932+00:00,tunis,Gris,Avec kilométrage,Automatique,2005.0,2.5L,Volkswagen,Touareg,,4 x 4,Diesel,33500.0,315000.0,21.0,0
+6b046f0893934e16d5b882a6,2026-11-25T12:21:15.064156+00:00,jendouba,Blanc,Avec kilométrage,Manuelle,2006.0,1.5L,Mazda,E2000,9.0,Autres,Diesel,13000.0,44000.0,20.0,0
+6b04697d28cf9f77de939539,2026-11-25T12:21:47.461294+00:00,tunis,Noir,Avec kilométrage,Manuelle,2022.0,1.2L,Kia,Picanto,5.0,Inconnu,Essence,36500.0,88000.0,4.0,0
+6b0468e493934e16d5b87f86,2026-11-25T12:21:52.746930+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2019.0,1.2L,Hyundai,I 20,5.0,Autres,Essence,35500.0,,7.0,0
+6b04681e28cf9f77de9394b3,2026-11-25T12:21:57.987639+00:00,ariana,Noir,Nouveau,Manuelle,2024.0,>4.0L,Kia,Carens,,Autres,Essence,65000.0,0.0,2.0,0
+6b0465f328cf9f77de9393d1,2026-11-25T12:22:11.713052+00:00,tunis,Noir,Nouveau,Automatique,2019.0,2.0L,Land Rover,Range Rover Sport,19.0,4 x 4,Hybride essence,155000.0,115000.0,7.0,0
+6b0460d928cf9f77de93914a,2026-11-25T12:22:25.263982+00:00,la-manouba,Noir,Avec kilométrage,Manuelle,2003.0,1.4L,Peugeot,307,7.0,Utilitaire,Essence,21500.0,25000.0,23.0,0
+6b045f4628cf9f77de93905d,2026-11-25T12:22:30.590335+00:00,mdenine,Blanc,Avec kilométrage,Manuelle,2007.0,1.6L,Citroen,Berlingo,6.0,Cabriolet,Diesel,23000.0,220000.0,19.0,0
+6b04546593934e16d5b8749b,2026-11-25T12:23:05.244901+00:00,tunis,Noir,Avec kilométrage,Manuelle,2002.0,1.6L,Citroen,Xsara,6.0,Compacte,Diesel,7600.0,180000.0,24.0,0
+6b044f7193934e16d5b87150,2026-11-25T12:23:24.338647+00:00,kasserine,Blanc,Nouveau,Manuelle,2015.0,2.5L,Isuzu,Isuzu.D-MAX,,Autres,Diesel,123456.0,248000.0,11.0,0
+6b044b5193934e16d5b86f06,2026-11-25T12:23:30.028615+00:00,sfax,Bleu,Nouveau,Manuelle,2023.0,1.2L,Kia,Rio,5.0,Berline,Essence,45000.0,91000.0,3.0,0
+6b044a9e93934e16d5b86eab,2026-11-25T12:23:43.653672+00:00,ariana,Blanc,Avec kilométrage,Manuelle,2017.0,1.2L,Citroen,C3,4.0,Compacte,Essence,33000.0,138000.0,9.0,0
+6b04447028cf9f77de93805d,2026-11-25T12:23:59.576964+00:00,tunis,Gris,Avec kilométrage,Manuelle,2011.0,1.4L,Volkswagen,Golf 6,5.0,Compacte,Essence,45000.0,111000.0,15.0,0
+6b04416d93934e16d5b8685c,2026-11-25T12:24:06.016058+00:00,tunis,Noir,Avec kilométrage,Automatique,2016.0,1.4L,Audi,A4,8.0,Berline,Essence,54000.0,190000.0,10.0,0
+6b04390693934e16d5b86200,2026-11-25T12:24:38.577064+00:00,ariana,Vert,Avec kilométrage,Automatique,2024.0,1.2L,Hyundai,I 10,4.0,Autres,Essence,42000.0,65000.0,2.0,0
+6b04364493934e16d5b85ff4,2026-11-25T12:25:00.605349+00:00,la-manouba,Noir,Nouveau,Automatique,2021.0,<1.0L,Chery,QQ,4.0,Compacte,Essence,24900.0,87000.0,5.0,0
+6b04361793934e16d5b85fd6,2026-11-25T12:25:05.882959+00:00,nabeul,Blanc,Avec kilométrage,Manuelle,2011.0,1.3L,Peugeot,Bipper,4.0,Utilitaire,Diesel,30000.0,145000.0,15.0,0
+6b0432e328cf9f77de9372c2,2026-11-25T12:25:11.196028+00:00,sousse,Gris,Avec kilométrage,Manuelle,2017.0,<1.0L,Volkswagen,Polo,4.0,Compacte,Essence,38500.0,300000.0,9.0,0
+6b042fbb28cf9f77de936fe4,2026-11-25T12:25:35.414663+00:00,monastir,Noir,Avec kilométrage,Automatique,2020.0,2.5L,Toyota,RAV 4,9.0,Berline,Hybride essence,100000.0,136000.0,6.0,0
+6b04276028cf9f77de936a65,2026-11-25T12:26:47.350420+00:00,monastir,Marron,Nouveau,Automatique,2018.0,>4.0L,Toyota,C-HR,1.0,Autres,Essence,68000.0,150000.0,8.0,0
+6b04248a28cf9f77de9368b5,2026-11-25T12:36:43.007308+00:00,tunis,Noir,Avec kilométrage,Manuelle,2016.0,1.6L,Peugeot,Tepee,7.0,Autres,Essence,42000.0,,10.0,0
+6b04248293934e16d5b8538e,2026-11-25T12:36:48.549718+00:00,tunis,Gris,Nouveau,Manuelle,2022.0,<1.0L,Suzuki,Celerio,4.0,Compacte,Essence,35500.0,85000.0,4.0,0
+6b04239493934e16d5b852e3,2026-11-25T12:36:54.251065+00:00,tunis,Blanc,Nouveau,Manuelle,2010.0,1.1L,Kia,Picanto,4.0,Compacte,Essence,24000.0,274000.0,16.0,0
+6b041fb128cf9f77de936518,2026-11-25T12:37:30.223284+00:00,sfax,Noir,Avec kilométrage,Manuelle,2008.0,1.2L,Opel,Astra,15.0,Berline,Essence,26000.0,236000.0,18.0,0
+6b041b8493934e16d5b84cef,2026-11-25T12:37:51.976036+00:00,la-manouba,Blanc,Nouveau,Automatique,2018.0,3.5L,Mercedes-Benz,Classe GLC,10.0,Autres,Hybride essence,135000.0,125000.0,8.0,0
+6b04192b28cf9f77de93608d,2026-11-25T12:38:07.771749+00:00,ariana,Noir,Avec kilométrage,Automatique,2023.0,2.5L,Toyota,RAV 4,9.0,4 x 4,Hybride essence,133900.0,49000.0,3.0,0
+6b0414f893934e16d5b847a4,2026-11-25T12:39:00.258772+00:00,tunis,Gris,Avec kilométrage,Manuelle,2020.0,1.2L,Citroen,C3,4.0,Autres,Essence,30500.0,90000.0,6.0,0
+6b040f9e28cf9f77de93596d,2026-11-25T12:39:05.503641+00:00,tunis,Gris,Nouveau,Manuelle,2002.0,1.1L,Peugeot,206,4.0,Berline,Essence,25000.0,362191.0,24.0,0
+6b04090393934e16d5b83edc,2026-11-25T12:39:24.351897+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,,1.2L,Peugeot,206+,4.0,Berline,Diesel,20000.0,,,0
+6b04052b93934e16d5b83c60,2026-11-25T12:39:34.972909+00:00,ariana,Blanc,Inconnu,Manuelle,2012.0,1.6L,Nissan,Juke,7.0,4 x 4,Essence,32000.0,242000.0,14.0,0
+6b04012593934e16d5b83a23,2026-11-25T12:39:48.780919+00:00,nabeul,Inconnu,Inconnu,Manuelle,,Inconnu,Citroen,Berlingo,,Inconnu,Inconnu,32500.0,,,0
+6b03fcf128cf9f77de934c8a,2026-11-25T12:39:59.304862+00:00,ariana,Noir,Nouveau,Automatique,2023.0,1.2L,Chery,Tiggo,6.0,Berline,Essence,41000.0,160000.0,3.0,0
+6b03fab928cf9f77de934b35,2026-11-25T12:40:15.101239+00:00,ariana,Rouge,Nouveau,Automatique,2023.0,1.2L,Chery,Tiggo,6.0,Autres,Essence,47000.0,144000.0,3.0,0
+6b03f66228cf9f77de934905,2026-11-25T12:40:29.305701+00:00,tunis,Gris,Avec kilométrage,Automatique,2023.0,1.2L,Chery,Tiggo,6.0,Inconnu,Essence,57500.0,41000.0,3.0,0
+6b03f5c928cf9f77de934891,2026-11-25T12:40:34.583119+00:00,bizerte,Gris,Avec kilométrage,Manuelle,2014.0,1.3L,Toyota,Avensis,6.0,Monospace,Essence,29500.0,295000.0,12.0,0
+6b03f2e493934e16d5b831a8,2026-11-25T12:40:50.353886+00:00,nabeul,Gris,Avec kilométrage,Manuelle,2003.0,1.5L,Renault,Megane,5.0,Berline,Diesel,15000.0,,23.0,0
+6b03f16893934e16d5b830e7,2026-11-25T12:40:55.857142+00:00,tunis,Gris,Nouveau,Manuelle,2022.0,1.4L,Citroen,C3,5.0,Compacte,Diesel,50000.0,72000.0,4.0,0
+6b037aee93934e16d5b81824,2026-11-25T12:42:04.466830+00:00,nabeul,Gris,Avec kilométrage,Manuelle,2008.0,1.9L,Volkswagen,Golf 5,6.0,Compacte,Diesel,29500.0,230000.0,18.0,0
+6b03599128cf9f77de932045,2026-11-25T12:42:18.125397+00:00,mdenine,Noir,Avec kilométrage,Automatique,2004.0,1.2L,Renault,Clio,5.0,Berline,Essence,15750.0,392000.0,22.0,0
+6b03588828cf9f77de931efb,2026-11-25T12:42:23.386441+00:00,ariana,Inconnu,Inconnu,Manuelle,2010.0,1.5L,Renault,Megane,,Inconnu,Diesel,25000.0,,16.0,0
+6b03577528cf9f77de931e57,2026-11-25T12:42:28.663141+00:00,ariana,Doré,Nouveau,Manuelle,,1.4L,Volkswagen,Polo,5.0,Berline,Essence,39000.0,192000.0,,0
+6b03575c93934e16d5b80889,2026-11-25T12:42:33.936465+00:00,monastir,Noir,Avec kilométrage,Automatique,,2.0L,BMW,Serie 3 GT,10.0,Berline,Essence,53000.0,191000.0,,0
+6b0355a128cf9f77de931d85,2026-11-25T12:42:47.581265+00:00,mahdia,Gris,Avec kilométrage,Manuelle,,1.1L,Fiat,Palio,4.0,Utilitaire,Essence,10500.0,200000.0,,0
+6b034b7f93934e16d5b80207,2026-11-25T12:43:23.747214+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2015.0,1.6L,Volkswagen,Caddy,5.0,Autres,Diesel,28000.0,400000.0,11.0,0
+6b0343de28cf9f77de93135f,2026-11-25T12:43:39.725805+00:00,sfax,Rouge,Avec kilométrage,Manuelle,1992.0,1.4L,Opel,Kadett,5.0,Berline,Essence,6500.0,133000.0,34.0,0
+6b0339f428cf9f77de930d51,2026-11-25T12:44:01.050280+00:00,monastir,Noir,Nouveau,Manuelle,2022.0,1.2L,Hyundai,Grand i10,5.0,Berline,Essence,44800.0,60000.0,4.0,0
+6b032d1c93934e16d5b7ef2e,2026-11-25T12:44:11.765705+00:00,tunis,Jaune,Nouveau,Manuelle,2008.0,1.9L,Volkswagen,Polo,4.0,Autres,Diesel,16500.0,,18.0,0
+6b032bb028cf9f77de930501,2026-11-25T12:44:17.045904+00:00,ben-arous,Noir,Nouveau,Manuelle,2012.0,1.1L,Peugeot,206+,4.0,Berline,Essence,22500.0,230000.0,14.0,0
+6b032b8c93934e16d5b7ee3c,2026-11-25T12:44:22.359515+00:00,ben-arous,Gris,Avec kilométrage,Automatique,2023.0,1.5L,Honda,City,6.0,Berline,Essence,67000.0,13000.0,3.0,0
+6b032a9528cf9f77de930457,2026-11-25T12:44:32.872202+00:00,mahdia,Noir,Avec kilométrage,Manuelle,2010.0,1.6L,Volkswagen,Passat,5.0,Berline,Diesel,37000.0,,16.0,0
+6b03277393934e16d5b7ec28,2026-11-25T12:44:43.426942+00:00,sfax,Blanc,Nouveau,Manuelle,2021.0,1.5L,Geely,GK-GS,6.0,Berline,Essence,33500.0,94000.0,5.0,0
+6b0326d728cf9f77de93028c,2026-11-25T12:44:54.151214+00:00,tunis,Bleu,Non dédouanné,Manuelle,,>4.0L,Opel,Corsa,,Autres,Diesel,13000.0,,,0
+6b0326ba93934e16d5b7ebd3,2026-11-25T12:44:59.509504+00:00,nabeul,Gris,Avec kilométrage,Manuelle,2022.0,<1.0L,Hyundai,I 10,4.0,Compacte,Essence,38500.0,73000.0,4.0,0
+6b031e2793934e16d5b7e71f,2026-11-25T12:45:10.169342+00:00,sousse,Blanc,Avec kilométrage,Manuelle,2018.0,1.6L,Peugeot,Expert,5.0,Utilitaire,Diesel,62000.0,145000.0,8.0,0
+6b031e0e93934e16d5b7e70d,2026-11-25T12:45:15.467590+00:00,gafsa,Camel,Avec kilométrage,Manuelle,2006.0,1.6L,Peugeot,407 SW,6.0,Berline,Diesel,19500.0,,20.0,0
+6b03190893934e16d5b7e408,2026-11-25T12:45:42.783385+00:00,mdenine,Noir,Avec kilométrage,Automatique,2015.0,3.0L,Jeep,Grand Cherokee,16.0,4 x 4,Diesel,95000.0,215000.0,11.0,0
+6b03083293934e16d5b7da47,2026-11-25T12:46:30.278191+00:00,tunis,Gris,Inconnu,Automatique,2022.0,2.0L,Mercedes-Benz,Classe GLC,12.0,4 x 4,Hybride essence,129000.0,103000.0,4.0,0
+6b03080793934e16d5b7da30,2026-11-25T12:46:35.568714+00:00,monastir,Bleu,Avec kilométrage,Manuelle,2009.0,1.9L,Volkswagen,Passat,6.0,Berline,Diesel,31500.0,191000.0,17.0,0
+6b03015328cf9f77de92edf9,2026-11-25T12:46:41.058142+00:00,bja,Noir,Avec kilométrage,Automatique,2009.0,2.2L,Mercedes-Benz,Classe C,10.0,Berline,Diesel,47000.0,226000.0,17.0,0
+6b02f72f93934e16d5b7d07e,2026-11-25T12:46:51.649985+00:00,tunis,Gris,Avec kilométrage,Manuelle,2010.0,1.8L,Audi,A4,9.0,Berline,Essence,28800.0,180000.0,16.0,0
+6b02f4cc93934e16d5b7cf39,2026-11-25T12:46:56.978333+00:00,ariana,Noir,Avec kilométrage,Automatique,2014.0,1.6L,mini,Cooper,7.0,Autres,Essence,38000.0,190000.0,12.0,0
+6b02f34628cf9f77de92e642,2026-11-25T12:47:02.257064+00:00,sousse,Noir,Avec kilométrage,Manuelle,2021.0,1.1L,Chery,QQ,4.0,Inconnu,Essence,22700.0,115000.0,5.0,0
+6b02ed3c28cf9f77de92e3c2,2026-11-25T12:48:45.995274+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2005.0,1.5L,Renault,Clio,4.0,Compacte,Diesel,14500.0,,21.0,0
+6b02eb6093934e16d5b7cb29,2026-11-25T12:48:57.304011+00:00,ariana,Noir,Avec kilométrage,Automatique,2014.0,1.6L,Mercedes-Benz,Classe C,8.0,Berline,Essence,66000.0,348000.0,12.0,0
+6b02e8f328cf9f77de92e19e,2026-11-25T12:49:03.348705+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2022.0,<1.0L,Nissan,Micra,5.0,Compacte,Essence,34500.0,35000.0,4.0,0
+6b02e42893934e16d5b7c7e6,2026-11-25T12:49:08.828974+00:00,ariana,Rouge,Avec kilométrage,Manuelle,2020.0,<1.0L,Chery,QQ6,4.0,Autres,Essence,12345.0,31159.0,6.0,0
+6b02da8928cf9f77de92db2d,2026-11-25T12:49:45.176624+00:00,la-manouba,Blanc,Avec kilométrage,Manuelle,,1.6L,Peugeot,308,5.0,Autres,Diesel,7500.0,,,0
+6b02d98d93934e16d5b7c2d6,2026-11-25T12:49:50.460604+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2001.0,1.9L,Volkswagen,Golf 4,7.0,Utilitaire,Diesel,25000.0,,25.0,0
+6b02d59893934e16d5b7c0b3,2026-11-25T12:50:00.967895+00:00,tunis,Gris,Avec kilométrage,Manuelle,2007.0,1.2L,Volkswagen,Polo,4.0,Compacte,Essence,23800.0,161000.0,19.0,0
+6b02d55928cf9f77de92d88e,2026-11-25T12:50:14.978269+00:00,sfax,Gris,Avec kilométrage,Manuelle,2024.0,1.2L,Citroen,C3,4.0,Compacte,Essence,40000.0,42000.0,2.0,0
+6b02cf9b93934e16d5b7bde6,2026-11-25T12:50:28.645689+00:00,sfax,Noir,Avec kilométrage,Automatique,2025.0,2.0L,Volkswagen,Tiguan,9.0,Berline,Hybride essence,168000.0,48000.0,1.0,0
+6b02cae393934e16d5b7bbb9,2026-11-25T12:50:42.317527+00:00,tunis,Noir,Avec kilométrage,Manuelle,2024.0,1.6L,MG,ZS,7.0,Berline,Essence,69980.0,21000.0,2.0,0
+6b02ca1e28cf9f77de92d359,2026-11-25T12:50:47.601578+00:00,ariana,Blanc,Avec kilométrage,Automatique,2014.0,1.6L,BMW,Serie 1,,Berline,Essence,52000.0,125000.0,12.0,0
+6b02c18c28cf9f77de92cf46,2026-11-25T12:51:15.836670+00:00,tunis,Rouge,Avec kilométrage,Automatique,2021.0,Inconnu,Hyundai,Creta,7.0,Autres,Essence,60000.0,165000.0,5.0,0
+6b02be9493934e16d5b7b5cd,2026-11-25T12:51:21.061865+00:00,sousse,Noir,Avec kilométrage,Automatique,2019.0,1.2L,Volkswagen,Polo,4.0,Compacte,Essence,39500.0,,7.0,0
+6b02bad728cf9f77de92cbf9,2026-11-25T12:51:48.873154+00:00,ariana,Bleu,Avec kilométrage,Automatique,2012.0,1.5L,mini,Country Man,7.0,4 x 4,Essence,46000.0,235000.0,14.0,0
+6b02b6b593934e16d5b7b1dc,2026-11-25T12:52:04.607574+00:00,ariana,Gris,Avec kilométrage,Manuelle,2007.0,1.2L,Ford,Fiesta,5.0,Compacte,Essence,22000.0,250000.0,19.0,0
+6b02b2e428cf9f77de92c810,2026-11-25T12:52:32.732788+00:00,sousse,Gris,Avec kilométrage,Manuelle,2024.0,<1.0L,Dacia,Sandero,5.0,Berline,Essence,50000.0,40096.0,2.0,0
+6b02b03393934e16d5b7aead,2026-11-25T12:53:00.336372+00:00,tataouine,Gris,Avec kilométrage,Manuelle,2004.0,Inconnu,Mercedes-Benz,Vito,7.0,Autres,Diesel,18500.0,,22.0,0
+6b02acdd28cf9f77de92c5a3,2026-11-25T12:53:11.043253+00:00,tunis,Noir,Inconnu,Inconnu,2019.0,<1.0L,Seat,Ibiza,4.0,Compacte,Essence,42500.0,94000.0,7.0,0
+6b02a53c93934e16d5b7aad0,2026-11-25T12:53:46.365644+00:00,sfax,Noir,Avec kilométrage,Manuelle,2014.0,1.8L,Audi,A3,10.0,Berline,Essence,59000.0,142200.0,12.0,0
+6b029eb593934e16d5b7a878,2026-11-25T12:54:29.806773+00:00,sfax,Gris,Avec kilométrage,Manuelle,2001.0,1.2L,Renault,Clio,4.0,Compacte,Essence,19500.0,238000.0,25.0,0
+6b029a5393934e16d5b7a727,2026-11-25T12:54:35.138052+00:00,tataouine,Blanc,Avec kilométrage,Manuelle,1962.0,<1.0L,Peugeot,404,9.0,Monospace,Essence,9000.0,,64.0,0
+6b02919828cf9f77de92bd28,2026-11-25T12:55:02.109589+00:00,tunis,Noir,Avec kilométrage,Automatique,2016.0,2.5L,Mercedes-Benz,Classe C Coupe,11.0,Autres,Diesel,100000.0,174000.0,10.0,0
+6b02173793934e16d5b78af6,2026-11-25T12:55:23.843674+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2019.0,1.2L,Mahindra,Hover,5.0,Berline,Essence,30000.0,127000.0,7.0,0
+6b0215a428cf9f77de92a1ea,2026-11-25T12:55:29.294135+00:00,tunis,Gris,Avec kilométrage,Manuelle,2005.0,Inconnu,Ford,Fiesta,5.0,Compacte,Essence,16500.0,270000.0,21.0,0
+6b0207ea93934e16d5b78363,2026-11-25T12:55:39.823835+00:00,ariana,Gris,Avec kilométrage,Manuelle,2017.0,<1.0L,Ford,Focus,6.0,Compacte,Essence,38000.0,110000.0,9.0,0
+6b02029f28cf9f77de92979e,2026-11-25T12:55:45.064778+00:00,nabeul,Marron,Avec kilométrage,Automatique,2017.0,1.2L,Nissan,Qashqai,7.0,4 x 4,Essence,54300.0,117000.0,9.0,0
+6b02009693934e16d5b77f08,2026-11-25T12:55:50.280147+00:00,monastir,Bleu,Avec kilométrage,Manuelle,1997.0,1.2L,Renault,Clio,4.0,Autres,Essence,11500.0,300000.0,29.0,0
+6b01faea28cf9f77de9293fa,2026-11-25T12:56:00.842419+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2021.0,<1.0L,Renault,Clio,4.0,Compacte,Essence,40000.0,100000.0,5.0,0
+6b01df4c93934e16d5b76e5b,2026-11-25T12:57:21.950149+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2022.0,<1.0L,Hyundai,I 10,5.0,Compacte,Essence,34500.0,,4.0,0
+6b01de6728cf9f77de92861b,2026-11-25T12:57:27.229911+00:00,sfax,Blanc,Avec kilométrage,Automatique,2020.0,1.6L,Kia,Sportage,8.0,Berline,Essence,80000.0,97000.0,6.0,0
+6b01dd9e93934e16d5b76d87,2026-11-25T12:57:37.741067+00:00,mahdia,Gris,Avec kilométrage,Manuelle,2008.0,2.2L,Mercedes-Benz,Classe C,10.0,Berline,Diesel,43000.0,260000.0,18.0,0
+6b01d88c28cf9f77de928336,2026-11-25T12:57:42.969057+00:00,la-manouba,Noir,Nouveau,Manuelle,2021.0,<1.0L,Skoda,Fabia,5.0,Autres,Essence,40000.0,132000.0,5.0,0
+6b01c58328cf9f77de927b6a,2026-11-25T12:58:04.743581+00:00,tunis,Blanc,Avec kilométrage,Automatique,2024.0,1.2L,Kia,Picanto,5.0,Compacte,Essence,60000.0,23000.0,2.0,0
+6b01bcec28cf9f77de927954,2026-11-25T12:58:18.193389+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2021.0,1.2L,Ssangyong,Tivoli,6.0,4 x 4,Essence,58000.0,130000.0,5.0,0
+6b01bc0493934e16d5b76127,2026-11-25T12:58:23.423320+00:00,la-manouba,Bleu,Avec kilométrage,Manuelle,2023.0,<1.0L,Renault,Clio,5.0,Compacte,Essence,38500.0,,3.0,0
+6b01b18e57c9e2d989c49c6b,2026-11-25T12:58:36.981265+00:00,tunis,Blanc,Nouveau,Automatique,2023.0,1.3L,Jeep,Compass,,4 x 4,Hybride essence,120000.0,72000.0,3.0,0
+6b01af8193934e16d5b75d48,2026-11-25T12:58:52.639728+00:00,sousse,Noir,Nouveau,Automatique,2024.0,1.4L,Volkswagen,Tiguan,,4 x 4,Hybride essence,110000.0,135000.0,2.0,0
+6b01a94293934e16d5b75b90,2026-11-25T12:58:57.878325+00:00,sousse,Noir,Avec kilométrage,Automatique,2022.0,2.0L,BMW,X3,10.0,Berline,Hybride essence,147500.0,103000.0,4.0,0
+6b01a70e28cf9f77de927301,2026-11-25T12:59:11.334336+00:00,tunis,Gris,Avec kilométrage,Automatique,2022.0,1.1L,Ford,ECOSPORT,7.0,Autres,Essence,52000.0,54000.0,4.0,0
+6b0198a0856ce79226c13bdf,2026-11-25T13:33:26.404062+00:00,bizerte,Marron,Avec kilométrage,Manuelle,2010.0,1.6L,Kia,Cerato,7.0,Berline,Essence,20000.0,160000.0,16.0,0
+6b01936593934e16d5b754b0,2026-11-25T13:34:21.047950+00:00,mahdia,Gris,Avec kilométrage,Manuelle,2000.0,>4.0L,Citroen,Jumpy,7.0,Compacte,Diesel,18500.0,400000.0,26.0,0
+6b0192ef28cf9f77de926cc6,2026-11-25T13:34:31.119025+00:00,ben-arous,Gris,Avec kilométrage,Automatique,2013.0,1.6L,Audi,A3,5.0,Compacte,Diesel,57000.0,277000.0,13.0,0
+6b0192ae28cf9f77de926cb3,2026-11-25T13:34:36.499814+00:00,ariana,Argent,Avec kilométrage,Manuelle,2020.0,<1.0L,Renault,Clio,5.0,Inconnu,Essence,43000.0,70000.0,6.0,0
+6b018a4828cf9f77de926a9b,2026-11-25T13:35:07.077859+00:00,ben-arous,Gris,Inconnu,Automatique,2022.0,1.4L,Seat,Leon,8.0,Compacte,Essence,79000.0,91000.0,4.0,0
+6b018571856ce79226c1365e,2026-11-25T13:35:30.785321+00:00,tunis,Gris,Avec kilométrage,Manuelle,2000.0,1.2L,Renault,Clio,5.0,Berline,Inconnu,13400.0,28000.0,26.0,0
+6b01827f93934e16d5b75002,2026-11-25T13:35:53.051435+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2002.0,1.2L,Volkswagen,Polo,4.0,Berline,Essence,11500.0,28000.0,24.0,0
+6b0179dc28cf9f77de9265d7,2026-11-25T13:36:39.409013+00:00,sfax,Doré,RS,Automatique,2009.0,1.8L,Mercedes-Benz,Classe CLK,12.0,Autres,Essence,40000.0,240000.0,17.0,0
+6aba60f526fc672960dd4580,2026-11-25T13:37:22.459197+00:00,ben-arous,Blanc,Avec kilométrage,Manuelle,2017.0,1.6L,Nissan,Qashqai,7.0,Compacte,Diesel,49900.0,200000.0,9.0,0
+6b01732d93934e16d5b74b46,2026-11-25T13:37:27.734109+00:00,monastir,Gris,Avec kilométrage,Inconnu,2022.0,1.2L,Kia,Picanto,5.0,Berline,Essence,41990.0,92000.0,4.0,0
+6b01723a856ce79226c13083,2026-11-25T13:37:33.120224+00:00,ariana,Inconnu,Avec kilométrage,Manuelle,2012.0,Inconnu,Audi,A1,5.0,Inconnu,Essence,31990.0,124000.0,14.0,0
+6b01685f93934e16d5b747e3,2026-11-25T13:38:30.722225+00:00,nabeul,Noir,Avec kilométrage,Automatique,2022.0,2.5L,Toyota,RAV 4,9.0,Autres,Hybride essence,114999.0,130000.0,4.0,0
+6b01645f28cf9f77de925f22,2026-11-25T13:38:52.752030+00:00,tunis,Noir,Avec kilométrage,Manuelle,2021.0,<1.0L,Seat,Ibiza,4.0,Compacte,Essence,40000.0,186000.0,5.0,0
+6b0162e793934e16d5b7461e,2026-11-25T14:02:32.550749+00:00,sfax,Noir,Avec kilométrage,Manuelle,2023.0,2.0L,Peugeot,Expert,9.0,Utilitaire,Diesel,12345.0,46000.0,3.0,0
+6b01600028cf9f77de925db0,2026-11-25T14:02:57.869422+00:00,tunis,Noir,Avec kilométrage,Manuelle,1999.0,1.2L,Volkswagen,Polo,5.0,Compacte,Essence,14600.0,,27.0,0
+6b01597393934e16d5b74313,2026-11-25T14:05:32.084148+00:00,nabeul,Blanc,Avec kilométrage,Manuelle,1998.0,1.6L,Citroen,Berlingo,6.0,Berline,Diesel,115000.0,300000.0,28.0,0
+6b01556d93934e16d5b741e5,2026-11-25T14:05:42.391552+00:00,ben-arous,Bleu,Avec kilométrage,Manuelle,2012.0,1.8L,Mercedes-Benz,Classe C,9.0,Berline,Essence,54000.0,135000.0,14.0,0
+6b014b0293934e16d5b73e5c,2026-11-25T14:06:46.153794+00:00,ben-arous,Noir,Avec kilométrage,Automatique,2017.0,2.0L,Audi,A5,10.0,Autres,Essence,65000.0,140000.0,9.0,0
+6b0134e193934e16d5b73aaa,2026-11-25T14:07:21.028387+00:00,mdenine,Gris,Inconnu,Inconnu,2021.0,Inconnu,Peugeot,3008,,Inconnu,Diesel,72000.0,224308.0,5.0,0
+6b013205856ce79226c11f74,2026-11-25T14:07:32.224046+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2020.0,1.1L,Ford,Fiesta,4.0,Compacte,Essence,38500.0,147800.0,6.0,0
+6b00ea8a856ce79226c117f4,2026-11-25T14:07:42.598359+00:00,ariana,Camel,Avec kilométrage,Manuelle,2009.0,1.5L,Renault,Kangoo,6.0,Monospace,Diesel,30000.0,,17.0,0
+6b00ce9b856ce79226c11335,2026-11-25T14:07:52.816589+00:00,nabeul,Noir,Avec kilométrage,Automatique,2014.0,1.8L,Audi,A3,10.0,Berline,Essence,43000.0,,12.0,0
+6b00cb4028cf9f77de9244ca,2026-11-25T14:08:37.026951+00:00,tunis,Gris,Avec kilométrage,Manuelle,2013.0,1.5L,Peugeot,308,5.0,Autres,Diesel,25000.0,,13.0,0
+6b00c69428cf9f77de92425a,2026-11-25T14:08:47.266249+00:00,mahdia,Gris,Avec kilométrage,Manuelle,2010.0,Inconnu,Fiat,Linea,6.0,Berline,Essence,23000.0,,16.0,0
+6b00bc6b856ce79226c10ba2,2026-11-25T14:09:09.118090+00:00,gafsa,Blanc,Nouveau,Automatique,2023.0,1.4L,Volkswagen,Tiguan,8.0,Autres,Hybride essence,109000.0,118000.0,3.0,0
+6b00b52828cf9f77de923bff,2026-11-25T14:09:46.810008+00:00,kasserine,Blanc,Avec kilométrage,Manuelle,2018.0,1.6L,Peugeot,Partner,5.0,Utilitaire,Diesel,36000.0,222000.0,8.0,0
+6b00a9d193934e16d5b71c3b,2026-11-25T14:10:23.973373+00:00,tunis,Noir,Avec kilométrage,Automatique,2010.0,1.6L,Citroen,C5,6.0,Berline,Diesel,27500.0,,16.0,0
+6b00973f856ce79226c0faff,2026-11-25T14:12:27.868308+00:00,tunis,Gris,Avec kilométrage,Manuelle,2010.0,1.1L,Peugeot,206+,4.0,Berline,Essence,22000.0,179300.0,16.0,0
+6b0091b593934e16d5b71307,2026-11-25T14:13:12.510717+00:00,sfax,Noir,Avec kilométrage,Manuelle,2016.0,1.4L,Toyota,Yaris,5.0,Autres,Essence,37000.0,,10.0,0
+6b008c5928cf9f77de9229a8,2026-11-25T14:13:22.790064+00:00,ariana,Bleu,Avec kilométrage,Manuelle,2008.0,1.2L,Volkswagen,Polo,4.0,Compacte,Essence,24000.0,185000.0,18.0,0
+6b008bf928cf9f77de922986,2026-11-25T14:13:33.066078+00:00,ariana,Noir,Avec kilométrage,Automatique,2010.0,1.6L,Mercedes-Benz,Classe C Coupe,9.0,Autres,Essence,45000.0,270000.0,16.0,0
+6b008732856ce79226c0f541,2026-11-25T14:14:06.856554+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2016.0,<1.0L,Seat,Ibiza,4.0,Compacte,Essence,25500.0,166000.0,10.0,0
+6b0086f928cf9f77de9227d9,2026-11-25T14:14:17.098500+00:00,nabeul,Inconnu,Avec kilométrage,Automatique,2012.0,Inconnu,Citroen,C4,,Autres,Essence,22500.0,370000.0,14.0,0
+6b00840528cf9f77de9226ca,2026-11-25T14:14:27.305762+00:00,sousse,Bleu,Avec kilométrage,Manuelle,2005.0,1.5L,Renault,Megane,5.0,Compacte,Diesel,17500.0,270000.0,21.0,0
+6b00810093934e16d5b70d1d,2026-11-25T14:15:04.139044+00:00,gabs,Noir,Avec kilométrage,Manuelle,2010.0,Inconnu,Citroen,C4,6.0,Inconnu,Essence,24000.0,213000.0,16.0,0
+6b007db0856ce79226c0f1a3,2026-11-25T14:15:14.393037+00:00,tunis,Gris,Avec kilométrage,Manuelle,,1.5L,Volkswagen,Fox,,Inconnu,Inconnu,5500.0,,,0
+6b00781c93934e16d5b708ac,2026-11-25T14:15:35.061966+00:00,ariana,Noir,Avec kilométrage,Automatique,2018.0,1.2L,Hyundai,Grand i10,5.0,Compacte,Essence,36000.0,194000.0,8.0,0
+6b007551856ce79226c0ec2c,2026-11-25T14:16:08.780114+00:00,nabeul,Blanc,Avec kilométrage,Manuelle,2018.0,1.4L,Hyundai,I 10,5.0,Autres,Essence,24900.0,144000.0,8.0,0
+6b0073bf856ce79226c0ea9c,2026-11-25T14:16:19.071539+00:00,nabeul,Noir,Avec kilométrage,Automatique,2020.0,1.4L,Honda,City,5.0,Autres,Essence,27900.0,140000.0,6.0,0
+6b00726d856ce79226c0e968,2026-11-25T14:16:29.327917+00:00,nabeul,Noir,Avec kilométrage,Manuelle,2015.0,1.4L,Ford,Kuga,5.0,Autres,Essence,17900.0,144000.0,11.0,0
+6b0071bd93934e16d5b7037c,2026-11-25T14:16:39.629818+00:00,nabeul,Noir,Inconnu,Manuelle,1998.0,Inconnu,Ford,Fiesta,5.0,Inconnu,Essence,9900.0,,28.0,0
+6b00711228cf9f77de921b29,2026-11-25T15:06:24.205558+00:00,nabeul,Gris,Avec kilométrage,Manuelle,2016.0,1.2L,Skoda,Fabia,5.0,Autres,Essence,28500.0,140000.0,10.0,0
+6b006aff28cf9f77de9218fe,2026-11-25T15:06:46.901116+00:00,ariana,Gris,Avec kilométrage,Automatique,2014.0,3.0L,Volkswagen,Caddy,5.0,Monospace,Diesel,28000.0,2382.0,12.0,0
+6b005324856ce79226c0dd84,2026-11-25T15:08:32.466924+00:00,sousse,Noir,Nouveau,Automatique,2017.0,1.6L,Mercedes-Benz,Classe E,9.0,Compacte,Essence,81000.0,195000.0,9.0,0
+6b00528b93934e16d5b6f7ee,2026-11-25T15:08:42.757964+00:00,tunis,Gris,Avec kilométrage,Manuelle,2011.0,1.2L,Ford,Fiesta,5.0,Autres,Essence,25000.0,,15.0,0
+6b004fd228cf9f77de920f30,2026-11-25T15:08:53.258138+00:00,tunis,Rouge,Nouveau,Manuelle,2017.0,1.2L,Citroen,C3,4.0,Berline,Essence,31000.0,90000.0,9.0,0
+6b004caf856ce79226c0db4d,2026-11-25T15:09:04.549211+00:00,ariana,Gris,Inconnu,Automatique,2022.0,Inconnu,Chery,Tiggo,6.0,Inconnu,Essence,52000.0,32000.0,4.0,0
+6b004a9e856ce79226c0da99,2026-11-25T15:09:15.753687+00:00,sousse,Gris,Avec kilométrage,Manuelle,2020.0,Inconnu,Ssangyong,Tivoli,,Inconnu,Essence,52000.0,164000.0,6.0,0
+6b00438b93934e16d5b6f25d,2026-11-25T15:09:47.244259+00:00,gabs,Noir,Avec kilométrage,Manuelle,2010.0,1.6L,Volkswagen,Golf 8,7.0,Utilitaire,Essence,30500.0,,16.0,0
+6b00427128cf9f77de920a30,2026-11-25T15:09:57.756115+00:00,tunis,Noir,Nouveau,Manuelle,2024.0,<1.0L,Hyundai,I 10,4.0,Compacte,Essence,45000.0,35000.0,2.0,0
+6b003f7228cf9f77de92093e,2026-11-25T15:10:08.328689+00:00,sousse,Noir,Avec kilométrage,Automatique,2021.0,1.5L,MG,ZS,7.0,Autres,Essence,62000.0,117000.0,5.0,0
+6b0032e593934e16d5b6ed55,2026-11-25T15:10:29.322075+00:00,tunis,Noir,Avec kilométrage,Manuelle,2015.0,Inconnu,Hyundai,I 10,,Inconnu,Essence,30000.0,129000.0,11.0,0
+6b002d4328cf9f77de92036c,2026-11-25T15:11:00.724852+00:00,tunis,Gris,Avec kilométrage,Manuelle,2019.0,1.2L,Citroen,C-Elysée,5.0,Berline,Essence,29000.0,,7.0,0
+6b002ccd28cf9f77de920344,2026-11-25T15:11:11.243859+00:00,bizerte,Autre,Avec kilométrage,Manuelle,2014.0,1.4L,Ford,Fiesta,5.0,Autres,Essence,28000.0,,12.0,0
+6b00291c856ce79226c0cf7b,2026-11-25T15:11:22.185723+00:00,kairouan,Bleu,Pièces manquantes,Inconnu,1999.0,1.9L,Audi,A3,6.0,Inconnu,Diesel,10000.0,,27.0,0
+6b0015bc93934e16d5b6ddfd,2026-11-25T15:13:02.233807+00:00,ben-arous,Autre,Nouveau,Manuelle,2024.0,<1.0L,Volkswagen,Polo,6.0,Autres,Essence,48500.0,104000.0,2.0,0
+6b0011ce28cf9f77de91f392,2026-11-25T15:13:23.274958+00:00,mahdia,Vert,Avec kilométrage,Manuelle,,1.2L,Volkswagen,Fox,6.0,Compacte,Essence,8500.0,,,0
+6b000f5a93934e16d5b6da34,2026-11-25T15:13:33.607856+00:00,sousse,Noir,Avec kilométrage,Manuelle,2010.0,1.6L,Citroen,C5,6.0,Berline,Diesel,27500.0,,16.0,0
+6b000c3a93934e16d5b6d874,2026-11-25T15:14:11.444373+00:00,mdenine,Rouge,Nouveau,Manuelle,2020.0,1.5L,Chery,Tiggo,6.0,Berline,Essence,43800.0,37500.0,6.0,0
+6b000bbf28cf9f77de91f05c,2026-11-25T15:14:21.919933+00:00,tunis,Noir,Avec kilométrage,Automatique,2010.0,3.0L,Mercedes-Benz,Classe E,14.0,Berline,Diesel,57500.0,268000.0,16.0,0
+6b000bb093934e16d5b6d833,2026-11-25T15:14:32.459954+00:00,tunis,Gris,Avec kilométrage,Manuelle,1998.0,1.2L,Renault,Clio,4.0,Compacte,Essence,17500.0,300000.0,28.0,0
+6b0007ee93934e16d5b6d612,2026-11-25T15:14:43.034342+00:00,mdenine,Bleu,Avec kilométrage,Automatique,2022.0,1.6L,Hyundai,Tucson,10.0,4 x 4,Essence,95000.0,,4.0,0
+6adca44028cf9f77de823bf0,2026-11-25T15:15:06.922149+00:00,tunis,Blanc,Inconnu,Manuelle,2016.0,Inconnu,Nissan,Micra,5.0,Inconnu,Essence,29000.0,89000.0,10.0,0
+6af815be93934e16d5b33c97,2026-11-25T15:15:30.823980+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2021.0,1.9L,Peugeot,Partner,7.0,Utilitaire,Diesel,42000.0,279000.0,5.0,0
+6afff39a28cf9f77de91e484,2026-11-25T15:16:32.198430+00:00,ariana,Gris,Avec kilométrage,Manuelle,2014.0,1.2L,Peugeot,301,5.0,Berline,Essence,17800.0,,12.0,0
+6aff829728cf9f77de91cba4,2026-11-25T15:17:14.313057+00:00,tunis,Blanc,Avec kilométrage,Automatique,2012.0,<1.0L,Renault,Twingo,4.0,Compacte,Essence,26500.0,,14.0,0
+6aff6a0d93934e16d5b6a34d,2026-11-25T15:17:35.237223+00:00,mahdia,Gris,Avec kilométrage,Automatique,2023.0,1.4L,Volkswagen,Tiguan,8.0,4 x 4,Hybride essence,110000.0,97000.0,3.0,0
+6aff5f3e28cf9f77de91b4f8,2026-11-25T15:18:19.898768+00:00,tunis,Rouge,Avec kilométrage,Manuelle,2009.0,1.1L,Citroen,C3,,Compacte,Essence,20000.0,331000.0,17.0,0
+6aff5eaf28cf9f77de91b4b0,2026-11-25T15:18:43.934845+00:00,sfax,Noir,Avec kilométrage,Manuelle,2011.0,1.2L,Renault,Symbol,5.0,Utilitaire,Essence,17500.0,300000.0,15.0,0
+6aff59c493934e16d5b69976,2026-11-25T15:19:07.581731+00:00,mdenine,Rouge,Avec kilométrage,Automatique,2019.0,<1.0L,Toyota,Toyota.Aygo,4.0,Compacte,Essence,35000.0,69000.0,7.0,0
+6aff536628cf9f77de91adb0,2026-11-25T15:19:18.069378+00:00,mdenine,Gris,Nouveau,Automatique,2022.0,1.4L,Volkswagen,Tiguan,8.0,4 x 4,Hybride essence,70000.0,170000.0,4.0,0
+6aff50a793934e16d5b693ee,2026-11-25T15:19:41.879324+00:00,la-manouba,Vert,Avec kilométrage,Manuelle,1997.0,3.5L,Volkswagen,Polo,5.0,Berline,Diesel,12345.0,300000.0,29.0,0
+6aff490f93934e16d5b68fc0,2026-11-25T15:19:52.178441+00:00,tunis,Gris,Avec kilométrage,Manuelle,2012.0,<1.0L,Renault,Clio,,Inconnu,Essence,23000.0,,14.0,0
+6aff427028cf9f77de91a456,2026-11-25T15:20:02.628422+00:00,ben-arous,Blanc,Avec kilométrage,Manuelle,2021.0,1.2L,Hyundai,I 10,1.0,Autres,Essence,38000.0,80000.0,5.0,0
+6aff412a28cf9f77de91a3c9,2026-11-25T15:20:13.082504+00:00,sousse,Blanc,Avec kilométrage,Manuelle,2019.0,<1.0L,Kia,Picanto,5.0,Autres,Essence,30000.0,,7.0,0
+6aff39b293934e16d5b687c2,2026-11-25T15:21:25.073142+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2018.0,<1.0L,Suzuki,Celerio,4.0,Compacte,Essence,27500.0,85000.0,8.0,0
+6aff379493934e16d5b686d8,2026-11-25T15:21:35.749960+00:00,mdenine,Gris,Avec kilométrage,Automatique,2023.0,1.4L,Volkswagen,Tiguan,8.0,Berline,Hybride essence,85000.0,135000.0,3.0,0
+6aff33c493934e16d5b684f9,2026-11-25T15:22:17.033564+00:00,tunis,Noir,Nouveau,Manuelle,2021.0,1.2L,Renault,Megane,7.0,Berline,Essence,45000.0,145000.0,5.0,0
+6aff31bb28cf9f77de919c40,2026-11-25T15:22:43.138394+00:00,ariana,Gris,Avec kilométrage,Manuelle,,1.4L,Volkswagen,Tiguan,7.0,Autres,Essence,49000.0,260000.0,,0
+6aff2e6c93934e16d5b68208,2026-11-25T15:22:54.024476+00:00,nabeul,Gris,Avec kilométrage,Automatique,2022.0,1.4L,Kia,Seltos,8.0,Autres,Essence,78000.0,125000.0,4.0,0
+6aff1c0993934e16d5b6781a,2026-11-25T15:23:52.077653+00:00,tunis,Gris,Avec kilométrage,Manuelle,1998.0,1.2L,Renault,Clio,4.0,Compacte,Essence,17900.0,300000.0,28.0,0
+6aff1be728cf9f77de91904b,2026-11-25T15:24:02.648097+00:00,monastir,Gris,Avec kilométrage,Manuelle,2013.0,1.6L,Volkswagen,Golf,,Compacte,Diesel,48000.0,240000.0,13.0,0
+6aff193c93934e16d5b67622,2026-11-25T15:24:37.573729+00:00,tunis,Blanc,Nouveau,Automatique,2020.0,>4.0L,MG,HS,10.0,Compacte,Essence,65000.0,20000.0,6.0,0
+6aff17db28cf9f77de918d8e,2026-11-25T15:25:02.021549+00:00,ben-arous,Gris,Avec kilométrage,Automatique,2023.0,1.5L,MG,ehs,8.0,4 x 4,Hybride essence,85000.0,,3.0,0
+6aff11cb28cf9f77de918957,2026-11-25T15:25:12.585320+00:00,tunis,Blanc,Avec kilométrage,Automatique,2021.0,1.2L,Ford,Kuga,7.0,Compacte,Essence,63000.0,83000.0,5.0,0
+6aff0def93934e16d5b66f1c,2026-11-25T15:25:22.871783+00:00,tunis,Noir,Avec kilométrage,Automatique,2015.0,2.0L,Mercedes-Benz,Classe C,14.0,Berline,Essence,80000.0,184000.0,11.0,0
+6aff0d9993934e16d5b66edb,2026-11-25T15:25:33.134481+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2012.0,1.6L,Volkswagen,Passat,5.0,Berline,Diesel,41000.0,231000.0,14.0,0
+6aff0aa693934e16d5b66ca3,2026-11-25T15:25:57.037036+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2009.0,1.2L,Citroen,C2,5.0,Compacte,Essence,18000.0,177000.0,17.0,0
+6aff0a9693934e16d5b66c92,2026-11-25T15:26:07.336034+00:00,sfax,Gris,Avec kilométrage,Manuelle,2005.0,1.5L,Renault,Megane,5.0,Compacte,Diesel,23000.0,330000.0,21.0,0
+6aff081f28cf9f77de9182d9,2026-11-25T15:26:17.662418+00:00,ariana,Blanc,Nouveau,Manuelle,2018.0,1.2L,Peugeot,308,6.0,Berline,Essence,37000.0,,8.0,0
+6aff045528cf9f77de91802e,2026-11-25T15:26:38.445957+00:00,jendouba,Blanc,Avec kilométrage,Manuelle,2007.0,1.9L,Citroen,Jumpy,7.0,Compacte,Diesel,18500.0,54876.0,19.0,0
+6afeff1293934e16d5b66457,2026-11-25T15:27:09.568558+00:00,sousse,Bleu,Avec kilométrage,Manuelle,2020.0,1.2L,Hyundai,Grand i10,5.0,Berline,Essence,35000.0,98000.0,6.0,0
+6afefc6c93934e16d5b66318,2026-11-25T15:27:19.914023+00:00,ben-arous,Blanc,Avec kilométrage,Manuelle,2006.0,2.0L,Citroen,C3,6.0,Compacte,Diesel,16500.0,,20.0,0
+6afef54d28cf9f77de91774b,2026-11-25T15:27:30.201228+00:00,tunis,Gris,Avec kilométrage,Manuelle,2023.0,1.2L,Peugeot,208,5.0,Compacte,Essence,32900.0,120000.0,3.0,0
+6afef2f793934e16d5b65dff,2026-11-25T15:27:54.606472+00:00,tunis,Gris,Avec kilométrage,Manuelle,2021.0,1.1L,Volkswagen,Polo,4.0,Utilitaire,Essence,51500.0,120000.0,5.0,0
+6afeec2528cf9f77de91728d,2026-11-25T15:28:23.515155+00:00,sousse,Gris,Nouveau,Manuelle,1999.0,1.9L,Peugeot,406,6.0,Utilitaire,Diesel,123456.0,0.0,27.0,0
+6afee37793934e16d5b6550e,2026-11-25T15:29:13.933474+00:00,tunis,Gris,Avec kilométrage,Manuelle,2014.0,1.2L,Seat,Leon ST,5.0,Compacte,Essence,35000.0,204388.0,12.0,0
+6afed6ef93934e16d5b64dd5,2026-11-25T15:30:36.416800+00:00,ben-arous,Gris,Avec kilométrage,Automatique,2023.0,<1.0L,Kia,Picanto,4.0,Utilitaire,Essence,45000.0,,3.0,0
+6afed47c93934e16d5b64c5b,2026-11-25T15:31:14.056791+00:00,tunis,Noir,Avec kilométrage,Manuelle,2014.0,2.0L,Ssangyong,Korando,10.0,4 x 4,Diesel,25000.0,430000.0,12.0,0
+6afed06628cf9f77de91620b,2026-11-25T15:31:24.331841+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2016.0,1.6L,Mercedes-Benz,Classe A,6.0,Compacte,Essence,48000.0,200000.0,10.0,0
+6afecfdf28cf9f77de9161ac,2026-11-25T15:31:34.929875+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2009.0,1.2L,Ford,Fiesta,5.0,Compacte,Essence,22000.0,343642.0,17.0,0
+6afecec428cf9f77de9160d9,2026-11-25T15:31:55.540447+00:00,kbili,Blanc,Avec kilométrage,Automatique,2017.0,1.7L,Kia,Sportage,7.0,Berline,Diesel,75000.0,190000.0,9.0,0
+6afec7ff28cf9f77de915bec,2026-11-25T15:32:43.303427+00:00,ariana,Blanc,Avec kilométrage,Manuelle,2016.0,1.4L,Peugeot,Bipper,6.0,Utilitaire,Diesel,24000.0,,10.0,0
+6afeba7693934e16d5b63ac2,2026-11-25T15:33:17.345414+00:00,tunis,Autre,Avec kilométrage,Automatique,2010.0,2.2L,Kia,Sorento,12.0,Autres,Diesel,45000.0,,16.0,0
+6afeb6c993934e16d5b63886,2026-11-25T15:33:41.036877+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2009.0,1.6L,Citroen,Berlingo,6.0,Utilitaire,Diesel,30000.0,383000.0,17.0,0
+6afeb4f493934e16d5b63757,2026-11-25T15:33:51.358020+00:00,nabeul,Gris,Nouveau,Automatique,2023.0,<1.0L,Skoda,Fabia,4.0,Berline,Essence,42000.0,150000.0,3.0,0
+6afeb4c428cf9f77de915022,2026-11-25T15:34:02.465770+00:00,tunis,Blanc,Inconnu,Inconnu,2023.0,1.2L,Hyundai,I 20,4.0,Compacte,Essence,49000.0,180000.0,3.0,0
+6afeb2e828cf9f77de914f43,2026-11-25T15:34:36.479806+00:00,ariana,Argent,Nouveau,Manuelle,2007.0,1.9L,Volkswagen,Passat,6.0,Compacte,Diesel,29500.0,450000.0,19.0,0
+6afe124328cf9f77de911e48,2026-11-25T15:37:21.937825+00:00,ariana,Blanc,Avec kilométrage,Automatique,2019.0,3.0L,Mercedes-Benz,Classe GLA,7.0,Compacte,Essence,95000.0,111000.0,7.0,0
+6afe074028cf9f77de9115c5,2026-11-25T15:38:26.312351+00:00,mdenine,Blanc,Avec kilométrage,Automatique,2021.0,1.5L,Peugeot,308,7.0,Berline,Diesel,53500.0,130000.0,5.0,0
+6afdfd5093934e16d5b5f74e,2026-11-25T15:39:14.814667+00:00,tunis,Gris,Nouveau,Manuelle,2020.0,<1.0L,Volkswagen,Golf 7,6.0,Compacte,Essence,69000.0,68000.0,6.0,0
+6afdfaff28cf9f77de910eb4,2026-11-25T15:39:32.461668+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2021.0,<1.0L,Hyundai,I 10,4.0,Compacte,Essence,39900.0,100000.0,5.0,0
+6afdf5f593934e16d5b5f2f8,2026-11-25T15:39:43.728858+00:00,tunis,Gris,Nouveau,Automatique,2026.0,1.5L,Chery,Tiggo,7.0,Berline,Hybride essence,75000.0,20000.0,0.0,0
+6afdf13428cf9f77de9108f8,2026-11-25T15:40:44.807562+00:00,sousse,Gris,Avec kilométrage,Manuelle,2023.0,1.4L,Volkswagen,Polo,5.0,Berline,Essence,48000.0,158000.0,3.0,0
+6afdefd093934e16d5b5ef00,2026-11-25T15:41:06.079440+00:00,tataouine,Blanc,RS,Manuelle,2017.0,2.5L,Isuzu,D-MAX,8.0,4 x 4,Diesel,111111.0,168000.0,9.0,0
+6afdeb7f93934e16d5b5ecc0,2026-11-25T15:41:54.683266+00:00,tunis,Noir,Avec kilométrage,Automatique,2021.0,1.5L,MG,5,7.0,Compacte,Essence,55000.0,50000.0,5.0,0
+6afde72328cf9f77de910387,2026-11-25T15:42:32.806911+00:00,nabeul,Blanc,Avec kilométrage,Manuelle,2015.0,1.6L,Hyundai,I 20,,Compacte,Essence,29000.0,167000.0,11.0,0
+6afde5fe28cf9f77de9102fd,2026-11-25T15:42:43.395909+00:00,ariana,Gris,Avec kilométrage,Manuelle,2008.0,>4.0L,Chevrolet,Aveo,5.0,Autres,Essence,20000.0,250000.0,18.0,0
+6afde55493934e16d5b5e9a1,2026-11-25T15:42:53.679434+00:00,mdenine,Gris,Nouveau,Automatique,2022.0,Inconnu,Mercedes-Benz,Classe GLC,,Berline,Hybride Diesel,154000.0,82000.0,4.0,0
+6afddb9b28cf9f77de90fcb3,2026-11-25T15:43:17.294434+00:00,tunis,Gris,Avec kilométrage,Automatique,2024.0,3.0L,Peugeot,208,4.0,Compacte,Essence,41000.0,42000.0,2.0,0
+6afddaf728cf9f77de90fc48,2026-11-25T15:43:27.566043+00:00,ariana,Beige,Avec kilométrage,Automatique,2011.0,2.0L,Volkswagen,Passat CC,8.0,Berline,Diesel,35000.0,317000.0,15.0,0
+6afddaa628cf9f77de90fbf8,2026-11-25T15:43:37.833343+00:00,sfax,Noir,Nouveau,Automatique,2025.0,1.2L,Kia,Picanto,4.0,Compacte,Essence,32000.0,42000.0,1.0,0
+6afdd7a228cf9f77de90fa45,2026-11-25T15:43:48.090603+00:00,sousse,Noir,Avec kilométrage,Manuelle,2021.0,1.4L,Fiat,Tipo,4.0,Compacte,Essence,38000.0,260000.0,5.0,0
+6afdd26f28cf9f77de90f794,2026-11-25T15:44:11.857252+00:00,nabeul,Gris,Avec kilométrage,Automatique,2024.0,Inconnu,Chery,Tiggo,6.0,4 x 4,Essence,55000.0,30000.0,2.0,0
+6afdd15c28cf9f77de90f71b,2026-11-25T15:44:22.224178+00:00,tunis,Blanc,Avec kilométrage,Automatique,2025.0,1.9L,Peugeot,2008,7.0,Berline,Essence,70000.0,9500.0,1.0,0
+6afdd11628cf9f77de90f6fa,2026-11-25T15:44:32.489905+00:00,bja,Gris,Avec kilométrage,Inconnu,1994.0,1.2L,Renault,Clio,5.0,Berline,Essence,12500.0,,32.0,0
+6afdca3c28cf9f77de90f35f,2026-11-25T15:44:42.765271+00:00,tunis,Gris,Nouveau,Automatique,2025.0,1.5L,Kia,Sorento,6.0,Inconnu,Essence,75000.0,,1.0,0
+6afdc86b93934e16d5b5d988,2026-11-25T15:44:53.216489+00:00,tunis,Bleu,Inconnu,Manuelle,2023.0,<1.0L,Suzuki,Celerio,4.0,Compacte,Essence,35000.0,116000.0,3.0,0
+6afdc83828cf9f77de90f23c,2026-11-25T15:45:03.569358+00:00,ben-arous,Rouge,Avec kilométrage,Manuelle,2017.0,<1.0L,Toyota,Yaris,4.0,Inconnu,Essence,33000.0,,9.0,0
+6afdc78128cf9f77de90f1d5,2026-11-25T15:45:13.866597+00:00,monastir,Blanc,Inconnu,Manuelle,2021.0,<1.0L,Volkswagen,Polo,4.0,Compacte,Essence,39800.0,162000.0,5.0,0
+6afdc05793934e16d5b5d416,2026-11-25T15:45:24.121543+00:00,ariana,Blanc,Avec kilométrage,Automatique,2019.0,1.5L,Haval,H6,9.0,4 x 4,Essence,56000.0,182000.0,7.0,0
+6afdbf1193934e16d5b5d33c,2026-11-25T15:45:45.233313+00:00,kairouan,Marron,Nouveau,Manuelle,2016.0,1.5L,Citroen,Jumpy,7.0,Autres,Diesel,42000.0,233000.0,10.0,0
+6afdbe4828cf9f77de90ebde,2026-11-25T15:45:55.552689+00:00,la-manouba,Blanc,Avec kilométrage,Manuelle,2019.0,1.2L,Chevrolet,S-10,5.0,Berline,Essence,26000.0,260000.0,7.0,0
+6afdbe3a93934e16d5b5d2b1,2026-11-25T15:46:05.815954+00:00,sousse,Gris,Avec kilométrage,Manuelle,2014.0,Inconnu,Fiat,Punto,4.0,Inconnu,Essence,20900.0,335000.0,12.0,0
+6afdb9ad93934e16d5b5d01e,2026-11-25T15:46:16.083537+00:00,ariana,Autre,Avec kilométrage,Automatique,2019.0,<1.0L,Ford,ECOSPORT,7.0,4 x 4,Essence,46500.0,114000.0,7.0,0
+6afdb7c993934e16d5b5cf18,2026-11-25T15:46:40.305966+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2021.0,1.2L,Kia,Picanto,5.0,Compacte,Essence,38000.0,237000.0,5.0,0
+6afdb6c028cf9f77de90e7e0,2026-11-25T15:46:50.746410+00:00,tunis,Noir,Nouveau,Automatique,2022.0,1.4L,Volkswagen,Tiguan,8.0,Berline,Hybride essence,110000.0,88500.0,4.0,0
+6afdb05093934e16d5b5ca47,2026-11-25T15:47:03.187092+00:00,bizerte,Orange,Nouveau,Manuelle,2022.0,Inconnu,Toyota,Agya,5.0,Inconnu,Essence,31000.0,45000.0,4.0,0
+6afdaf7493934e16d5b5c99f,2026-11-25T15:47:13.470860+00:00,tunis,Noir,Nouveau,Automatique,2022.0,1.5L,Volkswagen,Tiguan,8.0,Autres,Hybride essence,95000.0,140000.0,4.0,0
+6afda90e93934e16d5b5c359,2026-11-25T15:47:23.759684+00:00,ariana,Gris,Avec kilométrage,Manuelle,2014.0,1.6L,Peugeot,3008,7.0,Autres,Essence,32000.0,150000.0,12.0,0
+6afda7bd28cf9f77de90db96,2026-11-25T15:47:44.722532+00:00,ariana,Gris,Avec kilométrage,Automatique,2013.0,1.6L,BMW,Serie 3,7.0,Autres,Essence,46000.0,169000.0,13.0,0
+6afda73593934e16d5b5c126,2026-11-25T15:48:09.569278+00:00,ariana,Blanc,Avec kilométrage,Automatique,2011.0,1.8L,Mercedes-Benz,Classe E,12.0,Autres,Essence,57000.0,160000.0,15.0,0
+6afda37b28cf9f77de90d84d,2026-11-25T15:48:41.097957+00:00,tunis,Bleu,Avec kilométrage,Automatique,2016.0,1.6L,Peugeot,508,9.0,Berline,Essence,33000.0,214000.0,10.0,0
+6afda27393934e16d5b5bdd6,2026-11-25T15:48:51.797942+00:00,nabeul,Blanc,Nouveau,Manuelle,2012.0,1.6L,Citroen,Berlingo,5.0,Compacte,Diesel,27500.0,,14.0,0
+6afd9f4228cf9f77de90d52c,2026-11-25T15:49:15.885818+00:00,ariana,Gris,Nouveau,Manuelle,2020.0,Inconnu,Citroen,C3,4.0,Inconnu,Essence,33000.0,142000.0,6.0,0
+6afd9ed293934e16d5b5bae6,2026-11-25T15:49:26.214008+00:00,bizerte,Gris,Avec kilométrage,Manuelle,2001.0,1.4L,Volkswagen,Golf 4,7.0,Compacte,Diesel,21000.0,300000.0,25.0,0
+6afd9c5728cf9f77de90d3d5,2026-11-25T15:49:47.588390+00:00,ariana,Vert,Avec kilométrage,Manuelle,2021.0,<1.0L,Hyundai,I 10,4.0,Compacte,Essence,41500.0,72000.0,5.0,0
+6afd99af93934e16d5b5b82c,2026-11-25T15:50:21.490962+00:00,nabeul,Blanc,Avec kilométrage,Automatique,2011.0,1.5L,Renault,Megane Estate,7.0,Utilitaire,Essence,28000.0,,15.0,0
+6afd932928cf9f77de90ceca,2026-11-25T15:50:55.495259+00:00,tunis,Bleu,Avec kilométrage,Automatique,2019.0,<1.0L,Hyundai,I 10,4.0,Compacte,Essence,33000.0,156650.0,7.0,0
+6afd92ee93934e16d5b5b476,2026-11-25T15:51:05.992519+00:00,monastir,Noir,Avec kilométrage,Automatique,2021.0,2.0L,Mercedes-Benz,Classe C,,Autres,Hybride Diesel,90000.0,,5.0,0
+6afd8fe628cf9f77de90ccec,2026-11-25T15:51:26.579904+00:00,ariana,Noir,Avec kilométrage,Manuelle,2018.0,<1.0L,Ford,Focus C-MAX,,Compacte,Essence,38000.0,142000.0,8.0,0
+6afd891c28cf9f77de90c8d7,2026-11-25T15:51:47.167286+00:00,ben-arous,Autre,Avec kilométrage,Manuelle,2022.0,Inconnu,Hyundai,I 10,4.0,Inconnu,Essence,41000.0,65000.0,4.0,0
+6afd7dac28cf9f77de90c113,2026-11-25T15:52:56.139959+00:00,ben-arous,Noir,Avec kilométrage,Automatique,2023.0,1.4L,Audi,A3,8.0,Berline,Essence,110000.0,125000.0,3.0,0
+6afd7a6293934e16d5b5a426,2026-11-25T15:53:16.858784+00:00,nabeul,Blanc,Nouveau,Manuelle,2024.0,2.2L,Ford,Transit,7.0,Utilitaire,Diesel,75000.0,,2.0,0
+6afd704928cf9f77de90b75a,2026-11-25T15:54:11.603539+00:00,le-kef,Noir,Avec kilométrage,Automatique,2017.0,3.2L,Ford,Ranger,11.0,Pick up,Diesel,135000.0,93000.0,9.0,0
+6afd6c5a93934e16d5b59a29,2026-11-25T15:54:21.880704+00:00,sfax,Noir,Avec kilométrage,Manuelle,2014.0,1.6L,mini,Country Man,6.0,4 x 4,Essence,38000.0,188000.0,12.0,0
+6afd694428cf9f77de90b2ba,2026-11-25T15:54:32.170208+00:00,sfax,Rouge,Avec kilométrage,Manuelle,2010.0,1.6L,mini,Cooper,5.0,Compacte,Diesel,23971.0,300000.0,16.0,0
+6afd641728cf9f77de90af4f,2026-11-25T15:54:52.859287+00:00,sousse,Blanc,Nouveau,Automatique,2019.0,3.0L,Porsche,Cayman,22.0,Compacte,Essence,470000.0,5900.0,7.0,0
+6afd5c9593934e16d5b59036,2026-11-25T15:55:29.701022+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2007.0,1.9L,Renault,Megane CC,6.0,Cabriolet,Diesel,17500.0,,19.0,0
+6af5cfdb28cf9f77de8d2433,2026-11-25T15:55:53.272462+00:00,tunis,Noir,Avec kilométrage,Automatique,2020.0,Inconnu,BMW,X1,6.0,4 x 4,Hybride essence,96000.0,150000.0,6.0,0
+6afd46d428cf9f77de90a1e1,2026-11-25T15:56:03.538892+00:00,sousse,Gris,Avec kilométrage,Manuelle,2021.0,<1.0L,Renault,Clio,5.0,Autres,Essence,34000.0,177000.0,5.0,0
+6afd333293934e16d5b582eb,2026-11-25T15:56:13.796591+00:00,kasserine,Gris,Avec kilométrage,Manuelle,2008.0,1.2L,Volkswagen,Polo,5.0,Inconnu,Essence,25000.0,,18.0,0
+6afd113e28cf9f77de909768,2026-11-25T15:56:44.808158+00:00,kairouan,Noir,Avec kilométrage,Manuelle,2024.0,1.2L,Mahindra,Hover,6.0,4 x 4,Essence,43000.0,79000.0,2.0,0
+6afcd7e393934e16d5b570ef,2026-11-25T15:56:55.087520+00:00,tunis,Bleu,Avec kilométrage,Automatique,2022.0,<1.0L,Seat,Ibiza,6.0,Compacte,Essence,52000.0,13000.0,4.0,0
+6afcd78f28cf9f77de908ac9,2026-11-25T15:57:05.368647+00:00,tunis,Noir,Avec kilométrage,Automatique,2011.0,1.7L,Audi,A4,18.0,Berline,Essence,50000.0,180000.0,15.0,0
+6afcc29993934e16d5b56791,2026-11-25T15:57:49.561796+00:00,sfax,Violet,Avec kilométrage,Automatique,,2.1L,Mercedes-Benz,230,6.0,Berline,Diesel,26000.0,210000.0,,0
+6afcbcda28cf9f77de907e91,2026-11-25T15:58:33.930210+00:00,nabeul,Gris,Nouveau,Manuelle,2021.0,<1.0L,Volkswagen,Polo,4.0,Compacte,Essence,49500.0,,5.0,0
+6afcba1b93934e16d5b562e2,2026-11-25T15:59:11.501111+00:00,tunis,Gris,Avec kilométrage,Manuelle,2017.0,1.6L,Volkswagen,Touran,7.0,Berline,Diesel,65000.0,,9.0,0
+6afca90428cf9f77de907349,2026-11-25T16:00:26.797925+00:00,sousse,Bleu,Avec kilométrage,Manuelle,1999.0,1.2L,Fiat,Punto,1.0,Compacte,Essence,13500.0,,27.0,0
+6afca66828cf9f77de907213,2026-11-25T16:00:50.415363+00:00,tunis,Gris,Avec kilométrage,Manuelle,2023.0,1.9L,Peugeot,Bipper,,4 x 4,Diesel,70000.0,40000.0,3.0,0
+6afc8f6828cf9f77de9067c5,2026-11-25T16:01:55.420323+00:00,ben-arous,Beige,Avec kilométrage,Automatique,2016.0,1.2L,Renault,Capture,6.0,Compacte,Essence,45000.0,77000.0,10.0,0
+6afc8de428cf9f77de906729,2026-11-25T16:02:16.140608+00:00,ben-arous,Blanc,Avec kilométrage,Automatique,2010.0,1.8L,Volkswagen,Passat,,Berline,Essence,41000.0,141974.0,16.0,0
+6afc8d5a93934e16d5b54c73,2026-11-25T16:02:26.413123+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2012.0,1.6L,Volkswagen,Golf,5.0,Inconnu,Diesel,40000.0,290000.0,14.0,0
+6afc884f28cf9f77de9064ee,2026-11-25T16:02:36.703892+00:00,sfax,Blanc,Avec kilométrage,Manuelle,2012.0,3.0L,Citroen,Berlingo,5.0,Berline,Diesel,28000.0,,14.0,0
+6afc7f7d93934e16d5b546fa,2026-11-25T16:03:00.384908+00:00,nabeul,Noir,Avec kilométrage,Manuelle,2008.0,1.9L,Volkswagen,Passat CC,6.0,Berline,Diesel,29500.0,400000.0,18.0,0
+6afc7ed193934e16d5b546be,2026-11-25T16:03:10.675960+00:00,ben-arous,Noir,Avec kilométrage,Automatique,2021.0,1.2L,Chevrolet,S-10,5.0,Berline,Essence,41000.0,237500.0,5.0,0
+6afc7bd293934e16d5b5459d,2026-11-25T16:03:21.007542+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,1999.0,3.0L,Peugeot,206,5.0,Compacte,Diesel,22000.0,240000.0,27.0,0
+6afc79fc28cf9f77de905eff,2026-11-25T16:03:31.308686+00:00,ariana,Blanc,Avec kilométrage,Automatique,2022.0,1.3L,Fiat,Doblo,5.0,Utilitaire,Diesel,30500.0,,4.0,0
+6afc784428cf9f77de905e58,2026-11-25T16:03:51.875698+00:00,ariana,Blanc,Avec kilométrage,Manuelle,2020.0,1.4L,Dacia,Dokker,6.0,Utilitaire,Diesel,26000.0,240000.0,6.0,0
+6afc769d28cf9f77de905d55,2026-11-25T16:04:02.121861+00:00,tunis,Noir,Non dédouanné,Automatique,2011.0,>4.0L,Mercedes-Benz,250,4.0,Berline,Essence,32000.0,,15.0,0
+6afc6f6e93934e16d5b53ef8,2026-11-25T16:04:12.689231+00:00,nabeul,Blanc,Avec kilométrage,Manuelle,2016.0,2.2L,Autres,Autres,,Inconnu,Diesel,35000.0,,10.0,0
+6afc6d5e93934e16d5b53df9,2026-11-25T16:04:23.041372+00:00,tunis,Bleu,Nouveau,Manuelle,2023.0,<1.0L,Renault,Clio,4.0,Compacte,Essence,34000.0,35000.0,3.0,0
+6afc660e28cf9f77de9053ae,2026-11-25T16:05:46.514456+00:00,ben-arous,Noir,Avec kilométrage,Automatique,2021.0,1.6L,Seat,Leon ST,5.0,Monospace,Diesel,80000.0,96000.0,5.0,0
+6afc5f6193934e16d5b53539,2026-11-25T16:06:20.572889+00:00,ariana,Noir,Avec kilométrage,Manuelle,2008.0,1.2L,Citroen,C3,4.0,Autres,Essence,24700.0,190000.0,18.0,0
+6afc58d093934e16d5b530d1,2026-11-25T16:06:30.875196+00:00,ariana,Rouge,Avec kilométrage,Manuelle,2015.0,>4.0L,Dacia,Sandero,5.0,Compacte,Essence,28000.0,212464.0,11.0,0
+6afc586428cf9f77de904b32,2026-11-25T16:06:41.186399+00:00,sousse,Gris,Avec kilométrage,Manuelle,2010.0,Inconnu,Peugeot,308,6.0,Compacte,Essence,23000.0,300000.0,16.0,0
+6afc57d228cf9f77de904ad2,2026-11-25T16:06:51.501195+00:00,tunis,Noir,Avec kilométrage,Automatique,2014.0,2.0L,Kia,Sportage,10.0,4 x 4,Essence,43000.0,231000.0,12.0,0
+6afc575728cf9f77de904a76,2026-11-25T16:07:03.502943+00:00,ariana,Noir,Avec kilométrage,Manuelle,2008.0,1.6L,Citroen,C5,,Berline,Diesel,25000.0,279110.0,18.0,0
+6afc54bd93934e16d5b52e1a,2026-11-25T16:07:27.216049+00:00,tunis,Orange,Avec kilométrage,Automatique,2022.0,<1.0L,Chery,Tiggo,,Utilitaire,Essence,43500.0,150000.0,4.0,0
+6afc52de28cf9f77de9047ac,2026-11-25T16:07:37.512476+00:00,sousse,Gris,Avec kilométrage,Manuelle,2012.0,1.6L,Citroen,C4,6.0,Cabriolet,Diesel,35000.0,300000.0,14.0,0
+6afc4f5f28cf9f77de904594,2026-11-25T16:07:47.905887+00:00,tunis,Gris,Avec kilométrage,Manuelle,2019.0,1.2L,Fiat,Panda,5.0,Compacte,Essence,28000.0,136000.0,7.0,0
+6afc4f2328cf9f77de904572,2026-11-25T16:07:58.212048+00:00,sousse,Blanc,Avec kilométrage,Automatique,2024.0,1.3L,Mercedes-Benz,Classe CLA,9.0,Berline,Hybride essence,140000.0,36650.0,2.0,0
+6afc4c4293934e16d5b52895,2026-11-25T16:08:35.157984+00:00,ariana,Blanc,Avec kilométrage,Automatique,2015.0,2.0L,Kia,Sportage,10.0,Compacte,Essence,64000.0,168000.0,11.0,0
+6afc450f28cf9f77de903ebf,2026-11-25T16:08:59.885775+00:00,ben-arous,Bleu,Avec kilométrage,Manuelle,2020.0,1.2L,Peugeot,308 SW,6.0,Autres,Essence,35000.0,131000.0,6.0,0
+6afc408f28cf9f77de903bd8,2026-11-25T16:09:23.502815+00:00,monastir,Gris,RS,Manuelle,1999.0,1.2L,Citroen,Saxo,4.0,Autres,Essence,9700.0,440000.0,27.0,0
+6afc3fc993934e16d5b5200f,2026-11-25T16:09:33.821359+00:00,ariana,Gris,Avec kilométrage,Automatique,2024.0,1.5L,BYD,F3,5.0,Berline,Hybride essence,89000.0,55000.0,2.0,0
+6afc3dd993934e16d5b51eb2,2026-11-25T16:09:44.482208+00:00,tunis,Vert,Avec kilométrage,Manuelle,1998.0,1.2L,Peugeot,106,5.0,Autres,Essence,10800.0,250000.0,28.0,0
+6afc3a3893934e16d5b51c3d,2026-11-25T16:10:05.446775+00:00,sousse,Rouge,Avec kilométrage,Automatique,2021.0,1.5L,Geely,GK-GL,5.0,4 x 4,Essence,47000.0,78000.0,5.0,0
+6afc323528cf9f77de9031fc,2026-11-25T16:11:14.064497+00:00,ben-arous,Gris,Nouveau,Manuelle,2020.0,1.6L,Volkswagen,Caddy,5.0,Autres,Diesel,48000.0,145000.0,6.0,0
+6afc2db828cf9f77de902e83,2026-11-25T16:12:19.374772+00:00,kairouan,Inconnu,Avec kilométrage,Automatique,2005.0,2.0L,Peugeot,407,8.0,Berline,Diesel,27500.0,,21.0,0
+6afc2d9393934e16d5b5131d,2026-11-25T16:12:29.695291+00:00,tunis,Noir,Avec kilométrage,Automatique,2020.0,1.4L,Mercedes-Benz,Classe A,7.0,Berline,Essence,85000.0,45800.0,6.0,0
+6afc2d8228cf9f77de902e5c,2026-11-25T16:12:53.468775+00:00,sousse,Noir,Avec kilométrage,Manuelle,2021.0,<1.0L,Renault,Clio,5.0,Compacte,Essence,38000.0,230000.0,5.0,0
+6afc291993934e16d5b50fe3,2026-11-25T16:13:04.178530+00:00,ariana,Noir,Avec kilométrage,Automatique,2020.0,1.2L,Kia,Kia.Picanto,5.0,Compacte,Essence,37500.0,82000.0,6.0,0
+6afc25c728cf9f77de9028c3,2026-11-25T16:13:51.264573+00:00,gabs,Rouge,Avec kilométrage,Manuelle,2019.0,1.2L,Kia,Rio,5.0,Compacte,Essence,48000.0,,7.0,0
+6afc1eef93934e16d5b50869,2026-11-25T16:14:25.555771+00:00,mahdia,Gris,Avec kilométrage,Manuelle,2014.0,1.2L,lancia,Ypsilon,4.0,Autres,Essence,11111.0,,12.0,0
+6afc195a93934e16d5b50488,2026-11-25T16:14:49.140516+00:00,sousse,Noir,Avec kilométrage,Automatique,2017.0,1.5L,BMW,Serie 3,7.0,Berline,Essence,57000.0,219000.0,9.0,0
+6afc179028cf9f77de901e5c,2026-11-25T16:15:12.763021+00:00,tunis,Bleu,Avec kilométrage,Automatique,2021.0,1.5L,Haval,jolion,9.0,Autres,Essence,62000.0,,5.0,0
+6afc163828cf9f77de901d4d,2026-11-25T16:15:23.162522+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2013.0,1.2L,Fiat,Punto,4.0,Berline,Essence,27000.0,243000.0,13.0,0
+6afc14cd93934e16d5b500fb,2026-11-25T16:15:34.301533+00:00,nabeul,Bleu,Avec kilométrage,Automatique,2019.0,<1.0L,Volkswagen,UP,4.0,Berline,Essence,33500.0,,7.0,0
+6afc11de28cf9f77de9019f0,2026-11-25T16:15:58.235698+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2022.0,2.0L,Ford,Focus,6.0,Autres,Hybride,68000.0,57000.0,4.0,0
+6afc0e1093934e16d5b4fc59,2026-11-25T16:16:32.338058+00:00,monastir,Blanc,Avec kilométrage,Manuelle,2024.0,<1.0L,Hyundai,I 10,4.0,Compacte,Essence,41500.0,39200.0,2.0,0
+6afc041028cf9f77de9012e9,2026-11-25T16:17:24.388004+00:00,monastir,Beige,Non dédouanné,Manuelle,1984.0,2.0L,Peugeot,404,9.0,Compacte,Diesel,6000.0,9999.0,42.0,0
+6afbfdf693934e16d5b4f539,2026-11-25T16:17:34.734695+00:00,sfax,Noir,Avec kilométrage,Automatique,2003.0,2.0L,Mercedes-Benz,Classe E,8.0,Compacte,Diesel,22222.0,500048.0,23.0,0
+6afbeb5593934e16d5b4efcc,2026-11-25T16:18:08.675060+00:00,sousse,Noir,Avec kilométrage,Manuelle,2022.0,1.2L,Peugeot,2008,6.0,Autres,Essence,67000.0,62000.0,4.0,0
+6afb85d628cf9f77de8ff39a,2026-11-25T16:18:29.309280+00:00,tunis,Noir,Avec kilométrage,Automatique,2013.0,1.2L,Renault,Symbol,,Compacte,Essence,31700.0,168000.0,13.0,0
+6afb7f9b28cf9f77de8ff0ca,2026-11-25T16:19:00.175385+00:00,tunis,Noir,Avec kilométrage,Manuelle,2015.0,1.2L,Fiat,Grande Punto,4.0,Compacte,Essence,27000.0,131000.0,11.0,0
+6afb770628cf9f77de8febf9,2026-11-25T16:19:10.500119+00:00,ariana,Inconnu,Avec kilométrage,Manuelle,2014.0,Inconnu,Hyundai,Accent,6.0,Inconnu,Essence,31000.0,230000.0,12.0,0
+6afb758993934e16d5b4ce9d,2026-11-25T16:19:20.803292+00:00,sfax,Gris,Avec kilométrage,Manuelle,2008.0,1.4L,Volkswagen,Golf,5.0,Autres,Essence,36000.0,226000.0,18.0,0
+6afb57f493934e16d5b4bbff,2026-11-25T16:20:18.320290+00:00,gafsa,Gris,Avec kilométrage,Manuelle,2022.0,1.2L,Hyundai,I 20,5.0,Autres,Essence,57500.0,42000.0,4.0,0
+6afb543b28cf9f77de8fd683,2026-11-25T16:20:49.793756+00:00,tunis,Blanc,Nouveau,Automatique,2022.0,<1.0L,Seat,Ibiza,6.0,Compacte,Essence,48000.0,160000.0,4.0,0
+6afb530293934e16d5b4b8cc,2026-11-25T16:21:00.387470+00:00,ben-arous,Noir,Avec kilométrage,Automatique,2021.0,1.2L,Chevrolet,SSR,5.0,Berline,Essence,41000.0,237000.0,5.0,0
+6afb52d293934e16d5b4b8ac,2026-11-25T16:21:10.767544+00:00,tataouine,Noir,Nouveau,Automatique,2017.0,2.0L,Mercedes-Benz,Classe GLC,9.0,Autres,Diesel,12345.0,,9.0,0
+6afb4fd693934e16d5b4b6c3,2026-11-25T16:21:34.868505+00:00,mdenine,Bleu,Avec kilométrage,Automatique,2018.0,2.4L,Toyota,Hilux,8.0,Pick up,Diesel,160000.0,69000.0,8.0,0
+6afb4e4f28cf9f77de8fd2c1,2026-11-25T16:21:45.926213+00:00,monastir,Blanc,Avec kilométrage,Manuelle,2020.0,1.2L,Citroen,C3,4.0,Berline,Essence,39500.0,90000.0,6.0,0
+6afb4dcf28cf9f77de8fd274,2026-11-25T16:21:56.178939+00:00,ariana,Noir,Avec kilométrage,Manuelle,2016.0,<1.0L,Ford,Focus,,Compacte,Essence,35000.0,,10.0,0
+6afb4aae28cf9f77de8fd0d1,2026-11-25T16:22:08.525377+00:00,tunis,Gris,Avec kilométrage,Manuelle,2014.0,1.6L,Ford,Mondeo,7.0,Compacte,Essence,33000.0,,12.0,0
+6afb475393934e16d5b4b1e5,2026-11-25T16:22:20.554960+00:00,kasserine,Bleu,Avec kilométrage,Manuelle,2003.0,2.0L,Volkswagen,Passat,8.0,Berline,Essence,26000.0,,23.0,0
+6afb462128cf9f77de8fce8a,2026-11-25T16:22:31.876207+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2021.0,1.2L,Mitsubishi,Lancer,4.0,Berline,Essence,34500.0,84000.0,5.0,0
+6afb3fc693934e16d5b4ae6e,2026-11-25T16:22:54.444155+00:00,sousse,Doré,Avec kilométrage,Manuelle,2014.0,1.2L,Ford,Fiesta,5.0,Berline,Essence,27000.0,285000.0,12.0,0
+6afb370728cf9f77de8fc5e2,2026-11-25T16:23:43.951108+00:00,gabs,Gris,Avec kilométrage,Manuelle,2021.0,1.6L,Seat,Arosa,6.0,Compacte,Essence,58000.0,136000.0,5.0,0
+6afb36ae28cf9f77de8fc597,2026-11-25T16:23:54.226490+00:00,sidi-bouzid,Beige,Avec kilométrage,Manuelle,2014.0,1.2L,Renault,Symbol,5.0,Berline,Essence,27000.0,,12.0,0
+6afb289e28cf9f77de8fbee2,2026-11-25T16:25:15.051731+00:00,tunis,Gris,Avec kilométrage,Automatique,2024.0,1.5L,Volkswagen,Golf 8,7.0,Compacte,Essence,48000.0,,2.0,0
+6afb23e693934e16d5b49e75,2026-11-25T16:25:25.407328+00:00,tunis,Noir,Avec kilométrage,Automatique,2024.0,<1.0L,Seat,Ibiza,7.0,Compacte,Essence,78000.0,36000.0,2.0,0
+6afb1d7393934e16d5b49ace,2026-11-25T16:26:09.871541+00:00,sfax,Bleu,Avec kilométrage,Manuelle,2008.0,1.6L,Mercedes-Benz,Classe C,9.0,Berline,Essence,41900.0,242000.0,18.0,0
+6afb150693934e16d5b495a1,2026-11-25T16:26:40.738540+00:00,nabeul,Gris,Avec kilométrage,Manuelle,2008.0,1.9L,Volkswagen,Golf,6.0,Autres,Diesel,27000.0,393000.0,18.0,0
+6afb143793934e16d5b4951e,2026-11-25T16:26:51.027893+00:00,ben-arous,Rouge,Avec kilométrage,Manuelle,2010.0,1.4L,Peugeot,307,5.0,Autres,Diesel,18000.0,,16.0,0
+6afb109328cf9f77de8fafad,2026-11-25T16:27:15.025325+00:00,ben-arous,Bleu,Avec kilométrage,Automatique,2014.0,2.0L,BMW,Serie 3,10.0,Compacte,Essence,67000.0,128000.0,12.0,0
+6afb0b4128cf9f77de8fabdf,2026-11-25T16:27:25.374020+00:00,nabeul,Noir,Avec kilométrage,Automatique,2022.0,1.6L,Hyundai,Tucson,10.0,4 x 4,Essence,110000.0,62000.0,4.0,0
+6afb04c428cf9f77de8fa725,2026-11-25T16:27:59.360552+00:00,nabeul,Gris,Avec kilométrage,Automatique,2022.0,1.6L,Hyundai,Tucson,10.0,Autres,Essence,95000.0,61000.0,4.0,0
+6afb04a893934e16d5b48a11,2026-11-25T16:28:09.793095+00:00,ariana,Blanc,Avec kilométrage,Automatique,2015.0,2.0L,BMW,X3,9.0,4 x 4,Essence,69000.0,168000.0,11.0,0
+6af87beb93934e16d5b3723b,2026-11-25T16:28:33.360994+00:00,tunis,Gris,Avec kilométrage,Automatique,2023.0,1.4L,Volkswagen,Golf,8.0,Autres,Hybride,103000.0,95000.0,3.0,0
+6afaf91128cf9f77de8f9e95,2026-11-25T16:28:57.031575+00:00,tunis,Argent,Nouveau,Manuelle,2013.0,1.2L,Citroen,DS3,5.0,Compacte,Essence,35000.0,59000.0,13.0,0
+6afaf8bc93934e16d5b48145,2026-11-25T16:29:07.298873+00:00,mahdia,Bleu,Avec kilométrage,Manuelle,2014.0,1.2L,Ford,Fiesta,5.0,Autres,Essence,33500.0,180000.0,12.0,0
+6afaf8bb28cf9f77de8f9e4e,2026-11-25T16:29:18.156563+00:00,mdenine,Blanc,Inconnu,Automatique,2023.0,1.2L,Hyundai,I 10,5.0,Berline,Essence,44000.0,155000.0,3.0,0
+6afaf06328cf9f77de8f988a,2026-11-25T16:29:54.999095+00:00,nabeul,Gris,Avec kilométrage,Manuelle,2011.0,1.2L,Fiat,Punto,5.0,Compacte,Essence,21800.0,227841.0,15.0,0
+6afaf19e93934e16d5b47c32,2026-11-25T16:30:18.824184+00:00,sfax,Bleu,Avec kilométrage,Manuelle,2003.0,2.2L,Renault,Vel Satis,7.0,Berline,Diesel,17500.0,289000.0,23.0,0
+6afaf04628cf9f77de8f9876,2026-11-25T16:30:29.133276+00:00,sousse,Vert,Avec kilométrage,Manuelle,2001.0,>4.0L,Renault,Clio,4.0,Compacte,Essence,16500.0,400000.0,25.0,0
+6afaefa293934e16d5b47aec,2026-11-25T16:30:40.129314+00:00,nabeul,Gris,Avec kilométrage,Manuelle,2015.0,1.6L,Volkswagen,Golf,5.0,Berline,Diesel,38800.0,280000.0,11.0,0
+6afae5a328cf9f77de8f90c6,2026-11-25T16:31:45.554432+00:00,nabeul,Gris,Nouveau,Manuelle,2022.0,1.2L,Hyundai,I 20,5.0,Compacte,Essence,50000.0,80162.0,4.0,0
+6afadd4593934e16d5b46d33,2026-11-25T16:32:38.389936+00:00,ariana,Gris,Avec kilométrage,Manuelle,2009.0,1.2L,Citroen,C3,4.0,Inconnu,Essence,20998.0,220000.0,17.0,0
+6afada6393934e16d5b46b12,2026-11-25T16:33:02.857471+00:00,mdenine,Blanc,Avec kilométrage,Manuelle,2007.0,2.0L,Fiat,Scudo,,Inconnu,Diesel,10500.0,,19.0,0
+6afad5d793934e16d5b46746,2026-11-25T16:33:25.061859+00:00,ariana,Noir,Avec kilométrage,Manuelle,2009.0,<1.0L,Volkswagen,Polo,4.0,Compacte,Essence,24000.0,,17.0,0
+6afad1bb93934e16d5b46440,2026-11-25T16:33:50.644970+00:00,sousse,Gris,Avec kilométrage,Manuelle,2021.0,<1.0L,Seat,Arosa,5.0,Autres,Essence,69000.0,50613.0,5.0,0
+6afacda793934e16d5b46127,2026-11-25T16:34:33.326198+00:00,tunis,Autre,Avec kilométrage,Automatique,2016.0,>4.0L,Porsche,Cayenne,15.0,Autres,Diesel,139000.0,302000.0,10.0,0
+6afaccf293934e16d5b460b9,2026-11-25T16:34:43.777575+00:00,tunis,Noir,Avec kilométrage,Manuelle,1999.0,1.4L,Peugeot,206,5.0,Compacte,Essence,12800.0,215000.0,27.0,0
+6afacaba28cf9f77de8f7c4c,2026-11-25T16:34:54.522651+00:00,tunis,Gris,Nouveau,Manuelle,2023.0,1.2L,Peugeot,208,5.0,Berline,Essence,42500.0,69000.0,3.0,0
+6afac9af28cf9f77de8f7b8d,2026-11-25T16:35:05.431616+00:00,tunis,Noir,Nouveau,Manuelle,2023.0,<1.0L,Dacia,Logan,5.0,Berline,Essence,42500.0,50000.0,3.0,0
+6afac6e693934e16d5b45bc4,2026-11-25T16:35:26.406972+00:00,tunis,Rouge,Inconnu,Manuelle,,Inconnu,Peugeot,106,,Inconnu,Essence,11000.0,,,0
+6afac5e693934e16d5b45b17,2026-11-25T16:35:51.582882+00:00,tunis,Gris,Avec kilométrage,Manuelle,2020.0,Inconnu,Seat,Leon,6.0,Berline,Essence,55000.0,156000.0,6.0,0
+6afac56d28cf9f77de8f786a,2026-11-25T16:36:03.256690+00:00,tunis,Blanc,Nouveau,Manuelle,2023.0,1.2L,Hyundai,Grand i10,5.0,Berline,Essence,43500.0,60000.0,3.0,0
+6afabe8828cf9f77de8f747c,2026-11-25T16:36:36.290368+00:00,tunis,Noir,Avec kilométrage,Manuelle,2017.0,1.2L,Kia,Rio,5.0,Compacte,Essence,38500.0,180000.0,9.0,0
+6afabb9028cf9f77de8f72d0,2026-11-25T16:36:47.606107+00:00,sfax,Noir,Nouveau,Manuelle,2014.0,1.2L,Seat,Ibiza,5.0,Inconnu,Essence,25600.0,219000.0,12.0,0
+6afab44093934e16d5b4517f,2026-11-25T16:37:33.161120+00:00,ben-arous,Noir,Avec kilométrage,Automatique,2021.0,1.2L,Chevrolet,S-10,5.0,Berline,Essence,41000.0,237000.0,5.0,0
+6afab2db28cf9f77de8f6e91,2026-11-25T16:37:43.516078+00:00,sousse,Blanc,Avec kilométrage,Automatique,2022.0,1.5L,MG,ZS,6.0,Autres,Essence,67000.0,44000.0,4.0,0
+6afa2fca28cf9f77de8f4bb4,2026-11-25T16:38:15.610232+00:00,siliana,Blanc,Avec kilométrage,Manuelle,2009.0,2.0L,Citroen,Berlingo,2.0,Compacte,Diesel,18500.0,140000.0,17.0,0
+6afa2b5893934e16d5b42c4a,2026-11-25T16:38:26.109531+00:00,bja,Beige,Avec kilométrage,Automatique,1984.0,2.1L,Peugeot,504,8.0,Berline,Diesel,7000.0,200000.0,42.0,0
+6afa229993934e16d5b428ce,2026-11-25T16:39:05.314592+00:00,ariana,Beige,Avec kilométrage,Manuelle,2007.0,1.2L,Renault,Clio,5.0,Berline,Essence,24000.0,294000.0,19.0,0
+6afa1f5528cf9f77de8f44dd,2026-11-25T16:39:15.708160+00:00,tunis,Noir,Avec kilométrage,Manuelle,2020.0,Inconnu,Peugeot,208,4.0,Compacte,Essence,33000.0,72000.0,6.0,0
+6afa16b193934e16d5b422f4,2026-11-25T16:40:17.980954+00:00,ariana,Noir,Avec kilométrage,Automatique,2021.0,2.0L,MG,HS,14.0,4 x 4,Essence,94000.0,64500.0,5.0,0
+6afa15ed28cf9f77de8f405f,2026-11-25T16:40:39.262442+00:00,sfax,Blanc,Nouveau,Manuelle,2021.0,<1.0L,Seat,Ibiza,4.0,Berline,Essence,43000.0,99000.0,5.0,0
+6afa126028cf9f77de8f3ec7,2026-11-25T16:41:13.363144+00:00,gafsa,Noir,Avec kilométrage,Automatique,2022.0,1.4L,Volkswagen,Golf 8,8.0,Inconnu,Hybride essence,85000.0,98000.0,4.0,0
+6afa049d93934e16d5b41901,2026-11-25T16:42:19.176450+00:00,ben-arous,Vert,Avec kilométrage,Automatique,1991.0,1.2L,Renault,Clio,4.0,Compacte,Essence,6500.0,11111.0,35.0,0
+6afa01f793934e16d5b41763,2026-11-25T16:42:29.422301+00:00,ariana,Noir,Avec kilométrage,Automatique,2022.0,1.8L,Mercedes-Benz,Classe A,7.0,Berline,Essence,90000.0,65000.0,4.0,0
+6af9f9b693934e16d5b4130b,2026-11-25T16:43:41.306430+00:00,ariana,Gris,Avec kilométrage,Manuelle,1995.0,1.4L,Renault,19,7.0,Berline,Essence,13500.0,70000.0,31.0,0
+6af9f7e393934e16d5b411e9,2026-11-25T16:44:41.187836+00:00,mdenine,Blanc,Nouveau,Manuelle,2022.0,1.5L,Renault,Express,5.0,Utilitaire,Diesel,44000.0,135000.0,4.0,0
+6af9f5f528cf9f77de8f2ed0,2026-11-25T16:44:51.761028+00:00,sfax,Argent,Nouveau,Automatique,2023.0,1.4L,Volkswagen,Tiguan,8.0,Berline,Hybride essence,11111.0,,3.0,0
+6af9f4e328cf9f77de8f2e45,2026-11-25T16:45:02.307428+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2022.0,1.4L,Suzuki,Swift,6.0,Berline,Essence,36000.0,135000.0,4.0,0
+6af9eec228cf9f77de8f2ab8,2026-11-25T16:45:36.415868+00:00,mdenine,Gris,Nouveau,Manuelle,,<1.0L,Renault,Capture,5.0,Berline,Essence,68000.0,23400.0,,0
+6af9edfb93934e16d5b40c37,2026-11-25T16:45:46.666765+00:00,ariana,Noir,Avec kilométrage,Automatique,2006.0,>4.0L,BMW,X5,20.0,Berline,Essence,26000.0,258000.0,20.0,0
+6af9ebb093934e16d5b40abf,2026-11-25T16:46:07.216491+00:00,ariana,Gris,Nouveau,Automatique,2013.0,1.6L,Nissan,Juke,6.0,Berline,Essence,34000.0,218000.0,13.0,0
+6af9e93528cf9f77de8f2714,2026-11-25T16:46:17.915780+00:00,nabeul,Bleu,Nouveau,Automatique,1995.0,1.2L,Renault,Clio,4.0,Autres,Essence,4000.0,100000.0,31.0,0
+6af9e8ea93934e16d5b408d0,2026-11-25T16:46:29.524306+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2017.0,2.5L,Isuzu,D-MAX,8.0,Pick up,Diesel,87000.0,154000.0,9.0,0
+6af9e48c28cf9f77de8f2420,2026-11-25T16:46:51.949603+00:00,bizerte,Blanc,Avec kilométrage,Automatique,2011.0,1.6L,Renault,Megane Estate,6.0,Compacte,Diesel,13000.0,,15.0,0
+6af9b61093934e16d5b3ef5e,2026-11-25T16:49:49.290567+00:00,sousse,Noir,Avec kilométrage,Automatique,2005.0,3.0L,Lexus,.Lexus,16.0,Berline,Essence,42000.0,102858.0,21.0,0
+6af9b19328cf9f77de8f0ab7,2026-11-25T16:50:26.813622+00:00,tunis,Noir,Avec kilométrage,Manuelle,2024.0,3.0L,Volkswagen,T-ROC,5.0,Utilitaire,Essence,72000.0,27000.0,2.0,0
+6af9b12f93934e16d5b3ed0d,2026-11-25T16:50:44.654945+00:00,ariana,Bleu,Avec kilométrage,Manuelle,2020.0,1.6L,Peugeot,301,6.0,Berline,Diesel,36500.0,550000.0,6.0,0
+6af9b03628cf9f77de8f0a08,2026-11-25T16:51:12.485904+00:00,sfax,Blanc,Avec kilométrage,Manuelle,2010.0,1.2L,Seat,Ibiza,5.0,Berline,Essence,20000.0,194000.0,16.0,0
+6af9b00693934e16d5b3ec7f,2026-11-25T16:51:24.708816+00:00,sousse,Gris,Avec kilométrage,Manuelle,2001.0,Inconnu,Peugeot,206,,Inconnu,Essence,10500.0,,25.0,0
+6af9adfb28cf9f77de8f090b,2026-11-25T16:51:35.905348+00:00,tunis,Gris,Nouveau,Manuelle,2021.0,Inconnu,Peugeot,208,5.0,Compacte,Essence,43000.0,29000.0,5.0,0
+6af9aa8693934e16d5b3e9d6,2026-11-25T16:52:35.894691+00:00,nabeul,Noir,Avec kilométrage,Manuelle,2010.0,1.4L,Peugeot,308,,Berline,Essence,22000.0,310000.0,16.0,0
+6af9a89093934e16d5b3e8c4,2026-11-25T16:52:46.848357+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2004.0,1.4L,Peugeot,206,4.0,Autres,Diesel,13000.0,,22.0,0
+6af9a0bf28cf9f77de8f015c,2026-11-25T16:53:44.991389+00:00,tunis,Noir,Avec kilométrage,Automatique,2024.0,1.4L,Audi,A3,8.0,Compacte,Essence,110000.0,34000.0,2.0,0
+6af99a4693934e16d5b3e088,2026-11-25T16:54:57.570134+00:00,ben-arous,Bleu,Avec kilométrage,Manuelle,2017.0,1.6L,Ssangyong,Tivoli,7.0,4 x 4,Diesel,52000.0,150000.0,9.0,0
+6af99a2a93934e16d5b3e078,2026-11-25T16:55:10.774135+00:00,ben-arous,Beige,Avec kilométrage,Manuelle,2012.0,1.6L,Peugeot,508,9.0,Berline,Essence,36000.0,,14.0,0
+6af9934b28cf9f77de8ef8f6,2026-11-25T16:55:43.261451+00:00,mdenine,Noir,Nouveau,Automatique,2022.0,2.0L,Jeep,Wrangler,17.0,4 x 4,Hybride essence,165000.0,85000.0,4.0,0
+6af9928a93934e16d5b3db62,2026-11-25T16:55:53.997148+00:00,ben-arous,Gris,Nouveau,Manuelle,2011.0,1.6L,Volkswagen,Golf,6.0,Inconnu,Diesel,35000.0,,15.0,0
+6af98d5e93934e16d5b3d8a6,2026-11-25T16:56:33.650509+00:00,nabeul,Noir,Avec kilométrage,Manuelle,2007.0,1.9L,Volkswagen,Passat,6.0,Berline,Diesel,28000.0,245000.0,19.0,0
+6af98c7493934e16d5b3d807,2026-11-25T16:56:44.116353+00:00,mdenine,Noir,Nouveau,Automatique,2016.0,2.0L,Mercedes-Benz,Classe GLA,7.0,Compacte,Diesel,80000.0,122542.0,10.0,0
+6af9898e93934e16d5b3d649,2026-11-25T16:57:10.606157+00:00,nabeul,Rouge,Avec kilométrage,Manuelle,2023.0,1.2L,Hyundai,I 10,5.0,Autres,Essence,37000.0,174000.0,3.0,0
+6af9804493934e16d5b3d148,2026-11-25T16:57:37.091129+00:00,ben-arous,Doré,Avec kilométrage,Automatique,2023.0,1.5L,Geely,GK-GT,10.0,Autres,Essence,70000.0,89000.0,3.0,0
+6af9826c93934e16d5b3d28d,2026-11-25T16:57:47.968943+00:00,nabeul,Blanc,Nouveau,Manuelle,2020.0,<1.0L,Volkswagen,Polo,4.0,Compacte,Inconnu,12340.0,,6.0,0
+6af97a1293934e16d5b3cde4,2026-11-25T16:58:38.575147+00:00,ariana,Bleu,Avec kilométrage,Manuelle,,Inconnu,Opel,Corsa,,Inconnu,Essence,11000.0,,,0
+6af978e993934e16d5b3cd65,2026-11-25T16:59:00.135124+00:00,gabs,Noir,Nouveau,Manuelle,2019.0,<1.0L,Kia,Picanto,,Inconnu,Inconnu,30000.0,185000.0,7.0,0
+6af976d593934e16d5b3cc5a,2026-11-25T16:59:13.109303+00:00,nabeul,Noir,Avec kilométrage,Manuelle,2008.0,1.4L,Peugeot,207,4.0,Compacte,Diesel,27500.0,180000.0,18.0,0
+6af976cc28cf9f77de8ee99f,2026-11-25T16:59:52.954066+00:00,tunis,Noir,Avec kilométrage,Manuelle,2009.0,1.6L,BMW,Serie 3,7.0,Berline,Essence,38000.0,250000.0,17.0,0
+6af96e9693934e16d5b3c86a,2026-11-25T17:01:16.498732+00:00,nabeul,Blanc,Nouveau,Manuelle,2013.0,1.7L,Kia,Sportage,7.0,Monospace,Diesel,42000.0,305000.0,13.0,0
+6af965bc93934e16d5b3c47a,2026-11-25T17:01:29.774482+00:00,tunis,Noir,Avec kilométrage,Manuelle,2006.0,1.6L,Volkswagen,Passat,7.0,Berline,Essence,28000.0,255000.0,20.0,0
+6af9615a93934e16d5b3c2c0,2026-11-25T17:02:42.037007+00:00,sousse,Gris,Avec kilométrage,Manuelle,2021.0,<1.0L,Renault,Renault.Clio,5.0,Autres,Essence,34000.0,177000.0,5.0,0
+6af8e1b393934e16d5b3a37a,2026-11-25T17:04:26.834806+00:00,tataouine,Bleu,Avec kilométrage,Manuelle,2008.0,1.2L,Fiat,Grande Punto,5.0,Berline,Essence,15500.0,300000.0,18.0,0
+6af8d70428cf9f77de8ebbd0,2026-11-25T17:05:53.539076+00:00,ben-arous,Bleu,Avec kilométrage,Manuelle,2018.0,1.5L,Mazda,3,6.0,Compacte,Essence,47000.0,,8.0,0
+6af8d1ea93934e16d5b39cbf,2026-11-25T17:06:17.466448+00:00,sfax,Noir,Avec kilométrage,Manuelle,2006.0,1.9L,Renault,Megane,5.0,Berline,Diesel,13000.0,,20.0,0
+6af8ce5028cf9f77de8eb7a5,2026-11-25T17:06:50.457371+00:00,la-manouba,Blanc,Avec kilométrage,Manuelle,,1.5L,Renault,Clio,6.0,Inconnu,Diesel,21700.0,194000.0,,0
+6af8ba8228cf9f77de8eac51,2026-11-25T17:08:07.601160+00:00,tunis,Gris,Avec kilométrage,Manuelle,2017.0,1.6L,Volkswagen,Touran,6.0,Berline,Diesel,65000.0,,9.0,0
+6af8b36b28cf9f77de8ea85f,2026-11-25T17:08:18.050730+00:00,sousse,Noir,Avec kilométrage,Manuelle,2016.0,1.2L,Ford,Fiesta,5.0,Autres,Essence,31800.0,128000.0,10.0,0
+6af8ad9c28cf9f77de8ea51e,2026-11-25T17:08:38.666558+00:00,ariana,Gris,Avec kilométrage,Manuelle,2008.0,Inconnu,Volkswagen,Polo,4.0,Inconnu,Essence,25000.0,200000.0,18.0,0
+6af8a17193934e16d5b382a1,2026-11-25T17:50:04.204645+00:00,tunis,Noir,Nouveau,Automatique,2024.0,1.3L,Mercedes-Benz,Classe A,9.0,Berline,Essence,150000.0,27500.0,2.0,0
+6af8a01593934e16d5b3821b,2026-11-25T17:50:19.026541+00:00,sousse,Blanc,Avec kilométrage,Manuelle,2021.0,<1.0L,Seat,Ibiza,4.0,Compacte,Essence,53500.0,133000.0,5.0,0
+6af89e5528cf9f77de8e9cb9,2026-11-25T17:50:46.102808+00:00,tunis,Noir,Avec kilométrage,Manuelle,2012.0,1.4L,Citroen,C4,6.0,Compacte,Essence,22900.0,300000.0,14.0,0
+6af8999c93934e16d5b37edc,2026-11-25T17:50:58.115066+00:00,sousse,Gris,Nouveau,Automatique,2022.0,1.3L,Mercedes-Benz,Classe CLA,8.0,Berline,Hybride essence,94990.0,108000.0,4.0,0
+6af897f728cf9f77de8e9941,2026-11-25T17:51:18.563598+00:00,kairouan,Rouge,Avec kilométrage,Manuelle,2015.0,<1.0L,Renault,Clio,5.0,Compacte,Essence,31495.0,183500.0,11.0,0
+6af8947d93934e16d5b37c3b,2026-11-25T17:51:56.505481+00:00,ben-arous,Vert,Avec kilométrage,Manuelle,2004.0,1.2L,Fiat,Siena,5.0,Autres,Essence,16000.0,460000.0,22.0,0
+6af8937d93934e16d5b37bc1,2026-11-25T17:52:13.266430+00:00,sousse,Blanc,Avec kilométrage,Automatique,2023.0,1.5L,Geely,MK-GT,10.0,4 x 4,Essence,74000.0,127000.0,3.0,0
+6af8855693934e16d5b37622,2026-11-25T17:56:13.122625+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2011.0,1.2L,Volkswagen,Golf 6,5.0,Compacte,Essence,41000.0,220000.0,15.0,0
+6af875ba93934e16d5b36f73,2026-11-25T17:57:22.247271+00:00,sfax,Blanc,Avec kilométrage,Manuelle,2015.0,1.2L,Volkswagen,Golf 7,5.0,Compacte,Essence,38000.0,,11.0,0
+6af874a693934e16d5b36ef2,2026-11-25T17:57:34.655547+00:00,la-manouba,Noir,Avec kilométrage,Manuelle,2023.0,1.5L,MG,5,6.0,Berline,Essence,52000.0,46874.0,3.0,0
+6af8715b28cf9f77de8e8852,2026-11-25T17:58:01.225968+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2012.0,1.6L,Citroen,Jumpy,5.0,Utilitaire,Diesel,17800.0,150000.0,14.0,0
+6af86a4428cf9f77de8e84a7,2026-11-25T17:58:12.958064+00:00,bja,Gris,Nouveau,Manuelle,2023.0,1.9L,Suzuki,Swift,5.0,Compacte,Essence,42000.0,96000.0,3.0,0
+6af8685c93934e16d5b368cf,2026-11-25T17:58:59.426512+00:00,ariana,Gris,Avec kilométrage,Manuelle,2020.0,<1.0L,Kia,Picanto,4.0,Compacte,Essence,37000.0,78000.0,6.0,0
+6af8652993934e16d5b36729,2026-11-25T17:59:11.387799+00:00,ariana,Vert,Avec kilométrage,Manuelle,2001.0,3.0L,Jaguar,S-Type,17.0,Berline,Essence,68000.0,41000.0,25.0,0
+6af8558128cf9f77de8e7993,2026-11-25T18:00:12.719542+00:00,kairouan,Bleu,Nouveau,Manuelle,2019.0,2.5L,Toyota,Yaris,,Autres,Diesel,100000.0,0.0,7.0,0
+6af8519328cf9f77de8e77d6,2026-11-25T18:00:25.496254+00:00,tunis,Noir,Avec kilométrage,Manuelle,2018.0,<1.0L,Dacia,Sandero,5.0,Autres,Essence,45000.0,150000.0,8.0,0
+6af84e7793934e16d5b35b76,2026-11-25T18:00:37.471936+00:00,sousse,Rouge,Avec kilométrage,Automatique,2020.0,1.2L,Toyota,Corolla,,Compacte,Essence,65000.0,130000.0,6.0,0
+6af84a5393934e16d5b3599e,2026-11-25T18:01:14.130955+00:00,tunis,Noir,Avec kilométrage,Manuelle,2007.0,Inconnu,Fiat,Punto,5.0,Autres,Essence,20500.0,355000.0,19.0,0
+6af84a1828cf9f77de8e748e,2026-11-25T18:01:24.800393+00:00,sfax,Rouge,Avec kilométrage,Manuelle,2013.0,1.2L,Fiat,Panda,4.0,Inconnu,Essence,28000.0,145000.0,13.0,0
+6af8494993934e16d5b35921,2026-11-25T18:01:35.633685+00:00,tunis,Blanc,Avec kilométrage,Automatique,2014.0,1.8L,Mercedes-Benz,Classe C,8.0,Berline,Essence,75000.0,,12.0,0
+6af763fa28cf9f77de8e1f80,2026-11-25T18:01:50.413641+00:00,tunis,Noir,Nouveau,Automatique,2011.0,1.8L,Volkswagen,Passat,9.0,Berline,Essence,29000.0,145000.0,15.0,0
+6af846c528cf9f77de8e7315,2026-11-25T18:02:02.652041+00:00,sfax,Blanc,Avec kilométrage,Manuelle,2010.0,1.5L,Renault,Megane,6.0,Compacte,Diesel,30000.0,274000.0,16.0,0
+6af83bbf93934e16d5b351f9,2026-11-25T18:02:45.594732+00:00,kasserine,Bleu,Avec kilométrage,Manuelle,2016.0,1.4L,Mazda,3,6.0,Inconnu,Essence,40000.0,220000.0,10.0,0
+6af83b3228cf9f77de8e6d11,2026-11-25T18:02:59.591300+00:00,tunis,Noir,Avec kilométrage,Manuelle,2019.0,1.2L,Peugeot,208,5.0,Compacte,Essence,33000.0,74000.0,7.0,0
+6af838bb28cf9f77de8e6b72,2026-11-25T18:03:14.187549+00:00,bizerte,Noir,Avec kilométrage,Manuelle,2008.0,1.2L,Volkswagen,Polo,4.0,Compacte,Essence,22000.0,380000.0,18.0,0
+6af8337f28cf9f77de8e689a,2026-11-25T18:03:51.572372+00:00,kasserine,Blanc,Nouveau,Manuelle,2015.0,2.5L,Isuzu,D-MAX,,Autres,Diesel,123456.0,248000.0,11.0,0
+6af8323328cf9f77de8e67de,2026-11-25T18:04:03.089919+00:00,tunis,Gris,Avec kilométrage,Automatique,2015.0,1.6L,Mercedes-Benz,Classe GLA,8.0,Compacte,Essence,98000.0,171000.0,11.0,0
+6af8308e28cf9f77de8e66ea,2026-11-25T18:04:38.399398+00:00,mdenine,Bleu,Nouveau,Manuelle,2020.0,<1.0L,Volkswagen,Polo,4.0,Berline,Essence,55000.0,30000.0,6.0,0
+6af82f4a93934e16d5b34b33,2026-11-25T18:04:50.219445+00:00,tunis,Gris,Avec kilométrage,Manuelle,2015.0,<1.0L,Ford,Focus,6.0,Berline,Essence,38000.0,168000.0,11.0,0
+6af82ec493934e16d5b34af8,2026-11-25T18:05:20.125373+00:00,sousse,Gris,Avec kilométrage,Automatique,2018.0,2.0L,Mercedes-Benz,Classe GLC,9.0,4 x 4,Diesel,100000.0,260000.0,8.0,0
+6af82bb628cf9f77de8e6460,2026-11-25T18:05:47.752638+00:00,ariana,Blanc,Avec kilométrage,Automatique,2020.0,1.5L,BMW,Serie 4,7.0,Berline,Essence,92000.0,113000.0,6.0,0
+6af8256193934e16d5b34582,2026-11-25T18:05:59.456893+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2023.0,1.6L,Volkswagen,Caddy,7.0,Monospace,Essence,79000.0,68000.0,3.0,0
+6af81a3e93934e16d5b33eaf,2026-11-25T18:06:10.190866+00:00,sidi-bouzid,Blanc,Nouveau,Manuelle,2022.0,3.0L,Citroen,Berlingo,5.0,Berline,Essence,45000.0,150000.0,4.0,0
+6af800a293934e16d5b3354b,2026-11-25T18:06:54.891414+00:00,tunis,Beige,Avec kilométrage,Automatique,2022.0,1.6L,Hyundai,Bayon,4.0,Berline,Electrique,99000.0,40000.0,4.0,0
+6af8009893934e16d5b33548,2026-11-25T18:07:05.200201+00:00,sousse,Noir,Avec kilométrage,Automatique,2022.0,3.0L,Porsche,Cayenne,22.0,4 x 4,Hybride essence,269900.0,59900.0,4.0,0
+6af7e04828cf9f77de8e494d,2026-11-25T18:07:15.496959+00:00,sousse,Bleu,Avec kilométrage,Manuelle,2019.0,1.2L,Peugeot,301,5.0,Autres,Essence,28000.0,203000.0,7.0,0
+6af78ae628cf9f77de8e32c0,2026-11-25T18:07:36.291619+00:00,monastir,Noir,Avec kilométrage,Automatique,2023.0,3.0L,Honda,CR-V,7.0,4 x 4,Essence,90000.0,,3.0,0
+6af7791893934e16d5b31082,2026-11-25T18:07:46.564543+00:00,sfax,Gris,Avec kilométrage,Manuelle,2005.0,1.4L,Renault,Megane,6.0,Autres,Essence,22000.0,250000.0,21.0,0
+6af7648e28cf9f77de8e1fd1,2026-11-25T18:09:13.739554+00:00,gabs,Rouge,Avec kilométrage,Manuelle,2021.0,<1.0L,Renault,Clio,,Inconnu,Essence,37000.0,195000.0,5.0,0
+6af753c793934e16d5b2f999,2026-11-25T18:10:14.645932+00:00,tunis,Rouge,Nouveau,Automatique,2025.0,>4.0L,Chery,Tiggo,9.0,Autres,Essence,25000.0,34000.0,1.0,0
+6af7501093934e16d5b2f755,2026-11-25T18:10:24.934229+00:00,la-manouba,Bleu,Avec kilométrage,Manuelle,2019.0,1.2L,Peugeot,308,5.0,Berline,Essence,38000.0,86000.0,7.0,0
+6af746c293934e16d5b2f249,2026-11-25T18:10:45.531471+00:00,mdenine,Blanc,Avec kilométrage,Manuelle,2017.0,1.2L,Kia,Rio,5.0,Berline,Essence,44000.0,107000.0,9.0,0
+6af7457d28cf9f77de8e0c90,2026-11-25T18:10:55.860391+00:00,sousse,Gris,Inconnu,Manuelle,,Inconnu,Mercedes-Benz,220,,Inconnu,Diesel,22000.0,280000.0,,0
+6af7452593934e16d5b2f149,2026-11-25T18:11:06.098905+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2006.0,1.2L,Opel,Opel.Astra,5.0,Berline,Essence,23000.0,208000.0,20.0,0
+6af73fa028cf9f77de8e092d,2026-11-25T18:11:16.525160+00:00,tunis,Gris,Avec kilométrage,Manuelle,2004.0,1.5L,Hyundai,Accent,5.0,Compacte,Diesel,19000.0,357000.0,22.0,0
+6af7363b28cf9f77de8e044b,2026-11-25T18:12:07.422149+00:00,sousse,Blanc,Avec kilométrage,Manuelle,2018.0,1.4L,Audi,A4,8.0,Berline,Essence,56500.0,226000.0,8.0,0
+6af734a193934e16d5b2e7bd,2026-11-25T18:12:17.728277+00:00,ariana,Noir,Avec kilométrage,Automatique,2011.0,3.5L,Mercedes-Benz,Classe ML,19.0,4 x 4,Essence,59500.0,282000.0,15.0,0
+6af7291e28cf9f77de8dfb65,2026-11-25T18:12:49.179006+00:00,ariana,Autre,Avec kilométrage,Manuelle,2012.0,2.0L,Volkswagen,Tiguan,11.0,4 x 4,Essence,39900.0,2017.0,14.0,0
+6af7224128cf9f77de8df711,2026-11-25T18:14:03.490002+00:00,tunis,Bleu,Avec kilométrage,Automatique,2022.0,2.0L,Mercedes-Benz,Classe GLC,11.0,4 x 4,Hybride Diesel,152000.0,65000.0,4.0,0
+6af71b3893934e16d5b2d74d,2026-11-25T18:14:13.808927+00:00,sfax,Gris,Avec kilométrage,Manuelle,2001.0,1.8L,Mercedes-Benz,Classe C Coupe,9.0,Berline,Essence,17300.0,250000.0,25.0,0
+6af7174993934e16d5b2d568,2026-11-25T18:14:24.081709+00:00,nabeul,Noir,Avec kilométrage,Manuelle,2008.0,1.9L,Audi,A3,5.0,Compacte,Diesel,28500.0,,18.0,0
+6af713d328cf9f77de8deecc,2026-11-25T18:14:47.734167+00:00,nabeul,Blanc,Nouveau,Automatique,2023.0,1.4L,Volkswagen,Golf 8,8.0,Berline,Hybride essence,81500.0,90000.0,3.0,0
+6af710a993934e16d5b2d1ed,2026-11-25T18:15:08.434316+00:00,nabeul,Gris,Nouveau,Automatique,2024.0,1.4L,Volkswagen,Tiguan,8.0,Berline,Hybride essence,110000.0,100000.0,2.0,0
+6af7104928cf9f77de8decbf,2026-11-25T18:15:18.962767+00:00,nabeul,Noir,Nouveau,Automatique,2022.0,1.3L,Mercedes-Benz,Classe CLA,8.0,Berline,Hybride essence,105000.0,120000.0,4.0,0
+6af708ad28cf9f77de8de863,2026-11-25T18:15:49.957366+00:00,ariana,Blanc,Avec kilométrage,Manuelle,2017.0,1.2L,Citroen,C3,4.0,Berline,Essence,28500.0,138000.0,9.0,0
+6af7060993934e16d5b2cb83,2026-11-25T18:16:11.533061+00:00,tunis,Noir,Avec kilométrage,Manuelle,2014.0,1.4L,Volkswagen,Polo,5.0,Berline,Essence,33999.0,251948.0,12.0,0
+6af7035793934e16d5b2ca36,2026-11-25T18:16:35.191098+00:00,tunis,Rouge,Nouveau,Manuelle,2019.0,1.4L,Haval,H6,6.0,4 x 4,Essence,123456.0,160000.0,7.0,0
+6af6f6ba28cf9f77de8ddf01,2026-11-25T18:16:58.890678+00:00,tunis,Gris,Avec kilométrage,Automatique,2021.0,1.3L,Jeep,Compass,10.0,4 x 4,Hybride essence,87000.0,93000.0,5.0,0
+6af6ea5328cf9f77de8dd7dc,2026-11-25T18:17:34.119633+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2017.0,1.6L,Citroen,C4 Cactus,6.0,Berline,Essence,30600.0,171234.0,9.0,0
+6af6dd9c93934e16d5b2b3b7,2026-11-25T18:18:15.657301+00:00,mdenine,Noir,Avec kilométrage,Automatique,2020.0,1.4L,Jeep,Compass,9.0,4 x 4,Essence,69000.0,105000.0,6.0,0
+6aeafda093934e16d5ad0e99,2026-11-25T18:19:03.298545+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2017.0,1.2L,Toyota,Yaris Verso,5.0,Berline,Essence,43000.0,100000.0,9.0,0
+6af6c5cf93934e16d5b2a4aa,2026-11-25T18:19:50.886187+00:00,ben-arous,Beige,Avec kilométrage,Manuelle,2016.0,1.4L,Renault,Capture,6.0,Berline,Essence,45000.0,77000.0,10.0,0
+6af6397c28cf9f77de8d6001,2026-11-25T18:20:38.836267+00:00,sousse,Blanc,Avec kilométrage,Manuelle,2017.0,1.6L,Peugeot,Partner,5.0,Compacte,Diesel,44000.0,200000.0,9.0,0
+6af6331028cf9f77de8d5d20,2026-11-25T18:21:13.232517+00:00,nabeul,Blanc,Avec kilométrage,Manuelle,2016.0,1.6L,Peugeot,208,4.0,Berline,Diesel,40000.0,230000.0,10.0,0
+6af62ee993934e16d5b24066,2026-11-25T18:21:34.084760+00:00,la-manouba,Noir,Avec kilométrage,Manuelle,2006.0,1.6L,Renault,Clio,5.0,Compacte,Essence,16500.0,,20.0,0
+6af6266993934e16d5b23b70,2026-11-25T18:22:11.453654+00:00,tunis,Inconnu,Inconnu,Inconnu,,Inconnu,Hyundai,H-1,,Inconnu,Inconnu,20000.0,,,0
+6af6233d93934e16d5b23987,2026-11-25T18:22:35.780935+00:00,kairouan,Bleu,Avec kilométrage,Manuelle,2000.0,1.6L,Volkswagen,Bora,7.0,Autres,Essence,11111.0,,26.0,0
+6af6220d93934e16d5b238b0,2026-11-25T18:22:56.638438+00:00,bizerte,Blanc,Avec kilométrage,Manuelle,2016.0,1.5L,Nissan,Qashqai,5.0,4 x 4,Diesel,52000.0,218000.0,10.0,0
+6af6197093934e16d5b23352,2026-11-25T18:23:35.504067+00:00,gafsa,Gris,Avec kilométrage,Manuelle,2017.0,1.6L,Citroen,Berlingo,6.0,Monospace,Diesel,57000.0,,9.0,0
+6af60d6c28cf9f77de8d4785,2026-11-25T18:24:27.512364+00:00,ariana,Gris,Avec kilométrage,Automatique,2015.0,1.6L,Peugeot,3008,9.0,Monospace,Essence,48000.0,116000.0,11.0,0
+6af6073f93934e16d5b22818,2026-11-25T18:25:04.768138+00:00,sfax,Noir,Avec kilométrage,Manuelle,2021.0,1.2L,Kia,Rio,5.0,Compacte,Essence,59000.0,113458.0,5.0,0
+6af5e98e28cf9f77de8d33c2,2026-11-25T18:27:17.718434+00:00,tunis,Noir,Avec kilométrage,Automatique,2025.0,1.2L,Opel,Mokka,7.0,Berline,Essence,75000.0,48000.0,1.0,0
+6af5e8bf93934e16d5b216fd,2026-11-25T18:27:28.061235+00:00,tunis,Noir,Avec kilométrage,Automatique,2017.0,1.5L,BMW,Serie 4,7.0,Berline,Essence,76000.0,136000.0,9.0,0
+6af5e5a628cf9f77de8d30cc,2026-11-25T18:27:48.905887+00:00,mdenine,Blanc,Avec kilométrage,Manuelle,1991.0,2.0L,Nissan,Vanette,6.0,Utilitaire,Diesel,10000.0,400000.0,35.0,0
+6af5e28c28cf9f77de8d2f1d,2026-11-25T18:27:59.184565+00:00,la-manouba,Vert,Nouveau,Manuelle,,1.2L,Hyundai,I 10,4.0,Autres,Essence,22000.0,,,0
+6af5e28128cf9f77de8d2f18,2026-11-25T18:28:09.475960+00:00,la-manouba,Gris,RS,Manuelle,1990.0,1.4L,Peugeot,405,7.0,Autres,Essence,13000.0,500000.0,36.0,0
+6af5e25828cf9f77de8d2efe,2026-11-25T18:28:19.817307+00:00,sousse,Blanc,Inconnu,Manuelle,2010.0,Inconnu,Volkswagen,Passat,7.0,Berline,Essence,35000.0,188000.0,16.0,0
+6af5e1f493934e16d5b21262,2026-11-25T18:28:30.088728+00:00,mdenine,Noir,Non dédouanné,Manuelle,2019.0,<1.0L,Volkswagen,Golf,6.0,Berline,Essence,55000.0,223000.0,7.0,0
+6af5e14b93934e16d5b2120c,2026-11-25T18:28:40.368411+00:00,sfax,Blanc,Non dédouanné,Manuelle,2004.0,Inconnu,Fiat,Siena,,Inconnu,Essence,150000.0,250000.0,22.0,0
+6af5e0df28cf9f77de8d2e3c,2026-11-25T18:28:50.803462+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2009.0,Inconnu,Peugeot,107,4.0,Inconnu,Essence,23297.0,115830.0,17.0,0
+6af5bfec93934e16d5b1fe38,2026-11-25T18:30:30.868560+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2011.0,1.2L,Volkswagen,Polo,5.0,Compacte,Essence,29500.0,215000.0,15.0,0
+6af5b66a93934e16d5b1f828,2026-11-25T18:31:32.052443+00:00,mdenine,Blanc,Avec kilométrage,Manuelle,2017.0,1.6L,Citroen,Berlingo,5.0,Utilitaire,Diesel,48000.0,124000.0,9.0,0
+6af5aed128cf9f77de8d0f94,2026-11-25T18:31:42.419693+00:00,tunis,Gris,Avec kilométrage,Automatique,2016.0,Inconnu,Volkswagen,Passat CC,6.0,Berline,Essence,48500.0,296000.0,10.0,0
+6af5a9a293934e16d5b1effd,2026-11-25T18:32:37.481300+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2014.0,1.2L,Nissan,Juke,6.0,4 x 4,Essence,45000.0,102000.0,12.0,0
+6af5a76628cf9f77de8d0ac8,2026-11-25T18:32:47.819921+00:00,ben-arous,Gris,Nouveau,Manuelle,2020.0,1.2L,Hyundai,I 10,5.0,Compacte,Essence,34000.0,108000.0,6.0,0
+6af5a49028cf9f77de8d0922,2026-11-25T18:32:58.121980+00:00,kbili,Blanc,Avec kilométrage,Manuelle,,1.9L,Peugeot,Partner,7.0,Autres,Diesel,20000.0,543241.0,,0
+6af5a14c28cf9f77de8d0753,2026-11-25T18:33:08.519427+00:00,tunis,Noir,Avec kilométrage,Manuelle,2008.0,<1.0L,Chevrolet,Aveo,5.0,Autres,Essence,16000.0,,18.0,0
+6af59f6028cf9f77de8d061f,2026-11-25T18:33:32.027111+00:00,tunis,Noir,Avec kilométrage,Manuelle,2022.0,1.2L,Opel,Astra,6.0,Compacte,Essence,52000.0,47000.0,4.0,0
+6af59ebf28cf9f77de8d05ac,2026-11-25T18:33:42.312128+00:00,ariana,Noir,Avec kilométrage,Automatique,2013.0,1.8L,Mercedes-Benz,Classe A,7.0,Berline,Diesel,58500.0,204000.0,13.0,0
+6af59cbe93934e16d5b1e83a,2026-11-25T18:33:52.605230+00:00,la-manouba,Noir,Avec kilométrage,Manuelle,2022.0,<1.0L,Renault,Clio,5.0,Berline,Essence,54000.0,149000.0,4.0,0
+6af596e693934e16d5b1e49b,2026-11-25T18:34:13.255069+00:00,ariana,Noir,Avec kilométrage,Manuelle,,<1.0L,Kia,Picanto,4.0,Compacte,Essence,40500.0,45700.0,,0
+6af5900b93934e16d5b1dfd5,2026-11-25T18:34:36.790916+00:00,sousse,Gris,Avec kilométrage,Manuelle,,>4.0L,Fiat,Grande Punto,5.0,Compacte,Essence,24996.0,213996.0,,0
+6af58ada93934e16d5b1db94,2026-11-25T18:35:37.870425+00:00,sousse,Blanc,Inconnu,Automatique,2018.0,Inconnu,Ssangyong,Tivoli,8.0,Inconnu,Essence,42000.0,176000.0,8.0,0
+6af58ad393934e16d5b1db8e,2026-11-25T18:35:48.151999+00:00,tunis,Gris,Nouveau,Manuelle,2018.0,Inconnu,Citroen,C4 Cactus,5.0,Inconnu,Essence,48000.0,164000.0,8.0,0
+6ae59e1893934e16d5aae02e,2026-11-25T18:36:11.918452+00:00,tunis,Bleu,Avec kilométrage,Automatique,2023.0,1.5L,Ford,Focus,7.0,Berline,Essence,68500.0,72000.0,3.0,0
+6af580ec93934e16d5b1d4e9,2026-11-25T18:36:22.173499+00:00,monastir,Blanc,Avec kilométrage,Automatique,2022.0,2.0L,BMW,X3,10.0,4 x 4,Hybride essence,155000.0,95000.0,4.0,0
+6af57f9893934e16d5b1d41f,2026-11-25T18:36:32.476769+00:00,ariana,Blanc,Avec kilométrage,Automatique,2012.0,1.6L,BMW,Serie 3,,Berline,Essence,45000.0,218000.0,14.0,0
+6af57f2c28cf9f77de8ceffd,2026-11-25T18:36:42.824977+00:00,monastir,Noir,Avec kilométrage,Automatique,2022.0,1.6L,Kia,Ceed,5.0,Berline,Hybride essence,85000.0,41000.0,4.0,0
+6af5771228cf9f77de8ceab8,2026-11-25T18:36:53.028550+00:00,mdenine,Blanc,Avec kilométrage,Manuelle,2020.0,1.6L,Seat,Ibiza,6.0,Compacte,Essence,57000.0,108000.0,6.0,0
+6af5762093934e16d5b1ce61,2026-11-25T18:37:03.356784+00:00,ariana,Gris,Nouveau,Manuelle,2022.0,1.2L,Kia,Picanto,5.0,Berline,Essence,37000.0,,4.0,0
+6af5541d28cf9f77de8cdd5d,2026-11-25T18:37:35.390806+00:00,mdenine,Gris,Inconnu,Automatique,2023.0,Inconnu,MG,ehs,8.0,Monospace,Hybride essence,69000.0,106000.0,3.0,0
+6af4e1ea28cf9f77de8cc5f8,2026-11-25T18:39:01.005884+00:00,la-manouba,Gris,Avec kilométrage,Automatique,2022.0,1.5L,MG,ZS,7.0,Autres,Essence,75000.0,44000.0,4.0,0
+6af4d74a93934e16d5b1a467,2026-11-25T18:39:45.289275+00:00,tunis,Noir,Inconnu,Manuelle,2020.0,1.5L,Mazda,3,,Berline,Inconnu,65000.0,62600.0,6.0,0
+6af4d61c28cf9f77de8cbf7d,2026-11-25T18:39:55.559071+00:00,ariana,Rouge,Avec kilométrage,Manuelle,2017.0,1.2L,Nissan,Qashqai,6.0,Monospace,Essence,44500.0,,9.0,0
+6aea4e0d28cf9f77de87fd0d,2026-11-25T18:40:05.903001+00:00,sfax,Blanc,Avec kilométrage,Automatique,2019.0,1.4L,Audi,A5,8.0,Berline,Essence,78000.0,205000.0,7.0,0
+6af4b38da71da3b4285c403d,2026-11-25T18:41:10.198501+00:00,tunis,Gris,Avec kilométrage,Manuelle,2012.0,1.9L,Dacia,Logan,5.0,Compacte,Diesel,12000.0,390000.0,14.0,0
+6af4b32fa71da3b4285c401e,2026-11-25T18:41:20.461869+00:00,tunis,Autre,Avec kilométrage,Manuelle,2014.0,1.2L,Renault,Captur,6.0,Monospace,Essence,33000.0,170000.0,12.0,0
+6af4ab6f28cf9f77de8cab82,2026-11-25T18:41:30.755323+00:00,monastir,Noir,Nouveau,Manuelle,2023.0,<1.0L,Volkswagen,T-ROC,6.0,Compacte,Essence,98000.0,43000.0,3.0,0
+6af4a9b093934e16d5b18f71,2026-11-25T18:41:52.819254+00:00,monastir,Blanc,Nouveau,Manuelle,2022.0,1.5L,Citroen,Berlingo,5.0,Utilitaire,Diesel,49000.0,156000.0,4.0,0
+6af4a87193934e16d5b18ef4,2026-11-25T18:42:03.164263+00:00,la-manouba,Rouge,Avec kilométrage,Manuelle,2004.0,1.1L,Peugeot,206+,4.0,Compacte,Essence,22000.0,,22.0,0
+6af4a7fba71da3b4285c3b85,2026-11-25T18:42:13.474230+00:00,nabeul,Blanc,Nouveau,Manuelle,2023.0,1.5L,MG,ZS,7.0,Compacte,Essence,80000.0,54000.0,3.0,0
+6af4a6a5a71da3b4285c3af9,2026-11-25T18:42:23.846844+00:00,tunis,Gris,Avec kilométrage,Automatique,2022.0,1.5L,Mercedes-Benz,Classe C,11.0,Berline,Essence,175000.0,37000.0,4.0,0
+6af494f328cf9f77de8ca129,2026-11-25T18:43:29.679179+00:00,sfax,Rouge,Avec kilométrage,Manuelle,2013.0,1.2L,Volkswagen,Golf 7,6.0,Compacte,Essence,46000.0,60000.0,13.0,0
+6af4835728cf9f77de8c96c8,2026-11-25T18:44:03.574030+00:00,kairouan,Bleu,Avec kilométrage,Manuelle,,1.5L,Renault,Megane,,Berline,Diesel,46000.0,,,0
+6af4795493934e16d5b174c9,2026-11-25T18:45:11.247348+00:00,zaghouan,Bleu,Avec kilométrage,Manuelle,2005.0,1.1L,Citroen,C3,4.0,Autres,Essence,20000.0,222400.0,21.0,0
+6af474f228cf9f77de8c8de0,2026-11-25T18:45:35.811713+00:00,ben-arous,Bleu,Avec kilométrage,Automatique,2020.0,1.6L,Citroen,DS,9.0,4 x 4,Essence,65000.0,132000.0,6.0,0
+6af4710a28cf9f77de8c8af1,2026-11-25T18:46:36.591360+00:00,mdenine,Gris,Avec kilométrage,Manuelle,2001.0,1.6L,Peugeot,406,7.0,Berline,Essence,11000.0,,25.0,0
+6af4701928cf9f77de8c8a5d,2026-11-25T18:46:46.951666+00:00,mdenine,Noir,Nouveau,Automatique,2022.0,1.3L,Mercedes-Benz,Classe A,8.0,Berline,Hybride essence,84000.0,,4.0,0
+6af46f1f28cf9f77de8c8999,2026-11-25T18:46:57.239069+00:00,sousse,Gris,Nouveau,Manuelle,2013.0,1.6L,Volkswagen,Golf,5.0,Berline,Diesel,45000.0,,13.0,0
+6af4651a93934e16d5b16810,2026-11-25T18:47:07.520463+00:00,sidi-bouzid,Blanc,Nouveau,Manuelle,2021.0,1.2L,Kia,Rio,5.0,Berline,Essence,61000.0,53800.0,5.0,0
+6af4648093934e16d5b167b6,2026-11-25T18:47:17.834372+00:00,sfax,Bleu,Avec kilométrage,Manuelle,2023.0,3.0L,Renault,Express,5.0,Autres,Diesel,45000.0,72000.0,3.0,0
+6af45cbe93934e16d5b162ac,2026-11-25T18:47:28.120316+00:00,mdenine,Blanc,Avec kilométrage,Manuelle,2016.0,1.2L,Volkswagen,Golf 7,5.0,Compacte,Essence,52000.0,200000.0,10.0,0
+6af4551728cf9f77de8c797c,2026-11-25T18:47:48.874418+00:00,la-manouba,Blanc,Avec kilométrage,Manuelle,2014.0,1.4L,Kia,Rio,5.0,Berline,Essence,34000.0,,12.0,0
+6af44d1593934e16d5b158f0,2026-11-25T18:48:33.588319+00:00,tunis,Blanc,Avec kilométrage,Automatique,2024.0,<1.0L,Hyundai,I 20,5.0,Compacte,Essence,59000.0,111900.0,2.0,0
+6af443ef93934e16d5b152ff,2026-11-25T18:48:54.452313+00:00,sfax,Rouge,Nouveau,Manuelle,2017.0,>4.0L,Dacia,Sandero,5.0,Compacte,Essence,34000.0,120000.0,9.0,0
+6af442d228cf9f77de8c6d67,2026-11-25T18:49:04.730582+00:00,ariana,Noir,Avec kilométrage,Automatique,2014.0,1.2L,Hyundai,I 20,4.0,Compacte,Essence,27500.0,207000.0,12.0,0
+6af4400693934e16d5b1507e,2026-11-25T18:49:14.991268+00:00,ariana,Noir,Inconnu,Manuelle,2009.0,<1.0L,Volkswagen,Polo,4.0,Compacte,Essence,26000.0,,17.0,0
+6af43fc728cf9f77de8c6b5a,2026-11-25T18:49:35.667062+00:00,tunis,Noir,Nouveau,Automatique,2023.0,2.0L,Mercedes-Benz,Classe C,11.0,Compacte,Hybride essence,138500.0,,3.0,0
+6af43aae28cf9f77de8c67a9,2026-11-25T18:50:06.966036+00:00,tunis,Gris,Nouveau,Automatique,2020.0,1.5L,Peugeot,5008,7.0,Monospace,Diesel,85000.0,105000.0,6.0,0
+6af439ad93934e16d5b14c1a,2026-11-25T18:50:27.549191+00:00,tunis,Noir,Avec kilométrage,Manuelle,2022.0,<1.0L,Hyundai,I 10,4.0,Compacte,Essence,42000.0,75000.0,4.0,0
+6af438bb28cf9f77de8c6674,2026-11-25T18:50:38.092552+00:00,ariana,Gris,Avec kilométrage,Manuelle,2018.0,1.2L,Seat,Leon,6.0,Compacte,Essence,45001.0,190000.0,8.0,0
+6af4351293934e16d5b148fe,2026-11-25T18:50:48.462682+00:00,ariana,Blanc,Avec kilométrage,Manuelle,2021.0,1.5L,Geely,GK-GL,6.0,4 x 4,Essence,45900.0,47000.0,5.0,0
+6aec68a528cf9f77de88cb91,2026-11-25T18:51:12.250281+00:00,monastir,Blanc,Avec kilométrage,Manuelle,2020.0,1.5L,Dacia,Dokker,6.0,Utilitaire,Diesel,27000.0,169540.0,6.0,0
+6af4338228cf9f77de8c62da,2026-11-25T18:51:46.439595+00:00,sousse,Gris,Avec kilométrage,Automatique,2003.0,1.2L,Renault,Clio,4.0,Compacte,Essence,18000.0,,23.0,0
+6af4305e28cf9f77de8c60a5,2026-11-25T18:51:56.759252+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2022.0,2.0L,Volkswagen,Caddy,7.0,Utilitaire,Diesel,67000.0,55000.0,4.0,0
+6af42cfb93934e16d5b143fb,2026-11-25T18:52:20.548171+00:00,sousse,Autre,Avec kilométrage,Manuelle,,1.4L,Suzuki,Swift,5.0,Autres,Essence,11111.0,1111.0,,0
+6af417d593934e16d5b139f7,2026-11-25T18:53:37.738924+00:00,tunis,Blanc,Avec kilométrage,Automatique,2018.0,1.4L,Audi,A5,8.0,Berline,Essence,82000.0,159000.0,8.0,0
+6af3a80193934e16d5b11f9a,2026-11-25T18:54:11.797769+00:00,tunis,Noir,Avec kilométrage,Automatique,2022.0,1.5L,Chevrolet,Captiva,9.0,4 x 4,Essence,62000.0,85000.0,4.0,0
+6af38ab393934e16d5b11160,2026-11-25T18:54:22.070545+00:00,ariana,Blanc,Avec kilométrage,Manuelle,2015.0,1.2L,Volkswagen,New Beetle,6.0,Berline,Essence,48000.0,86000.0,11.0,0
+6af387bc28cf9f77de8c2a2e,2026-11-25T18:54:32.381054+00:00,ariana,Gris,Avec kilométrage,Manuelle,2021.0,<1.0L,Seat,Ibiza,4.0,Compacte,Essence,58000.0,,5.0,0
+6af1702d93934e16d5afe418,2026-11-25T18:54:56.004972+00:00,bizerte,Bleu,Inconnu,Automatique,2020.0,Inconnu,Kia,Sportage,8.0,Inconnu,Hybride Diesel,85000.0,105000.0,6.0,0
+6af379ce93934e16d5b103f8,2026-11-25T18:55:33.110757+00:00,sfax,Blanc,Avec kilométrage,Automatique,2015.0,3.0L,Porsche,Cayenne,21.0,4 x 4,Essence,125000.0,150000.0,11.0,0
+6af3739f93934e16d5b0ffd1,2026-11-25T18:56:07.112406+00:00,tunis,Jaune,Avec kilométrage,Manuelle,,>4.0L,Peugeot,208,5.0,Autres,Diesel,38000.0,,,0
+6af371b928cf9f77de8c19ba,2026-11-25T18:56:17.400561+00:00,kasserine,Orange,Avec kilométrage,Automatique,2019.0,1.2L,Suzuki,Swift,5.0,Compacte,Essence,34900.0,135700.0,7.0,0
+6af3649393934e16d5b0f5fc,2026-11-25T18:57:53.025636+00:00,gabs,Jaune,Avec kilométrage,Manuelle,2011.0,1.2L,Chevrolet,Aveo,5.0,Berline,Essence,11500.0,,15.0,0
+6af3624c93934e16d5b0f435,2026-11-25T18:58:03.421869+00:00,tunis,Gris,Avec kilométrage,Manuelle,2022.0,1.4L,Citroen,Berlingo,5.0,Autres,Diesel,41000.0,,4.0,0
+6af361f893934e16d5b0f3f3,2026-11-25T18:58:13.704403+00:00,tunis,Noir,Nouveau,Manuelle,2013.0,1.4L,Volkswagen,Golf,6.0,Berline,Essence,43000.0,160000.0,13.0,0
+6af361af28cf9f77de8c0ea7,2026-11-25T18:58:23.979070+00:00,ben-arous,Argent,Avec kilométrage,Automatique,2010.0,3.5L,Mercedes-Benz,Classe E,19.0,Autres,Essence,70000.0,92000.0,16.0,0
+6af35f8128cf9f77de8c0d48,2026-11-25T18:58:34.243395+00:00,kasserine,Blanc,Avec kilométrage,Manuelle,2016.0,1.7L,Kia,Sportage,7.0,Autres,Diesel,73000.0,169000.0,10.0,0
+6af3372693934e16d5b0d8ca,2026-11-25T18:59:55.981104+00:00,mahdia,Noir,Avec kilométrage,Automatique,2010.0,>4.0L,Mercedes-Benz,220,10.0,Compacte,Diesel,40000.0,350000.0,16.0,0
+6af3323b93934e16d5b0d5fa,2026-11-25T19:00:32.970502+00:00,tunis,Gris,Avec kilométrage,Manuelle,2016.0,<1.0L,Ford,Focus,6.0,Berline,Essence,47500.0,70000.0,10.0,0
+6af3317893934e16d5b0d59e,2026-11-25T19:00:43.271921+00:00,sfax,Inconnu,Inconnu,Inconnu,,Inconnu,Volkswagen,Golf 3,,Inconnu,Inconnu,12500.0,,,0
+6af32f0c93934e16d5b0d396,2026-11-25T19:00:53.697997+00:00,tunis,Noir,Avec kilométrage,Automatique,2015.0,2.0L,Audi,Q5,11.0,4 x 4,Diesel,77000.0,195000.0,11.0,0
+6af3265628cf9f77de8be928,2026-11-25T19:01:24.678994+00:00,nabeul,Noir,Avec kilométrage,Manuelle,2019.0,Inconnu,Citroen,C3,4.0,Inconnu,Essence,38000.0,59000.0,7.0,0
+6af31ee728cf9f77de8be431,2026-11-25T19:40:23.294761+00:00,ben-arous,Blanc,Avec kilométrage,Manuelle,2016.0,1.2L,Citroen,DS3,5.0,Compacte,Essence,33500.0,128000.0,10.0,0
+6af3171393934e16d5b0c379,2026-11-25T22:13:32.039480+00:00,kasserine,Blanc,Avec kilométrage,Manuelle,2015.0,1.2L,Renault,Symbol,5.0,Compacte,Essence,30000.0,199000.0,11.0,0
+6af307fc28cf9f77de8bd4aa,2026-11-25T22:14:19.757967+00:00,ariana,Noir,Avec kilométrage,Manuelle,2008.0,1.6L,Renault,Megane,6.0,Berline,Essence,20500.0,270000.0,18.0,0
+6af2fff593934e16d5b0b34f,2026-11-25T22:14:43.315914+00:00,ariana,Gris,Avec kilométrage,Automatique,2017.0,1.5L,BMW,X1,7.0,4 x 4,Essence,63000.0,191000.0,9.0,0
+6af2fd1b28cf9f77de8bcd5a,2026-11-25T22:14:53.585532+00:00,sousse,Blanc,Avec kilométrage,Manuelle,2010.0,1.5L,Nissan,Qashqai,6.0,4 x 4,Diesel,35000.0,,16.0,0
+6af2fc9c93934e16d5b0b11e,2026-11-25T22:15:03.887204+00:00,ben-arous,Bleu,Avec kilométrage,Manuelle,2019.0,1.2L,Suzuki,Celerio,4.0,Compacte,Essence,28500.0,,7.0,0
+6af2f5de28cf9f77de8bc7f3,2026-11-25T22:15:14.164507+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2021.0,1.3L,Fiat,Fiorino,5.0,Utilitaire,Diesel,29000.0,191000.0,5.0,0
+6af2f25d93934e16d5b0a943,2026-11-25T22:15:24.513781+00:00,ariana,Gris,Avec kilométrage,Automatique,2017.0,2.2L,Mercedes-Benz,Classe GLC,9.0,4 x 4,Diesel,109500.0,133000.0,9.0,0
+6af2ee8e93934e16d5b0a68c,2026-11-25T22:16:23.319088+00:00,tunis,Rouge,Avec kilométrage,Manuelle,2020.0,1.2L,Kia,Picanto,5.0,Compacte,Essence,39800.0,,6.0,0
+6af2ee5528cf9f77de8bc281,2026-11-25T22:16:33.808956+00:00,tunis,Blanc,Avec kilométrage,Automatique,2014.0,2.0L,Ford,Mondeo,10.0,Berline,Essence,28000.0,,12.0,0
+6af2ecb628cf9f77de8bc147,2026-11-25T22:16:44.191823+00:00,tunis,Rouge,Avec kilométrage,Automatique,2023.0,1.5L,Haval,jolion,9.0,4 x 4,Essence,79800.0,,3.0,0
+6af2e8c693934e16d5b0a270,2026-11-25T22:16:54.448547+00:00,tunis,Noir,RS,Manuelle,2012.0,1.2L,Chevrolet,Aveo,5.0,Berline,Essence,23000.0,220000.0,14.0,0
+6af2e02b93934e16d5b09beb,2026-11-25T22:17:15.165101+00:00,gabs,Gris,Avec kilométrage,Manuelle,2010.0,1.6L,Volkswagen,Jetta,7.0,Berline,Essence,33000.0,300000.0,16.0,0
+6af2dfae93934e16d5b09b92,2026-11-25T22:17:25.502503+00:00,bizerte,Blanc,Avec kilométrage,Manuelle,2003.0,1.4L,Peugeot,206,5.0,Compacte,Diesel,10500.0,,23.0,0
+6af2dd8993934e16d5b09a32,2026-11-25T22:17:35.754475+00:00,sfax,Gris,Avec kilométrage,Manuelle,2007.0,1.5L,Renault,Megane,5.0,Autres,Diesel,21498.0,260000.0,19.0,0
+6af2d9a993934e16d5b09757,2026-11-25T22:18:19.983350+00:00,tunis,Gris,Nouveau,Manuelle,2023.0,1.2L,Kia,Picanto,5.0,Compacte,Essence,39000.0,,3.0,0
+6af2d7e328cf9f77de8bb21b,2026-11-25T22:18:30.240182+00:00,sfax,Blanc,Avec kilométrage,Manuelle,,2.0L,Autres,Autres,7.0,4 x 4,Diesel,27000.0,219000.0,,0
+6af2d6fa93934e16d5b0956e,2026-11-25T22:18:41.185758+00:00,la-manouba,Noir,Avec kilométrage,Manuelle,2015.0,1.2L,Audi,A3,5.0,Berline,Essence,53000.0,230000.0,11.0,0
+6af2d29128cf9f77de8bae78,2026-11-25T22:18:51.535508+00:00,tunis,Gris,Avec kilométrage,Automatique,2018.0,1.1L,Ford,ECOSPORT,5.0,Autres,Essence,42500.0,122895.0,8.0,0
+6af2cdf393934e16d5b09033,2026-11-25T22:19:15.402030+00:00,tunis,Gris,Avec kilométrage,Manuelle,2008.0,1.4L,Volkswagen,Golf 5,5.0,Compacte,Essence,26300.0,231000.0,18.0,0
+6af2baac93934e16d5b0875c,2026-11-25T22:19:36.082701+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2013.0,1.2L,Ford,Fiesta,5.0,Compacte,Essence,28300.0,241000.0,13.0,0
+6af251b428cf9f77de8b822f,2026-11-25T22:19:56.890498+00:00,tunis,Noir,Avec kilométrage,Automatique,2020.0,1.2L,Kia,Picanto,4.0,Berline,Essence,52000.0,98000.0,6.0,0
+6af23d5128cf9f77de8b78e2,2026-11-25T22:20:07.147786+00:00,tunis,Gris,Avec kilométrage,Manuelle,2007.0,1.2L,Chevrolet,Aveo,5.0,Autres,Essence,15500.0,,19.0,0
+6af234e293934e16d5b05825,2026-11-25T22:20:30.697920+00:00,ben-arous,Gris,Avec kilométrage,Automatique,2022.0,1.5L,Ford,Kuga,8.0,4 x 4,Essence,65000.0,134000.0,4.0,0
+6af21dc828cf9f77de8b6645,2026-11-25T22:22:07.138164+00:00,sfax,Noir,Avec kilométrage,Manuelle,2001.0,2.2L,Mercedes-Benz,Classe E,8.0,Berline,Diesel,32000.0,383000.0,25.0,0
+6af216f128cf9f77de8b61bd,2026-11-25T22:22:38.480297+00:00,tunis,Noir,Avec kilométrage,Manuelle,2012.0,1.6L,Citroen,C5,6.0,Berline,Diesel,31500.0,260000.0,14.0,0
+6af2135028cf9f77de8b5f7a,2026-11-25T22:22:48.855554+00:00,ariana,Noir,Avec kilométrage,Automatique,2010.0,3.0L,Mercedes-Benz,Classe E,15.0,Berline,Essence,45000.0,254000.0,16.0,0
+6af20fce93934e16d5b040ac,2026-11-25T22:22:59.258431+00:00,tunis,Inconnu,Inconnu,Inconnu,2004.0,Inconnu,Fiat,Palio,,Inconnu,Inconnu,13000.0,282500.0,22.0,0
+6af209a593934e16d5b03c7b,2026-11-25T22:23:43.437687+00:00,tunis,Noir,Avec kilométrage,Manuelle,2009.0,1.8L,Audi,A4,,Compacte,Essence,28500.0,304971.0,17.0,0
+6af2090d93934e16d5b03c10,2026-11-25T22:23:53.715047+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2001.0,2.0L,Volkswagen,Passat,7.0,Inconnu,Diesel,24000.0,,25.0,0
+6af2019b28cf9f77de8b53f3,2026-11-25T22:24:30.638529+00:00,ariana,Gris,Avec kilométrage,Manuelle,2019.0,2.0L,Ssangyong,Actyon,7.0,4 x 4,Diesel,42500.0,256000.0,7.0,0
+6af1ed9628cf9f77de8b49a1,2026-11-25T22:25:04.681524+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2016.0,1.2L,Kia,Rio,5.0,Inconnu,Essence,43500.0,94850.0,10.0,0
+6af1ea1893934e16d5b02b66,2026-11-25T22:25:28.155629+00:00,kasserine,Blanc,Avec kilométrage,Manuelle,2011.0,1.4L,Citroen,C4,6.0,Berline,Essence,35000.0,,15.0,0
+6af1e68128cf9f77de8b4564,2026-11-25T22:26:02.200474+00:00,tunis,Noir,Inconnu,Manuelle,2011.0,2.0L,Mercedes-Benz,Classe C,7.0,Inconnu,Diesel,52000.0,179000.0,15.0,0
+6af1e5e693934e16d5b028d9,2026-11-25T22:26:12.511287+00:00,sidi-bouzid,Blanc,Avec kilométrage,Manuelle,,1.8L,Renault,Express,7.0,Autres,Essence,7000.0,,,0
+6af1e16628cf9f77de8b4253,2026-11-25T22:26:33.074201+00:00,mdenine,Bleu,Nouveau,Automatique,2022.0,1.4L,Volkswagen,Tiguan,8.0,Compacte,Hybride essence,85000.0,102000.0,4.0,0
+6af1dfcb28cf9f77de8b4187,2026-11-25T22:26:53.972518+00:00,tunis,Blanc,Avec kilométrage,Automatique,2017.0,2.2L,Mercedes-Benz,Classe CLA,9.0,Berline,Diesel,77000.0,141000.0,9.0,0
+6af1d50d28cf9f77de8b3b60,2026-11-25T22:27:17.481969+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2013.0,2.0L,BMW,Serie 3,10.0,Berline,Essence,52004.0,240000.0,13.0,0
+6af1d11228cf9f77de8b38e7,2026-11-25T22:27:41.684452+00:00,tunis,Rouge,Nouveau,Automatique,2021.0,1.5L,MG,5,7.0,Berline,Essence,42999.0,,5.0,0
+6af1d0ec93934e16d5b01cb9,2026-11-25T22:27:51.954193+00:00,nabeul,Blanc,Nouveau,Manuelle,2023.0,1.6L,Peugeot,Partner,5.0,Utilitaire,Diesel,49500.0,75000.0,3.0,0
+6af1cddc28cf9f77de8b370a,2026-11-25T22:28:15.440985+00:00,bja,Blanc,Avec kilométrage,Manuelle,2015.0,>4.0L,Kia,Sportage,8.0,Compacte,Essence,48800.0,,11.0,0
+6af1c14293934e16d5b01397,2026-11-25T22:29:03.131745+00:00,tunis,Noir,Avec kilométrage,Automatique,2021.0,Inconnu,Kia,Picanto,5.0,Berline,Essence,38500.0,76000.0,5.0,0
+6af1ae6793934e16d5b007aa,2026-11-25T22:31:01.839227+00:00,ariana,Noir,Inconnu,Automatique,2013.0,1.6L,BMW,Serie 3,7.0,Berline,Essence,48000.0,217000.0,13.0,0
+6af1a37528cf9f77de8b1c8e,2026-11-25T22:31:25.572237+00:00,tunis,Vert,Avec kilométrage,Manuelle,1997.0,1.7L,Rover,45,6.0,Berline,Diesel,7800.0,12000.0,29.0,0
+6af19fc128cf9f77de8b1a5a,2026-11-25T22:31:35.933612+00:00,sousse,Noir,Avec kilométrage,Manuelle,2002.0,>4.0L,Fiat,Palio,4.0,Autres,Essence,13000.0,,24.0,0
+6af196e028cf9f77de8b14b8,2026-11-25T22:32:40.489757+00:00,bja,Blanc,Avec kilométrage,Manuelle,2016.0,>4.0L,Chevrolet,Spark,5.0,Compacte,Essence,25000.0,125000.0,10.0,0
+6af195f093934e16d5aff7a3,2026-11-25T22:32:50.719461+00:00,ariana,Vert,Avec kilométrage,Manuelle,1999.0,1.1L,Peugeot,106,4.0,Compacte,Essence,12500.0,280000.0,27.0,0
+6af1946828cf9f77de8b12f1,2026-11-25T22:33:11.243238+00:00,gabs,Blanc,Avec kilométrage,Manuelle,2014.0,1.2L,Peugeot,208,4.0,Compacte,Essence,26000.0,,12.0,0
+6af18c0528cf9f77de8b0db7,2026-11-25T22:33:42.260628+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2009.0,1.6L,Citroen,C5,1.0,Berline,Diesel,28500.0,,17.0,0
+6af18b4928cf9f77de8b0d24,2026-11-25T22:34:02.767947+00:00,jendouba,Blanc,Avec kilométrage,Manuelle,1990.0,<1.0L,Peugeot,Expert,7.0,Autres,Diesel,16500.0,,36.0,0
+6af176fd93934e16d5afe62f,2026-11-25T22:34:36.541542+00:00,ariana,Noir,Avec kilométrage,Automatique,2023.0,1.5L,MG,ZS,6.0,Autres,Essence,65000.0,126000.0,3.0,0
+6af1756d93934e16d5afe5a9,2026-11-25T22:34:46.780360+00:00,sousse,Gris,Avec kilométrage,Automatique,2022.0,1.5L,Haval,H6,8.0,Pick up,Essence,80000.0,100000.0,4.0,0
+6af11f6428cf9f77de8aed16,2026-11-25T22:34:57.020772+00:00,sousse,Blanc,Avec kilométrage,Automatique,2018.0,1.5L,Renault,Kadjar,7.0,Berline,Essence,56000.0,103000.0,8.0,0
+6af0efe828cf9f77de8adecc,2026-11-25T22:35:17.571841+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2015.0,1.2L,Citroen,C4,5.0,Compacte,Essence,40000.0,220000.0,11.0,0
+6af0d88b93934e16d5afb6d1,2026-11-25T22:35:54.440585+00:00,tunis,Blanc,Avec kilométrage,Automatique,2008.0,1.6L,Peugeot,Partner,6.0,Pick up,Diesel,21500.0,,18.0,0
+6af0c5bc28cf9f77de8ac795,2026-11-25T22:37:32.117855+00:00,tunis,Beige,Avec kilométrage,Automatique,2014.0,1.4L,Volkswagen,Tiguan,9.0,4 x 4,Essence,56000.0,220000.0,12.0,0
+6af0bb1328cf9f77de8ac1c5,2026-11-25T22:38:06.557406+00:00,monastir,Bleu,Avec kilométrage,Automatique,2022.0,1.3L,Suzuki,Swift,5.0,Autres,Essence,45000.0,60000.0,4.0,0
+6af0ae2893934e16d5af9dfc,2026-11-25T22:38:40.358806+00:00,tunis,Gris,Avec kilométrage,Manuelle,2018.0,1.2L,MG,GT,6.0,Berline,Essence,30000.0,175000.0,8.0,0
+6af09d0393934e16d5af95c3,2026-11-25T22:39:40.715912+00:00,la-manouba,Noir,Avec kilométrage,Manuelle,2023.0,1.5L,MG,5,6.0,Berline,Essence,52000.0,46000.0,3.0,0
+6af09b4228cf9f77de8ab19d,2026-11-25T22:40:01.211370+00:00,monastir,Gris,Avec kilométrage,Automatique,2016.0,>4.0L,Volkswagen,Tiguan,8.0,Utilitaire,Diesel,75000.0,65000.0,10.0,0
+6af08ad828cf9f77de8aa928,2026-11-25T22:40:21.851325+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2008.0,1.4L,Volkswagen,Polo,5.0,Compacte,Diesel,16500.0,300000.0,18.0,0
+6af0888c93934e16d5af8ae5,2026-11-25T22:40:32.170646+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2011.0,1.8L,Mercedes-Benz,Classe C,8.0,Berline,Essence,42500.0,220500.0,15.0,0
+6af07d8f28cf9f77de8aa1dd,2026-11-25T22:41:33.212477+00:00,tunis,Gris,Avec kilométrage,Automatique,2020.0,1.5L,Honda,City,7.0,Berline,Essence,42000.0,166000.0,6.0,0
+6af07d8393934e16d5af8511,2026-11-25T22:41:44.505618+00:00,nabeul,Blanc,Avec kilométrage,Manuelle,2023.0,1.2L,Hyundai,I 20,5.0,Compacte,Essence,12345.0,180000.0,3.0,0
+6af07bd293934e16d5af8425,2026-11-25T22:42:19.895066+00:00,nabeul,Beige,Avec kilométrage,Automatique,2010.0,1.8L,Volkswagen,Passat,5.0,Compacte,Essence,12345.0,210000.0,16.0,0
+6af0797628cf9f77de8a9f7b,2026-11-25T22:42:30.199363+00:00,tunis,Noir,Inconnu,Automatique,2019.0,2.0L,Land Rover,Range Rover,11.0,4 x 4,Diesel,165000.0,106000.0,7.0,0
+6af0664c93934e16d5af77cb,2026-11-25T22:43:15.605659+00:00,tunis,Gris,Avec kilométrage,Manuelle,2014.0,3.0L,Isuzu,D-MAX,8.0,Berline,Diesel,55000.0,,12.0,0
+6af05f7193934e16d5af7344,2026-11-25T22:43:40.855333+00:00,ben-arous,Bleu,Avec kilométrage,Manuelle,2020.0,1.5L,MG,3,6.0,Compacte,Essence,37000.0,192000.0,6.0,0
+6af05af493934e16d5af708e,2026-11-25T22:43:51.141451+00:00,sousse,Noir,Avec kilométrage,Manuelle,2012.0,3.0L,Mazda,CX-5,9.0,4 x 4,Essence,47999.0,186000.0,14.0,0
+6af05a9e28cf9f77de8a8cea,2026-11-25T22:44:01.439292+00:00,mdenine,Noir,Avec kilométrage,Automatique,,2.0L,Volkswagen,Tiguan,,4 x 4,Diesel,111111.0,,,0
+6af0579c28cf9f77de8a8b55,2026-11-25T22:44:11.683313+00:00,nabeul,Noir,Avec kilométrage,Manuelle,2016.0,1.5L,BMW,X1,6.0,4 x 4,Diesel,64900.0,206000.0,10.0,0
+6af054e893934e16d5af6cdc,2026-11-25T22:44:22.120604+00:00,sousse,Gris,Nouveau,Manuelle,2013.0,1.5L,Nissan,Qashqai,6.0,Autres,Diesel,55000.0,94000.0,13.0,0
+6af04c9293934e16d5af6773,2026-11-25T22:45:29.078010+00:00,sousse,Blanc,Avec kilométrage,Manuelle,2017.0,1.2L,Volkswagen,Golf,5.0,Compacte,Essence,51000.0,195000.0,9.0,0
+6af044ac28cf9f77de8a7fae,2026-11-25T22:46:14.228906+00:00,tataouine,Gris,Avec kilométrage,Automatique,2025.0,2.0L,Toyota,C-HR,8.0,Autres,Hybride essence,115000.0,47000.0,1.0,0
+6af03c5328cf9f77de8a7af8,2026-11-25T22:46:24.515858+00:00,tunis,Gris,Avec kilométrage,Automatique,,1.2L,Toyota,C-HR,,Inconnu,Essence,64500.0,176000.0,,0
+6af03a0a93934e16d5af5d18,2026-11-25T22:46:34.882963+00:00,sousse,Gris,Nouveau,Automatique,2021.0,<1.0L,Volkswagen,Polo,5.0,Autres,Essence,47000.0,79000.0,5.0,0
+6af0379f28cf9f77de8a78da,2026-11-25T22:46:45.126500+00:00,mdenine,Blanc,Avec kilométrage,Manuelle,1997.0,<1.0L,Citroen,C15,5.0,Utilitaire,Essence,9500.0,,29.0,0
+6aefab3928cf9f77de8a4fe8,2026-11-25T22:47:53.468057+00:00,ariana,Bleu,RS,Automatique,2010.0,2.2L,Mercedes-Benz,Classe E,10.0,Berline,Diesel,56000.0,,16.0,0
+6aef9b5c28cf9f77de8a4a0b,2026-11-25T22:48:03.732089+00:00,monastir,Noir,Avec kilométrage,Automatique,2023.0,Inconnu,Honda,CR-V,,4 x 4,Hybride essence,90000.0,130000.0,3.0,0
+6aef93bd28cf9f77de8a4570,2026-11-25T22:48:27.246614+00:00,tunis,Noir,Avec kilométrage,Inconnu,2013.0,1.2L,Ford,Fiesta,,Compacte,Essence,21500.0,234000.0,13.0,0
+6aef8c5e93934e16d5af2496,2026-11-25T22:48:48.188309+00:00,tunis,Noir,Avec kilométrage,Manuelle,2013.0,1.2L,Ford,Fiesta,5.0,Compacte,Essence,28000.0,,13.0,0
+6aef899f28cf9f77de8a401b,2026-11-25T22:49:11.853670+00:00,sousse,Gris,Avec kilométrage,Manuelle,2025.0,1.6L,Fiat,Doblo,6.0,Utilitaire,Diesel,25000.0,91000.0,1.0,0
+6aef718928cf9f77de8a335e,2026-11-25T22:49:32.456470+00:00,sfax,Noir,Avec kilométrage,Automatique,2009.0,1.8L,Mercedes-Benz,Classe C Coupe,9.0,Compacte,Essence,45000.0,255000.0,17.0,0
+6aef713428cf9f77de8a3338,2026-11-25T22:49:42.755204+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2016.0,1.6L,Hyundai,Accent,6.0,Compacte,Essence,33000.0,263000.0,10.0,0
+6ac65e113879c42c467cec11,2026-11-25T22:49:52.972938+00:00,tunis,Noir,Avec kilométrage,Automatique,1998.0,>4.0L,Toyota,Land Cruiser,,4 x 4,Diesel,82000.0,590000.0,28.0,0
+6ac65d3d3879c42c467ceac2,2026-11-25T22:50:03.258398+00:00,tunis,Noir,Avec kilométrage,Automatique,2000.0,>4.0L,Toyota,Land Cruiser,,4 x 4,Diesel,100000.0,510000.0,26.0,0
+6aef612b28cf9f77de8a2aac,2026-11-25T22:50:47.302845+00:00,sousse,Bleu,Avec kilométrage,Manuelle,,Inconnu,Chery,QQ,,Inconnu,Inconnu,23000.0,,,0
+6aef602628cf9f77de8a2a0f,2026-11-25T22:50:57.543046+00:00,tunis,Blanc,Avec kilométrage,Automatique,2020.0,1.6L,Hyundai,Creta,7.0,Autres,Essence,74000.0,32700.0,6.0,0
+6aef5a7228cf9f77de8a269d,2026-11-25T22:51:07.797571+00:00,sousse,Rouge,Avec kilométrage,Automatique,2000.0,3.5L,Nissan,Patrol GR,17.0,4 x 4,Diesel,72000.0,500000.0,26.0,0
+6aef3dbc93934e16d5aefcbe,2026-11-25T22:52:52.395218+00:00,kasserine,Gris,Avec kilométrage,Manuelle,2014.0,1.2L,Dacia,Sandero,5.0,Compacte,Essence,28000.0,299000.0,12.0,0
+6aef3a0028cf9f77de8a178b,2026-11-25T22:53:02.615945+00:00,ariana,Bleu,Avec kilométrage,Manuelle,2020.0,1.2L,Peugeot,208,4.0,Compacte,Essence,24500.0,160000.0,6.0,0
+6aef2dcb28cf9f77de8a11f7,2026-11-25T22:53:36.910520+00:00,tunis,Vert,Avec kilométrage,Manuelle,2025.0,1.2L,Hyundai,I 20,4.0,Berline,Essence,65000.0,13600.0,1.0,0
+6aef2ce228cf9f77de8a1196,2026-11-25T22:53:47.133549+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2007.0,2.0L,Volvo,XC70,8.0,Berline,Diesel,38000.0,245000.0,19.0,0
+6aef269293934e16d5aef1c4,2026-11-25T22:53:57.772023+00:00,tunis,Gris,Avec kilométrage,Manuelle,2011.0,1.1L,Seat,Ibiza,4.0,Compacte,Essence,38000.0,70000.0,15.0,0
+6aef175f28cf9f77de8a07df,2026-11-25T22:54:21.346012+00:00,mdenine,Vert,Avec kilométrage,Manuelle,2024.0,<1.0L,Hyundai,I 10,4.0,Utilitaire,Essence,39500.0,99000.0,2.0,0
+6aef03a293934e16d5aee067,2026-11-25T22:54:52.052335+00:00,nabeul,Autre,Avec kilométrage,Manuelle,2013.0,1.6L,Citroen,Berlingo,5.0,Autres,Diesel,47000.0,237000.0,13.0,0
+6aef035193934e16d5aee02f,2026-11-25T22:55:02.272885+00:00,mahdia,Gris,Avec kilométrage,Automatique,2023.0,<1.0L,Skoda,Fabia,4.0,Compacte,Essence,34500.0,160000.0,3.0,0
+6aef01af28cf9f77de89fcf7,2026-11-25T22:55:25.759798+00:00,ariana,Gris,Avec kilométrage,Automatique,2020.0,1.5L,Mercedes-Benz,Classe CLA,7.0,Berline,Essence,115000.0,140000.0,6.0,0
+6aeec66093934e16d5aec516,2026-11-25T22:57:20.892461+00:00,tunis,Rouge,Avec kilométrage,Manuelle,,1.1L,Peugeot,106,,Inconnu,Inconnu,9800.0,,,0
+6aee4d7893934e16d5aea54a,2026-11-25T22:57:44.365337+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2012.0,2.0L,Volkswagen,Amarok,7.0,Pick up,Diesel,48000.0,390000.0,14.0,0
+6aee408493934e16d5ae9fd8,2026-11-25T22:58:04.857078+00:00,tunis,Jaune,Avec kilométrage,Manuelle,2009.0,1.4L,Peugeot,207,,Cabriolet,Diesel,18000.0,,17.0,0
+6aee363628cf9f77de89b79d,2026-11-25T22:58:35.570428+00:00,sfax,Blanc,Inconnu,Manuelle,2020.0,1.2L,Ssangyong,Tivoli,6.0,Autres,Essence,53000.0,84000.0,6.0,0
+6aee296993934e16d5ae9255,2026-11-25T22:59:31.646610+00:00,monastir,Noir,Inconnu,Automatique,2015.0,Inconnu,Hyundai,Ix 35,,Inconnu,Essence,60000.0,160000.0,11.0,0
+6aee279928cf9f77de89aed5,2026-11-25T22:59:41.872445+00:00,tunis,Jaune,Avec kilométrage,Manuelle,2011.0,1.9L,Volkswagen,Jetta,6.0,Berline,Diesel,24000.0,,15.0,0
+6aee1dae28cf9f77de89a8b6,2026-11-25T23:00:16.421665+00:00,tunis,Noir,Nouveau,Automatique,2020.0,2.1L,Kia,Sportage,8.0,Autres,Essence,77000.0,46000.0,6.0,0
+6aee1d6293934e16d5ae8a54,2026-11-25T23:00:26.662885+00:00,ariana,Gris,Avec kilométrage,Manuelle,2008.0,Inconnu,Peugeot,206,5.0,Compacte,Essence,11800.0,,18.0,0
+6aee141528cf9f77de89a39e,2026-11-25T23:00:36.895615+00:00,sousse,Noir,Nouveau,Automatique,,Inconnu,BMW,X5,,4 x 4,Hybride,325000.0,,,0
+6aee099993934e16d5ae7f08,2026-11-25T23:00:47.181517+00:00,sousse,Gris,Avec kilométrage,Manuelle,2008.0,1.4L,Peugeot,206,,Inconnu,Essence,23500.0,,18.0,0
+6aedfabe28cf9f77de89956a,2026-11-25T23:01:18.699134+00:00,la-manouba,Gris,Avec kilométrage,Manuelle,2018.0,1.3L,Toyota,Yaris,4.0,Compacte,Essence,34000.0,240000.0,8.0,0
+6aedf8fa28cf9f77de89940f,2026-11-25T23:01:29.182163+00:00,tunis,Noir,Avec kilométrage,Automatique,2021.0,1.5L,Mercedes-Benz,Classe E,9.0,Berline,Essence,5000.0,83000.0,5.0,0
+6aedeb8b93934e16d5ae69b9,2026-11-25T23:02:16.950250+00:00,la-manouba,Gris,Avec kilométrage,Automatique,2022.0,<1.0L,Hyundai,I 30,6.0,Cabriolet,Essence,85000.0,92000.0,4.0,0
+6aedd48028cf9f77de8976a4,2026-11-25T23:02:41.438040+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2020.0,1.3L,Fiat,Doblo,5.0,Utilitaire,Diesel,29000.0,168885.0,6.0,0
+6aedcd1e28cf9f77de8970a3,2026-11-25T23:03:02.140945+00:00,gabs,Marron,Avec kilométrage,Automatique,2020.0,1.2L,Nissan,Qashqai,6.0,Berline,Essence,57500.0,145000.0,6.0,0
+6aedcb7493934e16d5ae51fd,2026-11-25T23:03:12.561011+00:00,nabeul,Noir,Inconnu,Automatique,2022.0,1.6L,Kia,Sportage,,4 x 4,Hybride essence,123500.0,89500.0,4.0,0
+6aedc35128cf9f77de89691c,2026-11-25T23:03:59.979241+00:00,ariana,Gris,Avec kilométrage,Manuelle,2011.0,1.4L,Peugeot,207,6.0,Compacte,Essence,25000.0,182000.0,15.0,0
+6ad67154edf59475163cc33e,2026-11-25T23:04:37.800903+00:00,tunis,Noir,Avec kilométrage,Manuelle,2024.0,1.5L,MG,ZS,7.0,Berline,Essence,69980.0,21600.0,2.0,0
+6aedb4e228cf9f77de8961b3,2026-11-25T23:05:01.939674+00:00,la-manouba,Gris,Avec kilométrage,Manuelle,2001.0,2.2L,Peugeot,406,7.0,Berline,Diesel,32000.0,260000.0,25.0,0
+6aedb38628cf9f77de8960f1,2026-11-25T23:05:12.257444+00:00,sousse,Blanc,Avec kilométrage,Automatique,2020.0,1.2L,Nissan,Qashqai,6.0,4 x 4,Essence,65000.0,120000.0,6.0,0
+6aed9bbc28cf9f77de895225,2026-11-25T23:05:57.381159+00:00,tunis,Bleu,Avec kilométrage,Automatique,2008.0,3.0L,Jaguar,Sovreign,16.0,Berline,Essence,55000.0,88000.0,18.0,0
+6aed914828cf9f77de894bfa,2026-11-25T23:06:21.221291+00:00,sfax,Doré,Avec kilométrage,Automatique,2015.0,1.2L,Renault,Symbol,5.0,Compacte,Essence,31500.0,179500.0,11.0,0
+6aed8c5793934e16d5ae2b32,2026-11-25T23:06:31.760808+00:00,zaghouan,Blanc,Avec kilométrage,Manuelle,,<1.0L,Volkswagen,Golf 2,4.0,Compacte,Diesel,12000.0,,,0
+6aed79c728cf9f77de894121,2026-11-25T23:07:03.022388+00:00,monastir,Gris,Avec kilométrage,Manuelle,2011.0,Inconnu,Volkswagen,Golf 6,,Inconnu,Diesel,34000.0,380000.0,15.0,0
+6aed62c428cf9f77de89394f,2026-11-25T23:07:23.517072+00:00,sousse,Noir,Avec kilométrage,Manuelle,2021.0,1.2L,Ssangyong,Tivoli,6.0,Compacte,Essence,46000.0,180000.0,5.0,0
+6aed2e6893934e16d5ae0faf,2026-11-25T23:07:33.755497+00:00,ariana,Marron,Avec kilométrage,Manuelle,2015.0,1.2L,Kia,Rio,5.0,Autres,Essence,35000.0,97000.0,11.0,0
+6aece34393934e16d5adf028,2026-11-25T23:08:28.664799+00:00,sfax,Blanc,Avec kilométrage,Automatique,2013.0,1.2L,Fiat,500,4.0,Compacte,Essence,37000.0,120000.0,13.0,0
+6aece0f693934e16d5adef1b,2026-11-25T23:08:39.216753+00:00,gafsa,Blanc,Nouveau,Automatique,2026.0,1.5L,BYD,F1,5.0,Autres,Hybride essence,110000.0,5700.0,0.0,0
+6aece08393934e16d5adeedc,2026-11-25T23:09:02.817033+00:00,ariana,Marron,Avec kilométrage,Manuelle,2014.0,1.2L,Peugeot,301,5.0,Compacte,Essence,26900.0,112000.0,12.0,0
+6aecdc6b93934e16d5adec9a,2026-11-25T23:09:26.394442+00:00,monastir,Blanc,Avec kilométrage,Automatique,2016.0,2.2L,Hyundai,Santa Fe,12.0,4 x 4,Diesel,105000.0,148000.0,10.0,0
+6aecdaaf28cf9f77de890947,2026-11-25T23:09:36.663903+00:00,la-manouba,Gris,Avec kilométrage,Automatique,2022.0,3.0L,Hyundai,I 30,7.0,Berline,Essence,85000.0,92000.0,4.0,0
+6aecd7c028cf9f77de89078c,2026-11-25T23:09:47.145847+00:00,la-manouba,Gris,Inconnu,Manuelle,,>4.0L,Fiat,Punto,4.0,Inconnu,Essence,11500.0,,,0
+6aeccc8228cf9f77de8901ad,2026-11-25T23:10:51.419855+00:00,tunis,Noir,Avec kilométrage,Automatique,2023.0,<1.0L,Nissan,Juke,9.0,Utilitaire,Essence,65000.0,124000.0,3.0,0
+6aecc95c93934e16d5ade2b4,2026-11-25T23:11:01.690857+00:00,ariana,Gris,Avec kilométrage,Manuelle,2014.0,1.2L,Volkswagen,Golf 7,7.0,Compacte,Essence,49000.0,170000.0,12.0,0
+6aecc14928cf9f77de88fbc9,2026-11-25T23:11:12.032979+00:00,tunis,Noir,Nouveau,Automatique,2018.0,Inconnu,Volkswagen,Golf 7,,Compacte,Diesel,72000.0,170000.0,8.0,0
+6aecc0b793934e16d5adde69,2026-11-25T23:11:22.349094+00:00,ben-arous,Blanc,Nouveau,Manuelle,2018.0,>4.0L,Citroen,Jumper,9.0,Inconnu,Inconnu,38000.0,,8.0,0
+6aecc06328cf9f77de88fb41,2026-11-25T23:11:32.643306+00:00,tunis,Bleu,Nouveau,Manuelle,2024.0,Inconnu,Hyundai,I 20,4.0,Compacte,Essence,56000.0,70000.0,2.0,0
+6aecbf3628cf9f77de88fa83,2026-11-25T23:11:43.111934+00:00,tunis,Noir,Nouveau,Automatique,2021.0,Inconnu,Toyota,Agya,5.0,Compacte,Essence,36500.0,120000.0,5.0,0
+6aecbe6428cf9f77de88f9fe,2026-11-25T23:11:53.558621+00:00,tunis,Noir,Nouveau,Automatique,2023.0,Inconnu,Volkswagen,Golf 8,8.0,Compacte,Essence,95000.0,74000.0,3.0,0
+6aecb12193934e16d5add60c,2026-11-25T23:12:17.255511+00:00,mahdia,Gris,Avec kilométrage,Manuelle,2017.0,1.2L,Peugeot,208,5.0,Autres,Essence,26000.0,126000.0,9.0,0
+6aecade193934e16d5add49e,2026-11-25T23:12:48.272563+00:00,tunis,Gris,Nouveau,Manuelle,2023.0,Inconnu,Kia,Rio,5.0,Compacte,Essence,52000.0,103000.0,3.0,0
+6aecaba128cf9f77de88f0ac,2026-11-25T23:12:58.512716+00:00,ariana,Noir,Avec kilométrage,Manuelle,2024.0,1.2L,Citroen,C3,4.0,Autres,Essence,35500.0,81000.0,2.0,0
+6aecaa7293934e16d5add30a,2026-11-25T23:13:08.758259+00:00,mahdia,Vert,Avec kilométrage,Automatique,1993.0,1.3L,Audi,80,5.0,Berline,Diesel,7000.0,10000.0,33.0,0
+6aeca6ef93934e16d5add12a,2026-11-25T23:13:32.576594+00:00,sousse,Gris,Avec kilométrage,Manuelle,1984.0,<1.0L,Volvo,C30,1.0,Autres,Diesel,8000.0,300000.0,42.0,0
+6aec96fa28cf9f77de88e59f,2026-11-25T23:14:43.251986+00:00,ariana,Blanc,Avec kilométrage,Automatique,2018.0,1.6L,Nissan,Qashqai,6.0,Compacte,Diesel,46000.0,228000.0,8.0,0
+6aec953593934e16d5adc74a,2026-11-25T23:14:53.522732+00:00,ariana,Rouge,Avec kilométrage,Manuelle,2010.0,1.4L,Citroen,DS3,6.0,Berline,Essence,23000.0,,16.0,0
+6aec8e4d93934e16d5adc3e6,2026-11-25T23:15:03.812680+00:00,sousse,Noir,Avec kilométrage,Manuelle,2024.0,1.2L,Citroen,C3,4.0,Inconnu,Essence,38000.0,55000.0,2.0,0
+6aec86c793934e16d5adbf78,2026-11-25T23:15:14.055179+00:00,tunis,Noir,Avec kilométrage,Automatique,2023.0,1.4L,Skoda,Octavia,8.0,Autres,Essence,68000.0,190000.0,3.0,0
+6aec789c93934e16d5adb787,2026-11-25T23:15:24.306163+00:00,ben-arous,Blanc,Avec kilométrage,Manuelle,2016.0,1.3L,Peugeot,Bipper,,Inconnu,Diesel,21000.0,196033.0,10.0,0
+6aec753393934e16d5adb5b7,2026-11-25T23:15:58.073491+00:00,ben-arous,Noir,Avec kilométrage,Automatique,2024.0,3.0L,Chery,Tiggo,,Inconnu,Inconnu,25000.0,60000.0,2.0,0
+6aec70ca93934e16d5adb324,2026-11-25T23:16:08.320773+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2019.0,1.3L,Peugeot,301,,Utilitaire,Essence,26800.0,133000.0,7.0,0
+6aec6be628cf9f77de88cd68,2026-11-25T23:16:32.589606+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2008.0,1.2L,Volkswagen,Polo,5.0,Compacte,Essence,22500.0,365000.0,18.0,0
+6aec640f28cf9f77de88c913,2026-11-25T23:16:56.127454+00:00,tunis,Gris,Avec kilométrage,Automatique,,1.6L,Hyundai,Creta,7.0,Autres,Essence,70000.0,96000.0,,0
+6aec54d893934e16d5ada3f0,2026-11-25T23:17:27.343870+00:00,tunis,Gris,Avec kilométrage,Manuelle,2019.0,1.2L,Mahindra,Hover,5.0,Compacte,Essence,30000.0,70000.0,7.0,0
+6aec507b28cf9f77de88bde4,2026-11-25T23:17:37.618494+00:00,nabeul,Blanc,Avec kilométrage,Manuelle,2020.0,1.4L,Jeep,Grand Cherokee,8.0,4 x 4,Essence,62000.0,102000.0,6.0,0
+6aec4fd028cf9f77de88bd71,2026-11-25T23:17:47.904254+00:00,ben-arous,Gris,Nouveau,Manuelle,2026.0,1.9L,Isuzu,D-MAX,8.0,Pick up,Diesel,105000.0,0.0,0.0,0
+6aec42e493934e16d5ad9a02,2026-11-25T23:18:24.917998+00:00,gabs,Gris,Avec kilométrage,Manuelle,2024.0,1.1L,Chery,Tiggo,4.0,Compacte,Essence,41500.0,28150.0,2.0,0
+6aec429493934e16d5ad99dc,2026-11-25T23:18:35.180572+00:00,ben-arous,Blanc,Avec kilométrage,Manuelle,,1.2L,Peugeot,208,4.0,Compacte,Essence,33000.0,69500.0,,0
+6aec37d528cf9f77de88b0b1,2026-11-25T23:18:45.435774+00:00,nabeul,Gris,Avec kilométrage,Manuelle,2016.0,1.4L,Citroen,Nemo,,Autres,Essence,35000.0,220000.0,10.0,0
+6aec35da93934e16d5ad93ea,2026-11-25T23:18:56.113167+00:00,ariana,Blanc,Avec kilométrage,Automatique,2019.0,3.0L,Mercedes-Benz,Classe GLA,7.0,Compacte,Essence,120000.0,111000.0,7.0,0
+6aec22b628cf9f77de88aabb,2026-11-25T23:19:27.028130+00:00,tunis,Blanc,Nouveau,Automatique,2020.0,>4.0L,Mercedes-Benz,Classe E,9.0,Berline,Diesel,180000.0,88000.0,6.0,0
+6aec0cba93934e16d5ad8aaa,2026-11-25T23:19:37.271549+00:00,sousse,Gris,Avec kilométrage,Automatique,2018.0,1.4L,Audi,A4,8.0,Berline,Essence,77000.0,165000.0,8.0,0
+6aec09db93934e16d5ad8a01,2026-11-25T23:19:47.613119+00:00,sousse,Bleu,Avec kilométrage,Automatique,2017.0,1.5L,Haval,H6,9.0,4 x 4,Essence,45000.0,209000.0,9.0,0
+6aebd28128cf9f77de889d5d,2026-11-25T23:19:57.813545+00:00,sfax,Gris,Avec kilométrage,Manuelle,2014.0,1.2L,Kia,Picanto,4.0,Inconnu,Essence,29800.0,143000.0,12.0,0
+6aebc71f28cf9f77de889bb8,2026-11-25T23:20:18.533060+00:00,kasserine,Rouge,Nouveau,Manuelle,2017.0,1.2L,Citroen,C15,5.0,Compacte,Essence,26900.0,,9.0,0
+6aebab7993934e16d5ad7800,2026-11-25T23:21:09.929419+00:00,tunis,Bleu,Nouveau,Automatique,2022.0,1.4L,Volkswagen,Golf 8,1.0,Autres,Hybride essence,75500.0,168000.0,4.0,0
+6aeba62d93934e16d5ad743f,2026-11-25T23:21:20.381947+00:00,sfax,Noir,Avec kilométrage,Manuelle,2003.0,2.0L,Toyota,RAV 4,10.0,4 x 4,Essence,40000.0,208000.0,23.0,0
+6aeba35c28cf9f77de888def,2026-11-25T23:21:30.634200+00:00,tunis,Noir,Inconnu,Manuelle,2009.0,Inconnu,Mercedes-Benz,Classe C,7.0,Berline,Essence,40000.0,300000.0,17.0,0
+6aeb9cd393934e16d5ad6d89,2026-11-25T23:22:04.844044+00:00,ben-arous,Noir,Nouveau,Automatique,2024.0,3.0L,Chery,Tiggo,,Inconnu,Inconnu,25000.0,60000.0,2.0,0
+6aeb8e0828cf9f77de88801f,2026-11-25T23:22:48.850551+00:00,tunis,Vert,Avec kilométrage,Manuelle,1996.0,<1.0L,Citroen,Citroen.AX,,Autres,Essence,6500.0,281000.0,30.0,0
+6aeb848f28cf9f77de887b51,2026-11-25T23:22:59.353902+00:00,tunis,Blanc,Inconnu,Manuelle,2022.0,1.2L,Kia,Picanto,4.0,Inconnu,Essence,43500.0,19378.0,4.0,0
+6aeb611e28cf9f77de8868c1,2026-11-25T23:25:04.968475+00:00,ben-arous,Gris,Nouveau,Manuelle,2026.0,<1.0L,Suzuki,Celerio,4.0,Compacte,Essence,39000.0,,0.0,0
+6aeb5f2b93934e16d5ad4b2d,2026-11-25T23:25:15.217835+00:00,tunis,Gris,Avec kilométrage,Inconnu,2017.0,Inconnu,Chery,A5,,Inconnu,Inconnu,33000.0,160000.0,9.0,0
+6aeb551593934e16d5ad46fd,2026-11-25T23:25:35.873878+00:00,ben-arous,Gris,Inconnu,Manuelle,2008.0,1.4L,Opel,Astra,5.0,Compacte,Essence,25000.0,244000.0,18.0,0
+6aeb52e028cf9f77de8862b5,2026-11-25T23:25:56.659439+00:00,tunis,Blanc,Avec kilométrage,Automatique,2015.0,1.5L,Mercedes-Benz,Classe C,9.0,Compacte,Essence,68000.0,190000.0,11.0,0
+6aeb509c93934e16d5ad4440,2026-11-25T23:26:17.222248+00:00,ariana,Blanc,Avec kilométrage,Automatique,2015.0,2.0L,Land Rover,Range Rover Evoque,15.0,4 x 4,Essence,89000.0,80775.0,11.0,0
+6aeb445c93934e16d5ad3d87,2026-11-25T23:26:40.979609+00:00,tunis,Noir,Pièces manquantes,Manuelle,2005.0,1.2L,Fiat,Uno,5.0,Autres,Essence,7000.0,,21.0,0
+6aeb3c9128cf9f77de885684,2026-11-25T23:27:11.654275+00:00,tunis,Gris,Nouveau,Manuelle,2021.0,Inconnu,Peugeot,208,5.0,Compacte,Essence,44000.0,29000.0,5.0,0
+6aeb3b8228cf9f77de8855fa,2026-11-25T23:27:21.890229+00:00,tunis,Beige,Nouveau,Manuelle,2023.0,Inconnu,Kia,Picanto,5.0,Compacte,Essence,43500.0,123000.0,3.0,0
+6aeb39e428cf9f77de8854d1,2026-11-25T23:27:59.135660+00:00,tunis,Noir,Nouveau,Automatique,2020.0,Inconnu,BMW,Serie 4,7.0,Berline,Essence,78000.0,125000.0,6.0,0
+6aeb398528cf9f77de885475,2026-11-25T23:28:09.377851+00:00,tunis,Noir,Avec kilométrage,Manuelle,2022.0,<1.0L,Renault,Clio,5.0,Compacte,Essence,39500.0,139000.0,4.0,0
+6aeb392628cf9f77de885414,2026-11-25T23:28:19.861570+00:00,tunis,Rouge,Nouveau,Automatique,2022.0,Inconnu,Hyundai,Grand i10,5.0,Compacte,Essence,48000.0,65000.0,4.0,0
+6aeb344128cf9f77de884f15,2026-11-25T23:28:53.820380+00:00,tunis,Gris,Avec kilométrage,Manuelle,2012.0,1.4L,Peugeot,207,5.0,Compacte,Essence,26500.0,178000.0,14.0,0
+6aeb2d3d28cf9f77de8847ff,2026-11-25T23:29:04.309252+00:00,ben-arous,Inconnu,Inconnu,Manuelle,,Inconnu,Renault,Clio,,Inconnu,Essence,23500.0,356000.0,,0
+6aeb0b4828cf9f77de8835e7,2026-11-25T23:31:15.217523+00:00,ariana,Blanc,Nouveau,Manuelle,2025.0,1.6L,Fiat,Doblo,5.0,Utilitaire,Diesel,7000.0,32000.0,1.0,0
+6aeb052e93934e16d5ad136d,2026-11-25T23:31:47.624350+00:00,tunis,Inconnu,Nouveau,Automatique,2023.0,Inconnu,Mercedes-Benz,Classe GLC,12.0,4 x 4,Essence,207995.0,53000.0,3.0,0
+6aeb027728cf9f77de88304a,2026-11-25T23:32:08.608346+00:00,ariana,Noir,Avec kilométrage,Manuelle,2017.0,1.2L,Volkswagen,Golf,7.0,Compacte,Essence,60000.0,127689.0,9.0,0
+6aeafecb93934e16d5ad0f61,2026-11-25T23:32:32.176448+00:00,sfax,Blanc,Nouveau,Manuelle,2018.0,1.2L,Kia,Rio,5.0,Berline,Essence,46000.0,174000.0,8.0,0
+6aeafd5d93934e16d5ad0e70,2026-11-25T23:32:42.412824+00:00,ariana,Blanc,Avec kilométrage,Manuelle,2021.0,1.5L,Geely,GK-GL,6.0,4 x 4,Essence,47900.0,58000.0,5.0,0
+6aeaf6c993934e16d5ad0aeb,2026-11-25T23:33:16.245024+00:00,sousse,Bleu,Avec kilométrage,Manuelle,2017.0,1.4L,Fiat,Fiorino,5.0,Monospace,Essence,38000.0,181000.0,9.0,0
+6aeaf2b928cf9f77de88274b,2026-11-25T23:33:40.118947+00:00,nabeul,Gris,Avec kilométrage,Manuelle,2018.0,1.2L,Peugeot,2008,5.0,Monospace,Essence,46000.0,102000.0,8.0,0
+6aeaec1f93934e16d5ad0553,2026-11-25T23:33:50.416033+00:00,tunis,Gris,Avec kilométrage,Automatique,2010.0,1.3L,Fiat,Grande Punto,5.0,Compacte,Essence,23800.0,280000.0,16.0,0
+6aeae6e593934e16d5ad02f7,2026-11-25T23:34:00.877730+00:00,tunis,Noir,Avec kilométrage,Manuelle,2022.0,<1.0L,Renault,Clio,4.0,Compacte,Essence,34000.0,50000.0,4.0,0
+6ade30e828cf9f77de82c322,2026-11-25T23:34:11.128142+00:00,ariana,Noir,Avec kilométrage,Automatique,2022.0,1.2L,Ford,ECOSPORT,7.0,Autres,Essence,53000.0,,4.0,0
+6aead71828cf9f77de881c38,2026-11-25T23:34:31.677598+00:00,ariana,Blanc,Avec kilométrage,Automatique,2023.0,1.2L,Toyota,Aygo,5.0,Autres,Essence,32000.0,80000.0,3.0,0
+6aeacbaf93934e16d5acfbb7,2026-11-25T23:34:41.984773+00:00,tunis,Noir,Avec kilométrage,Automatique,2014.0,1.4L,Peugeot,508,7.0,Berline,Essence,38000.0,153000.0,12.0,0
+6aea559428cf9f77de880098,2026-11-25T23:35:02.506253+00:00,sfax,Noir,Avec kilométrage,Manuelle,2005.0,1.4L,Fiat,Siena,5.0,Autres,Essence,17500.0,300000.0,21.0,0
+6aea41ed28cf9f77de87f65e,2026-11-25T23:35:13.158562+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2002.0,1.2L,Opel,Corsa,4.0,Compacte,Essence,13000.0,1111.0,24.0,0
+6aea41df28cf9f77de87f656,2026-11-25T23:35:23.807413+00:00,la-manouba,Bleu,Nouveau,Manuelle,2025.0,1.5L,MG,3,6.0,Berline,Essence,55000.0,13000.0,1.0,0
+6aea39e293934e16d5acd449,2026-11-25T23:35:34.230073+00:00,tunis,Argent,Avec kilométrage,Automatique,2018.0,1.2L,Kia,Picanto,5.0,Compacte,Essence,40500.0,,8.0,0
+6aea358293934e16d5acd1d9,2026-11-25T23:36:08.887293+00:00,ariana,Noir,Avec kilométrage,Automatique,2022.0,3.5L,Volkswagen,Passat,8.0,Compacte,Hybride essence,85000.0,,4.0,0
+6aea343e93934e16d5acd143,2026-11-25T23:36:19.120941+00:00,sfax,Gris,Avec kilométrage,Manuelle,2010.0,1.4L,Volkswagen,Golf 6,5.0,Compacte,Essence,35000.0,254000.0,16.0,0
+6aea2bdd93934e16d5accd4d,2026-11-25T23:36:29.548854+00:00,le-kef,Gris,Avec kilométrage,Manuelle,2008.0,1.9L,Volkswagen,Passat,6.0,Berline,Diesel,28000.0,,18.0,0
+6aea26dc93934e16d5acca8e,2026-11-25T23:36:50.079838+00:00,ben-arous,Noir,Inconnu,Inconnu,2024.0,<1.0L,Chery,Tiggo,,Inconnu,Inconnu,25000.0,60000.0,2.0,0
+6aea209c28cf9f77de87e477,2026-11-25T23:37:10.886807+00:00,nabeul,Blanc,Nouveau,Manuelle,2021.0,1.5L,Renault,Kangoo,5.0,Monospace,Diesel,65000.0,155000.0,5.0,0
+6aea1f7c28cf9f77de87e3e0,2026-11-25T23:37:21.171117+00:00,nabeul,Bleu,Avec kilométrage,Manuelle,2019.0,1.6L,Volkswagen,Golf,6.0,Berline,Diesel,65000.0,186000.0,7.0,0
+6aea1ce493934e16d5acc5be,2026-11-25T23:37:31.463568+00:00,ariana,Noir,Nouveau,Automatique,2008.0,3.0L,Mercedes-Benz,Classe ML,13.0,4 x 4,Diesel,60000.0,296000.0,18.0,0
+6aea199693934e16d5acc3cc,2026-11-25T23:37:41.692456+00:00,nabeul,Gris,Avec kilométrage,Manuelle,2003.0,1.2L,Peugeot,206+,7.0,Berline,Essence,13500.0,300000.0,23.0,0
+6aea0d4428cf9f77de87d9c6,2026-11-25T23:38:18.443418+00:00,mahdia,Bleu,Avec kilométrage,Automatique,2020.0,1.6L,Peugeot,308,6.0,Autres,Diesel,42000.0,215000.0,6.0,0
+6aea03c093934e16d5acb7c7,2026-11-25T23:39:16.343613+00:00,le-kef,Blanc,Non dédouanné,Manuelle,2000.0,2.0L,Isuzu,D-MAX,9.0,Pick up,Diesel,16500.0,199000.0,26.0,0
+6aea02ce93934e16d5acb6f1,2026-11-25T23:39:26.590882+00:00,tunis,Blanc,Avec kilométrage,Automatique,2019.0,1.2L,Mahindra,Hover,5.0,Berline,Essence,30000.0,126000.0,7.0,0
+6aea021028cf9f77de87d395,2026-11-25T23:39:36.926043+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2020.0,Inconnu,Mahindra,Scorpion,7.0,Utilitaire,Diesel,42000.0,,6.0,0
+6ad74e6805d5690b8c1442c4,2026-11-25T23:40:11.070749+00:00,tunis,Autre,Avec kilométrage,Manuelle,2020.0,<1.0L,Seat,Ibiza,4.0,Compacte,Essence,41500.0,175000.0,6.0,0
+6ae9e68d28cf9f77de87c32f,2026-11-25T23:41:01.397755+00:00,sousse,Gris,Avec kilométrage,Manuelle,2015.0,1.2L,Seat,Ibiza,5.0,Berline,Essence,31500.0,,11.0,0
+6ae9dc1c28cf9f77de87bd82,2026-11-25T23:42:02.940977+00:00,la-manouba,Noir,Avec kilométrage,Automatique,2020.0,2.0L,Mercedes-Benz,Classe E,12.0,Berline,Hybride essence,170000.0,43000.0,6.0,0
+6ae9d4ef28cf9f77de87b98b,2026-11-25T23:42:33.719456+00:00,sfax,Gris,Avec kilométrage,Automatique,2022.0,1.5L,Ssangyong,Korando,9.0,Autres,Essence,12345.0,115000.0,4.0,0
+6ae9d29628cf9f77de87b84c,2026-11-25T23:42:44.006101+00:00,la-manouba,Noir,Avec kilométrage,Manuelle,2010.0,2.5L,Nissan,Navara,8.0,4 x 4,Diesel,45000.0,206000.0,16.0,0
+6ae9cc8293934e16d5ac9744,2026-11-25T23:43:07.921132+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2012.0,1.6L,Citroen,C5,6.0,Berline,Diesel,35000.0,317000.0,14.0,0
+6ae9c58128cf9f77de87b018,2026-11-25T23:43:38.585594+00:00,ben-arous,Blanc,Avec kilométrage,Manuelle,2021.0,>4.0L,Fiat,Doblo,,Utilitaire,Diesel,29000.0,,5.0,0
+6ae9c19528cf9f77de87ad78,2026-11-25T23:43:49.114718+00:00,sousse,Blanc,Avec kilométrage,Manuelle,2022.0,1.2L,Kia,Rio,5.0,Berline,Essence,43500.0,89000.0,4.0,0
+6ae9b8bd28cf9f77de87a73c,2026-11-25T23:43:59.574944+00:00,sfax,Gris,Avec kilométrage,Automatique,2021.0,1.4L,Audi,Q3,8.0,Inconnu,Hybride essence,110000.0,135000.0,5.0,0
+6ae9b3d493934e16d5ac8721,2026-11-25T23:44:33.301504+00:00,ben-arous,Gris,Inconnu,Manuelle,,1.4L,Audi,A2,5.0,Inconnu,Diesel,15000.0,,,0
+6ae9a7b693934e16d5ac7fb7,2026-11-25T23:45:31.733562+00:00,monastir,Gris,Avec kilométrage,Manuelle,2019.0,2.0L,Volkswagen,Tiguan,8.0,4 x 4,Diesel,100000.0,92200.0,7.0,0
+6ae9a70593934e16d5ac7f4c,2026-11-25T23:45:41.974330+00:00,tunis,Rouge,Avec kilométrage,Manuelle,2013.0,1.2L,Citroen,DS3,5.0,Compacte,Essence,28000.0,182000.0,13.0,0
+6ae9a28e28cf9f77de879843,2026-11-25T23:45:52.212960+00:00,nabeul,Blanc,Nouveau,Manuelle,2025.0,1.5L,Citroen,Berlingo,,Monospace,Diesel,85000.0,20000.0,1.0,0
+6ae9a1ba28cf9f77de879796,2026-11-25T23:46:02.473245+00:00,ariana,Bleu,Nouveau,Automatique,2021.0,1.2L,Renault,Kadjar,,Inconnu,Essence,65000.0,98900.0,5.0,0
+6ae99f9c93934e16d5ac79d3,2026-11-25T23:46:26.073084+00:00,monastir,Rouge,Nouveau,Automatique,2024.0,<1.0L,Hyundai,I 10,4.0,Compacte,Essence,44900.0,29000.0,2.0,0
+6ae9971a28cf9f77de8791bd,2026-11-25T23:46:50.717949+00:00,sfax,Blanc,Avec kilométrage,Manuelle,2014.0,1.2L,Kia,Rio,5.0,Compacte,Essence,37000.0,189000.0,12.0,0
+6ae9856b93934e16d5ac6ecd,2026-11-25T23:47:32.372760+00:00,le-kef,Blanc,Avec kilométrage,Manuelle,2023.0,<1.0L,Renault,Megane,6.0,Berline,Essence,48700.0,125000.0,3.0,0
+6ae9837328cf9f77de878a55,2026-11-25T23:47:42.657098+00:00,ariana,Noir,Avec kilométrage,Automatique,2009.0,2.0L,Peugeot,407 SW,9.0,Berline,Essence,34500.0,106000.0,17.0,0
+6ae909a093934e16d5ac5580,2026-11-25T23:48:27.632627+00:00,tunis,Bleu,Nouveau,Automatique,2026.0,1.2L,Chery,Tiggo,7.0,Compacte,Essence,50000.0,26500.0,0.0,0
+6ae8fa1c28cf9f77de876a69,2026-11-25T23:48:38.855129+00:00,sfax,Blanc,Avec kilométrage,Automatique,2017.0,1.5L,Haval,H6,,4 x 4,Essence,39000.0,248000.0,9.0,0
+6ae8f5f028cf9f77de8767df,2026-11-25T23:48:49.176842+00:00,tunis,Gris,Avec kilométrage,Manuelle,2009.0,1.4L,Renault,Clio,,Autres,Diesel,22500.0,,17.0,0
+6ae8ea3328cf9f77de8760f9,2026-11-25T23:50:15.601917+00:00,mdenine,Noir,Avec kilométrage,Manuelle,2011.0,2.0L,Volkswagen,Passat,9.0,Berline,Diesel,55000.0,455000.0,15.0,0
+6ae8d36e28cf9f77de8754a9,2026-11-25T23:51:30.439152+00:00,ariana,Rouge,Avec kilométrage,Manuelle,2020.0,<1.0L,Suzuki,Carry,4.0,Compacte,Essence,29800.0,50000.0,6.0,0
+6ae8b26d93934e16d5ac271b,2026-11-25T23:52:31.615741+00:00,tozeur,Blanc,Nouveau,Manuelle,2019.0,1.5L,Peugeot,308 SW,,Berline,Diesel,48000.0,131000.0,7.0,0
+6ae8b1da28cf9f77de87437e,2026-11-25T23:52:55.461127+00:00,tunis,Noir,Avec kilométrage,Automatique,2002.0,<1.0L,Peugeot,206,4.0,Compacte,Essence,17000.0,268000.0,24.0,0
+6ae8ac4e28cf9f77de873fc1,2026-11-25T23:53:19.317206+00:00,sfax,Noir,Avec kilométrage,Automatique,2015.0,1.1L,Hyundai,I 10,4.0,Compacte,Essence,32000.0,193000.0,11.0,0
+6ae8a91028cf9f77de873da7,2026-11-25T23:53:53.648360+00:00,sousse,Rouge,Avec kilométrage,Manuelle,2000.0,1.8L,Renault,Laguna,7.0,Compacte,Essence,17500.0,250000.0,26.0,0
+6ae8a6e528cf9f77de873c20,2026-11-25T23:54:03.904649+00:00,sousse,Blanc,Avec kilométrage,Manuelle,2012.0,Inconnu,Volkswagen,Amarok,,4 x 4,Diesel,70000.0,116000.0,14.0,0
+6ae89c9a93934e16d5ac194e,2026-11-25T23:54:24.692572+00:00,jendouba,Blanc,Avec kilométrage,Manuelle,2000.0,2.0L,Renault,Laguna,5.0,Autres,Diesel,11000.0,,26.0,0
+6ae89adb28cf9f77de873474,2026-11-25T23:54:45.595698+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2012.0,1.6L,Seat,Exeo,7.0,Berline,Essence,30500.0,246000.0,14.0,0
+6ae89a8f93934e16d5ac17f5,2026-11-25T23:54:56.329851+00:00,ariana,Gris,Nouveau,Automatique,2022.0,1.6L,Kia,Sportage,10.0,4 x 4,Essence,105000.0,65000.0,4.0,0
+6ae8987628cf9f77de873306,2026-11-25T23:55:06.612489+00:00,tunis,Noir,Avec kilométrage,Automatique,2012.0,1.6L,Citroen,C4,7.0,Berline,Essence,26000.0,140000.0,14.0,0
+6ae8931228cf9f77de87305d,2026-11-25T23:55:16.860270+00:00,ariana,Blanc,Avec kilométrage,Automatique,2010.0,2.1L,Audi,Q5,13.0,4 x 4,Essence,49000.0,245000.0,16.0,0
+6ae8926993934e16d5ac138b,2026-11-25T23:55:27.108626+00:00,sfax,Gris,Inconnu,Manuelle,2008.0,3.0L,Peugeot,308,,Inconnu,Essence,23000.0,,18.0,0
+6ae88bf228cf9f77de872c7a,2026-11-25T23:56:10.528975+00:00,le-kef,Multicolore,Nouveau,Manuelle,2017.0,Inconnu,Citroen,C3,4.0,Inconnu,Essence,32000.0,190000.0,9.0,0
+6ae88acd93934e16d5ac0f43,2026-11-25T23:56:20.929745+00:00,tunis,Rouge,Avec kilométrage,Manuelle,2019.0,1.2L,Citroen,C1,3.0,Autres,Essence,33000.0,158000.0,7.0,0
+6ae888ee93934e16d5ac0e24,2026-11-25T23:56:32.130495+00:00,sfax,Blanc,Avec kilométrage,Manuelle,2015.0,1.6L,Kia,Cerato,,Berline,Essence,45000.0,157000.0,11.0,0
+6ae8785193934e16d5ac0547,2026-11-25T23:57:50.241924+00:00,ben-arous,Gris,Nouveau,Manuelle,2021.0,1.2L,Peugeot,208,5.0,Berline,Essence,370000.0,56000.0,5.0,0
+6ae8749d28cf9f77de871f73,2026-11-25T23:58:24.161883+00:00,tunis,Noir,Avec kilométrage,Automatique,2020.0,1.2L,Nissan,Qashqai,6.0,Autres,Essence,62000.0,142000.0,6.0,0
+6ae86d1c28cf9f77de871a8b,2026-11-25T23:59:11.230066+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2010.0,1.2L,Fiat,Grande Punto,5.0,Compacte,Essence,21000.0,300000.0,16.0,0
+6ae8672193934e16d5abfa33,2026-11-25T23:59:33.100320+00:00,tunis,Gris,Avec kilométrage,Manuelle,2021.0,1.2L,Kia,Rio,5.0,Compacte,Essence,60500.0,63000.0,5.0,0
+6ae8561e28cf9f77de870b1e,2026-11-26T00:00:09.932900+00:00,mdenine,Noir,Nouveau,Manuelle,2005.0,1.6L,Volkswagen,Passat,7.0,Autres,Essence,28000.0,360000.0,21.0,0
+6ae851d493934e16d5abecb9,2026-11-26T00:00:30.454204+00:00,bizerte,Blanc,Avec kilométrage,Manuelle,2020.0,1.3L,Fiat,Fiorino,5.0,Utilitaire,Diesel,29000.0,170000.0,6.0,0
+6ae8433a93934e16d5abe4b5,2026-11-26T00:00:40.701294+00:00,nabeul,Gris,Avec kilométrage,Manuelle,2023.0,1.2L,Kia,Rio,5.0,Compacte,Essence,42000.0,106000.0,3.0,0
+6ae8207c93934e16d5abdb99,2026-11-26T00:01:11.582807+00:00,tataouine,Noir,Avec kilométrage,Automatique,2020.0,Inconnu,Audi,Q7,23.0,4 x 4,Hybride essence,205000.0,140000.0,6.0,0
+6ae7c13893934e16d5abc591,2026-11-26T00:02:09.164925+00:00,tataouine,Noir,Avec kilométrage,Automatique,2012.0,Inconnu,Citroen,C4,7.0,Berline,Essence,32000.0,169000.0,14.0,0
+6ae7b43028cf9f77de86dcd2,2026-11-26T00:02:46.351480+00:00,mdenine,Gris,Avec kilométrage,Manuelle,2010.0,1.6L,Citroen,C5,6.0,Berline,Diesel,27000.0,480000.0,16.0,0
+6ae7b01d28cf9f77de86da9a,2026-11-26T00:02:56.599498+00:00,tunis,Noir,Avec kilométrage,Manuelle,2019.0,1.5L,MG,ZS,7.0,Inconnu,Essence,53500.0,95000.0,7.0,0
+6ae7addc93934e16d5abbd0f,2026-11-26T00:03:07.134802+00:00,mahdia,Blanc,Nouveau,Manuelle,2023.0,<1.0L,Volkswagen,Polo,5.0,Berline,Essence,59000.0,162000.0,3.0,0
+6ae7a7db28cf9f77de86d601,2026-11-26T00:03:30.742549+00:00,tunis,Bleu,Avec kilométrage,Manuelle,1998.0,1.2L,Peugeot,106,4.0,Compacte,Essence,13500.0,240000.0,28.0,0
+6ae7912028cf9f77de86c8f2,2026-11-26T00:03:40.997972+00:00,tunis,Noir,Avec kilométrage,Manuelle,2008.0,1.9L,Volkswagen,Passat,6.0,Berline,Diesel,35500.0,204000.0,18.0,0
+6ae7907628cf9f77de86c88d,2026-11-26T00:03:51.276839+00:00,sidi-bouzid,Inconnu,Avec kilométrage,Manuelle,2015.0,Inconnu,Chevrolet,Aveo,5.0,Inconnu,Essence,24500.0,184000.0,11.0,0
+6ae78a9593934e16d5aba82b,2026-11-26T00:04:22.046293+00:00,monastir,Bleu,Avec kilométrage,Manuelle,2020.0,<1.0L,Volkswagen,Polo,4.0,Compacte,Essence,42500.0,180000.0,6.0,0
+6ae78a1b93934e16d5aba7d7,2026-11-26T00:04:32.246677+00:00,mahdia,Bleu,Avec kilométrage,Automatique,,2.0L,BMW,Serie 5,10.0,Berline,Diesel,42000.0,272000.0,,0
+6ae7824928cf9f77de86bfbe,2026-11-26T00:04:55.812831+00:00,sfax,Gris,Avec kilométrage,Manuelle,2001.0,<1.0L,Toyota,RAV 4,9.0,Autres,Essence,29500.0,340000.0,25.0,0
+6ae7819293934e16d5aba2a9,2026-11-26T00:05:06.047170+00:00,tunis,Autre,Avec kilométrage,Manuelle,2002.0,1.6L,Peugeot,206,5.0,Berline,Diesel,10500.0,,24.0,0
+6ae7716793934e16d5ab9970,2026-11-26T00:05:16.426404+00:00,ben-arous,Blanc,Avec kilométrage,Manuelle,2024.0,1.5L,Chery,Tiggo,6.0,Compacte,Essence,45000.0,110000.0,2.0,0
+6ae7700628cf9f77de86b55a,2026-11-26T00:05:26.675388+00:00,kasserine,Rouge,Avec kilométrage,Automatique,2023.0,<1.0L,Chery,Tiggo,6.0,Compacte,Essence,35000.0,75000.0,3.0,0
+6ae76fff93934e16d5ab985a,2026-11-26T00:05:36.908769+00:00,sousse,Gris,Avec kilométrage,Automatique,2021.0,1.5L,BMW,Serie 2,8.0,Berline,Essence,95000.0,111000.0,5.0,0
+6ae76aaf93934e16d5ab95a8,2026-11-26T00:06:08.867947+00:00,mahdia,Rouge,Avec kilométrage,Manuelle,1998.0,1.4L,Volkswagen,Polo,4.0,Inconnu,Essence,16000.0,,28.0,0
+6ae763bb93934e16d5ab920e,2026-11-26T00:06:29.362564+00:00,tataouine,Noir,Avec kilométrage,Automatique,2012.0,Inconnu,Citroen,C4,7.0,Inconnu,Essence,32000.0,169000.0,14.0,0
+6ae762f793934e16d5ab91a1,2026-11-26T00:06:49.884296+00:00,ben-arous,Multicolore,Non dédouanné,Automatique,2025.0,2.2L,Iveco,Trakker,1.0,Berline,Hybride Diesel,12345.0,,1.0,0
+6ae7615c93934e16d5ab90b9,2026-11-26T00:07:10.563966+00:00,monastir,Noir,Inconnu,Manuelle,2015.0,1.6L,mini,One,,Compacte,Essence,34800.0,120000.0,11.0,0
+6ae753ca93934e16d5ab899e,2026-11-26T00:07:57.820343+00:00,sousse,Bleu,Avec kilométrage,Manuelle,1983.0,1.8L,Peugeot,205,5.0,Berline,Diesel,6000.0,,43.0,0
+6ae751c793934e16d5ab889d,2026-11-26T00:08:35.240580+00:00,sousse,Noir,Pièces manquantes,Manuelle,1989.0,>4.0L,Mercedes-Benz,Classe E,8.0,Berline,Essence,8000.0,,37.0,0
+6ae73d6093934e16d5ab7f4c,2026-11-26T00:09:26.831015+00:00,ariana,Gris,Avec kilométrage,Manuelle,2014.0,1.6L,Toyota,Hi Ace,6.0,Monospace,Essence,22500.0,476000.0,12.0,0
+6ae7294728cf9f77de869272,2026-11-26T00:10:03.594640+00:00,tunis,Gris,Avec kilométrage,Manuelle,2009.0,1.4L,Peugeot,308,6.0,Berline,Essence,23000.0,210000.0,17.0,0
+6ae7239e28cf9f77de868fe4,2026-11-26T00:10:37.353288+00:00,mahdia,Gris,Avec kilométrage,Manuelle,2012.0,1.2L,Kia,Rio,5.0,Autres,Essence,30000.0,275000.0,14.0,0
+6ae7190228cf9f77de868b30,2026-11-26T00:10:57.997708+00:00,bizerte,Bleu,Avec kilométrage,Manuelle,2024.0,1.2L,Kia,Rio,5.0,Autres,Essence,75500.0,22000.0,2.0,0
+6ae718c693934e16d5ab6e08,2026-11-26T00:11:08.227700+00:00,kasserine,Noir,Avec kilométrage,Manuelle,2013.0,1.2L,Renault,Clio,5.0,Berline,Essence,33500.0,240000.0,13.0,0
+6ae715dc93934e16d5ab6ce0,2026-11-26T00:11:18.472545+00:00,ben-arous,Blanc,Avec kilométrage,Manuelle,2011.0,1.2L,Fiat,Grande Punto,5.0,Compacte,Essence,22000.0,240000.0,15.0,0
+6ae70d1093934e16d5ab692b,2026-11-26T00:11:38.965602+00:00,sfax,Gris,Avec kilométrage,Manuelle,2017.0,1.5L,Haval,Autres,6.0,Berline,Essence,33000.0,165000.0,9.0,0
+6ae65bdb93934e16d5ab3cc9,2026-11-26T00:15:01.657780+00:00,kasserine,Noir,Avec kilométrage,Automatique,2010.0,1.6L,Peugeot,3008,6.0,Monospace,Diesel,32500.0,380000.0,16.0,0
+6ae659e628cf9f77de865953,2026-11-26T00:15:12.136635+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2022.0,1.5L,Peugeot,308,,Inconnu,Diesel,79000.0,136700.0,4.0,0
+6ae6590628cf9f77de8658ce,2026-11-26T00:15:22.371761+00:00,tunis,Blanc,Avec kilométrage,Automatique,2014.0,1.3L,Chevrolet,Aveo,5.0,Berline,Essence,25500.0,145000.0,12.0,0
+6ae6549593934e16d5ab38d6,2026-11-26T00:15:32.606089+00:00,tunis,Blanc,Avec kilométrage,Automatique,2013.0,1.6L,Volkswagen,Golf,,Inconnu,Essence,52000.0,,13.0,0
+6ae650f993934e16d5ab36cb,2026-11-26T00:15:53.096178+00:00,sousse,Autre,Nouveau,Manuelle,2018.0,1.2L,Peugeot,308,6.0,Autres,Essence,42800.0,129500.0,8.0,0
+6ae6509828cf9f77de86542b,2026-11-26T00:16:03.326720+00:00,tunis,Blanc,Avec kilométrage,Automatique,2022.0,1.5L,Dongfeng,s50,7.0,Berline,Essence,44000.0,124000.0,4.0,0
+6ae6500228cf9f77de8653d0,2026-11-26T00:16:13.558174+00:00,ariana,Inconnu,Inconnu,Manuelle,2015.0,Inconnu,Mercedes-Benz,Classe A,6.0,Inconnu,Essence,54000.0,168000.0,11.0,0
+6ae64f9393934e16d5ab360a,2026-11-26T00:16:24.856317+00:00,sousse,Rouge,Nouveau,Manuelle,2021.0,1.2L,Mahindra,Hover,5.0,Utilitaire,Essence,29500.0,55000.0,5.0,0
+6ae64e9c28cf9f77de8652f9,2026-11-26T00:16:35.092046+00:00,ariana,Gris,Avec kilométrage,Automatique,2007.0,1.6L,Renault,Laguna Estate,7.0,Compacte,Essence,16000.0,150000.0,19.0,0
+6ae64a2593934e16d5ab32fd,2026-11-26T00:16:45.324024+00:00,tunis,Beige,Avec kilométrage,Manuelle,2015.0,1.2L,Renault,Symbol,5.0,Berline,Essence,32000.0,137300.0,11.0,0
+6ae649b693934e16d5ab32b2,2026-11-26T00:16:55.559302+00:00,tunis,Inconnu,Avec kilométrage,Manuelle,2009.0,Inconnu,Fiat,Punto,5.0,Berline,Essence,22000.0,226000.0,17.0,0
+6ae63f2728cf9f77de864a8d,2026-11-26T00:17:19.187553+00:00,tunis,Inconnu,Inconnu,Inconnu,,1.8L,Ford,Escort,6.0,Inconnu,Diesel,7000.0,,,0
+6ae63d0428cf9f77de864970,2026-11-26T00:17:39.641730+00:00,sousse,Noir,Inconnu,Manuelle,2016.0,1.4L,Peugeot,Bipper,,Inconnu,Diesel,22000.0,,10.0,0
+6ae625cb28cf9f77de863c69,2026-11-26T00:18:20.787031+00:00,tunis,Noir,Avec kilométrage,Manuelle,2017.0,1.6L,Chevrolet,Cruze,7.0,Berline,Essence,38000.0,161407.0,9.0,0
+6ae60afb93934e16d5ab114e,2026-11-26T00:20:27.069668+00:00,tunis,Noir,Avec kilométrage,Automatique,2012.0,1.3L,Toyota,Yaris Verso,5.0,Berline,Essence,23500.0,,14.0,0
+6ae60a1e93934e16d5ab10ef,2026-11-26T00:20:51.093757+00:00,le-kef,Bleu,Inconnu,Manuelle,1999.0,Inconnu,Opel,Campo,10.0,4 x 4,Diesel,50000.0,410000.0,27.0,0
+6ae6037d93934e16d5ab0d82,2026-11-26T00:21:01.315572+00:00,tunis,Gris,Avec kilométrage,Manuelle,2023.0,1.5L,Dacia,Duster,5.0,Compacte,Diesel,62000.0,115000.0,3.0,0
+6ae6021093934e16d5ab0c91,2026-11-26T00:21:11.826030+00:00,kasserine,Inconnu,Inconnu,Inconnu,,1.9L,Peugeot,Expert,,Autres,Diesel,19200.0,,,0
+6ae5f97693934e16d5ab08a1,2026-11-26T00:21:45.587846+00:00,ariana,Blanc,Avec kilométrage,Automatique,2016.0,1.5L,BMW,X1,7.0,4 x 4,Essence,54900.0,173000.0,10.0,0
+6ae5d72293934e16d5aaf9b1,2026-11-26T00:23:19.929478+00:00,mdenine,Gris,Nouveau,Manuelle,2021.0,Inconnu,Renault,Clio,5.0,Compacte,Essence,43000.0,78000.0,5.0,0
+6acbf7d423043fa1d8d6ab5f,2026-11-26T00:23:50.930386+00:00,tunis,Blanc,Avec kilométrage,Automatique,2019.0,1.5L,BMW,Serie 4,7.0,Berline,Essence,80000.0,57000.0,7.0,0
+6ae5cb7e93934e16d5aaf423,2026-11-26T00:24:14.436709+00:00,tunis,Noir,Nouveau,Automatique,2021.0,2.0L,MG,HS,15.0,4 x 4,Essence,73000.0,56000.0,5.0,0
+6ae5c6a528cf9f77de860fb1,2026-11-26T00:24:45.261418+00:00,tunis,Jaune,Avec kilométrage,Manuelle,,Inconnu,Fiat,Punto,,Inconnu,Inconnu,8000.0,,,0
+6ae5c1a393934e16d5aaefbd,2026-11-26T00:25:22.411100+00:00,ariana,Gris,Nouveau,Automatique,2023.0,2.0L,Jeep,Grand Cherokee,16.0,4 x 4,Hybride essence,189000.0,53500.0,3.0,0
+6ae5c08b28cf9f77de860cc6,2026-11-26T00:25:33.350462+00:00,tunis,Noir,Avec kilométrage,Manuelle,2011.0,1.2L,Seat,Ibiza,,Inconnu,Essence,26000.0,283000.0,15.0,0
+6ae5a90228cf9f77de860158,2026-11-26T00:26:33.874749+00:00,tunis,Noir,Avec kilométrage,Automatique,2021.0,1.5L,MG,ZS,7.0,Inconnu,Essence,62500.0,80000.0,5.0,0
+6ae5a1bf93934e16d5aae136,2026-11-26T00:26:44.419570+00:00,zaghouan,Gris,Avec kilométrage,Manuelle,2009.0,3.0L,Audi,A5,15.0,Berline,Diesel,63000.0,66000.0,17.0,0
+6ae5991b93934e16d5aadec2,2026-11-26T00:27:08.213349+00:00,monastir,Gris,Avec kilométrage,Manuelle,2022.0,1.2L,Kia,Picanto,5.0,Berline,Essence,41990.0,92000.0,4.0,0
+6ae56e7628cf9f77de85eec5,2026-11-26T00:28:15.688769+00:00,zaghouan,Blanc,Avec kilométrage,Manuelle,2016.0,1.4L,Citroen,Nemo,6.0,Compacte,Diesel,30000.0,158000.0,10.0,0
+6ae5292528cf9f77de85d2a3,2026-11-26T00:28:25.971656+00:00,sousse,Bleu,Avec kilométrage,Automatique,2022.0,1.5L,Autres,Autres,10.0,4 x 4,Hybride essence,87000.0,55000.0,4.0,0
+6ae5254b28cf9f77de85d079,2026-11-26T00:28:36.334139+00:00,ariana,Noir,Avec kilométrage,Automatique,2009.0,2.0L,Peugeot,407 SW,9.0,Berline,Essence,34500.0,106000.0,17.0,0
+6ae5073693934e16d5aa9f45,2026-11-26T00:28:59.861190+00:00,ariana,Marron,Nouveau,Manuelle,2014.0,1.2L,Peugeot,301,5.0,Berline,Essence,23500.0,195000.0,12.0,0
+6ae5054c28cf9f77de85bc2b,2026-11-26T00:29:10.164125+00:00,bja,Gris,RS,Automatique,2012.0,2.0L,Volkswagen,Jetta,7.0,Berline,Essence,52000.0,,14.0,0
+6ae4fca728cf9f77de85b77a,2026-11-26T00:29:30.585514+00:00,tunis,Blanc,Inconnu,Manuelle,2008.0,Inconnu,Ford,Tourneo,,Inconnu,Diesel,19800.0,,18.0,0
+6ae4fbc128cf9f77de85b6ed,2026-11-26T00:29:41.001235+00:00,sfax,Gris,Avec kilométrage,Manuelle,2015.0,1.2L,Nissan,Micra,5.0,Berline,Essence,26500.0,194000.0,11.0,0
+6add095793934e16d5a74e9c,2026-11-26T00:30:01.456421+00:00,nabeul,Blanc,Avec kilométrage,Manuelle,1997.0,1.2L,Opel,Corsa,4.0,Utilitaire,Essence,12000.0,,29.0,0
+6ae4eb9228cf9f77de85ae6c,2026-11-26T00:30:48.422434+00:00,ariana,Noir,Avec kilométrage,Automatique,2021.0,2.0L,Mercedes-Benz,Classe GLC,12.0,Inconnu,Hybride essence,135001.0,76500.0,5.0,0
+6ae4e7a328cf9f77de85ac02,2026-11-26T00:31:52.415873+00:00,sfax,Noir,Avec kilométrage,Automatique,2009.0,1.2L,Chevrolet,Aveo,5.0,Utilitaire,Essence,12000.0,,17.0,0
+6ae4e23193934e16d5aa8a9a,2026-11-26T00:32:16.180765+00:00,la-manouba,Blanc,Avec kilométrage,Manuelle,2013.0,1.4L,Peugeot,Bipper,6.0,Berline,Diesel,20500.0,,13.0,0
+6ae4da9593934e16d5aa871c,2026-11-26T00:32:26.417848+00:00,sfax,Vert,Avec kilométrage,Manuelle,1995.0,1.1L,Citroen,AX,4.0,Berline,Essence,6700.0,,31.0,0
+6ae4c3c828cf9f77de85961c,2026-11-26T00:32:49.904185+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2019.0,1.3L,Fiat,Fiorino,5.0,Utilitaire,Diesel,24000.0,321000.0,7.0,0
+6ae4b86328cf9f77de858e00,2026-11-26T00:33:00.134903+00:00,sousse,Blanc,Avec kilométrage,Automatique,2017.0,1.5L,BMW,Serie 4,7.0,Berline,Essence,72000.0,184000.0,9.0,0
+6ae4b2c028cf9f77de8589b3,2026-11-26T00:33:23.646656+00:00,monastir,Gris,Avec kilométrage,Automatique,2022.0,1.6L,Opel,Mokka,10.0,4 x 4,Hybride essence,72000.0,98000.0,4.0,0
+6ae48eda93934e16d5aa55bc,2026-11-26T00:34:18.223369+00:00,la-manouba,Blanc,Non dédouanné,Manuelle,1982.0,1.4L,Renault,R4,4.0,Autres,Essence,3100.0,22222.0,44.0,0
+6ae487b293934e16d5aa5224,2026-11-26T00:34:41.804302+00:00,mahdia,Marron,Nouveau,Automatique,2020.0,1.6L,Volkswagen,Caddy,7.0,Utilitaire,Diesel,62000.0,212000.0,6.0,0
+6ae481c328cf9f77de856bfb,2026-11-26T00:34:52.028536+00:00,tunis,Noir,Inconnu,Manuelle,2013.0,2.0L,BMW,Serie 3,8.0,Berline,Diesel,54500.0,230000.0,13.0,0
+6ae4752128cf9f77de8564fb,2026-11-26T00:35:56.430822+00:00,tunis,Autre,Avec kilométrage,Manuelle,2016.0,1.6L,Mazda,3,6.0,Compacte,Essence,41500.0,,10.0,0
+6ae46b2e28cf9f77de855ec7,2026-11-26T00:36:43.733680+00:00,bizerte,Bleu,Avec kilométrage,Manuelle,1989.0,1.2L,BMW,Serie 1,7.0,Berline,Diesel,8000.0,,37.0,0
+6ae469fa28cf9f77de855e05,2026-11-26T00:37:07.182737+00:00,mdenine,Blanc,Avec kilométrage,Manuelle,2017.0,1.2L,Kia,Rio,5.0,Berline,Essence,44750.0,109000.0,9.0,0
+6ae45f2928cf9f77de85578d,2026-11-26T00:37:17.420598+00:00,tunis,Gris,Avec kilométrage,Automatique,2022.0,1.5L,Ford,Kuga,11.0,4 x 4,Essence,76000.0,127000.0,4.0,0
+6ae4570c93934e16d5aa3680,2026-11-26T00:37:40.875322+00:00,tunis,Noir,Nouveau,Manuelle,2023.0,3.0L,Dacia,Sandero,6.0,Inconnu,Essence,65000.0,27000.0,3.0,0
+6ae430b593934e16d5aa281d,2026-11-26T00:39:29.679451+00:00,tunis,Noir,Avec kilométrage,Manuelle,2023.0,1.2L,Citroen,C5,7.0,4 x 4,Essence,63000.0,37000.0,3.0,0
+6ae3e96d28cf9f77de8537e1,2026-11-26T00:39:39.934860+00:00,sfax,Blanc,Avec kilométrage,Manuelle,1994.0,1.1L,Renault,Clio,,Compacte,Essence,8000.0,200000.0,32.0,0
+6ae3c65f93934e16d5aa134f,2026-11-26T00:39:50.158450+00:00,kairouan,Noir,Nouveau,Manuelle,2020.0,2.5L,Isuzu,D-MAX,,4 x 4,Diesel,143000.0,116000.0,6.0,0
+6ae3ac6093934e16d5aa0632,2026-11-26T00:40:21.121478+00:00,tunis,Rouge,Avec kilométrage,Manuelle,2022.0,1.2L,Kia,Rio,5.0,Compacte,Essence,62000.0,16000.0,4.0,0
+6ae3a81828cf9f77de852077,2026-11-26T00:40:31.375193+00:00,tunis,Gris,Avec kilométrage,Automatique,2022.0,1.5L,MG,ehs,,4 x 4,Hybride essence,85000.0,80000.0,4.0,0
+6ae3915293934e16d5a9f6e6,2026-11-26T00:42:02.508414+00:00,kasserine,Gris,Avec kilométrage,Manuelle,2012.0,2.1L,Mercedes-Benz,Classe C,7.0,Berline,Diesel,52000.0,213000.0,14.0,0
+6ae3887b28cf9f77de850de7,2026-11-26T00:42:22.839638+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2021.0,<1.0L,Ford,ECOSPORT,7.0,Cabriolet,Essence,68000.0,35800.0,5.0,0
+6ae3861193934e16d5a9f066,2026-11-26T00:42:56.659434+00:00,tunis,Blanc,Nouveau,Manuelle,2020.0,1.2L,Citroen,C-Elysée,5.0,Berline,Essence,27800.0,,6.0,0
+6ae3833a28cf9f77de850b00,2026-11-26T00:43:06.821872+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2022.0,1.2L,Peugeot,208,5.0,Inconnu,Essence,34000.0,100000.0,4.0,0
+6ae3793393934e16d5a9e9ab,2026-11-26T00:43:51.205955+00:00,tunis,Bleu,Avec kilométrage,Automatique,2015.0,1.4L,Audi,A1,6.0,Autres,Essence,39000.0,300000.0,11.0,0
+6ae376dd93934e16d5a9e887,2026-11-26T00:44:01.477097+00:00,tunis,Noir,Avec kilométrage,Automatique,2020.0,1.5L,Volkswagen,Golf 8,8.0,Autres,Essence,85000.0,100000.0,6.0,0
+6ae373fc93934e16d5a9e723,2026-11-26T00:44:11.702129+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2021.0,1.2L,Kia,Rio,5.0,Compacte,Essence,53000.0,85200.0,5.0,0
+6ae368b393934e16d5a9e0cb,2026-11-26T00:45:42.789803+00:00,tunis,Noir,Avec kilométrage,Automatique,2022.0,1.2L,Peugeot,2008,7.0,Berline,Essence,70000.0,37500.0,4.0,0
+6ae3627f28cf9f77de84f79e,2026-11-26T00:45:53.099719+00:00,bizerte,Noir,Avec kilométrage,Manuelle,2015.0,1.2L,Kia,Rio,5.0,Berline,Essence,32000.0,,11.0,0
+6ae3618393934e16d5a9db20,2026-11-26T00:46:03.451577+00:00,tunis,Noir,Avec kilométrage,Automatique,2009.0,2.0L,Audi,Q5,13.0,4 x 4,Essence,45476.0,208000.0,17.0,0
+6ae35dce93934e16d5a9d93b,2026-11-26T00:46:27.029882+00:00,la-manouba,Gris,Avec kilométrage,Manuelle,2003.0,1.9L,Volkswagen,Golf 4,8.0,Berline,Diesel,27000.0,392000.0,23.0,0
+6ae3599a28cf9f77de84f31c,2026-11-26T00:46:37.276294+00:00,bja,Bleu,Inconnu,Manuelle,2013.0,1.2L,Chevrolet,Spark,5.0,Inconnu,Essence,23000.0,136000.0,13.0,0
+6ae3596e93934e16d5a9d6d3,2026-11-26T00:46:47.538853+00:00,bja,Blanc,Avec kilométrage,Manuelle,2012.0,1.6L,Audi,A3,6.0,Pick up,Essence,38000.0,206000.0,14.0,0
+6ae3582b93934e16d5a9d636,2026-11-26T00:46:57.768689+00:00,tunis,Noir,Avec kilométrage,Automatique,2011.0,1.4L,Seat,Leon ST,7.0,Berline,Essence,31000.0,240000.0,15.0,0
+6ae3512193934e16d5a9d085,2026-11-26T00:47:31.630199+00:00,sfax,Gris,Nouveau,Automatique,2026.0,1.5L,Toyota,Yaris,,Inconnu,Inconnu,20000.0,3000.0,0.0,0
+6ae3496a93934e16d5a9ca40,2026-11-26T00:47:52.084220+00:00,sfax,Gris,Avec kilométrage,Manuelle,2018.0,1.3L,Fiat,Doblo,,Utilitaire,Diesel,26500.0,220000.0,8.0,0
+6ae3404393934e16d5a9c340,2026-11-26T00:48:25.953935+00:00,tunis,Gris,Avec kilométrage,Automatique,2018.0,3.0L,Ford,ECOSPORT,7.0,Berline,Essence,42000.0,147000.0,8.0,0
+6ae33fde28cf9f77de84df0f,2026-11-26T00:48:36.207124+00:00,sousse,Blanc,Avec kilométrage,Manuelle,2017.0,2.7L,Fiat,Doblo,5.0,Autres,Diesel,26500.0,280000.0,9.0,0
+6ae33b4f93934e16d5a9bf4d,2026-11-26T00:49:23.530902+00:00,gabs,Autre,Avec kilométrage,Manuelle,2018.0,1.5L,Audi,A3,6.0,Berline,Essence,59000.0,,8.0,0
+6ae337dc28cf9f77de84d8f9,2026-11-26T00:49:44.328731+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2012.0,1.5L,Kia,Rio,5.0,Berline,Essence,25000.0,233000.0,14.0,0
+6ae3302193934e16d5a9b828,2026-11-26T00:50:04.754507+00:00,sfax,Gris,Avec kilométrage,Manuelle,2016.0,1.5L,Mazda,2,6.0,Compacte,Essence,36000.0,160000.0,10.0,0
+6ae3207393934e16d5a9ace0,2026-11-26T00:50:25.138136+00:00,sousse,Gris,Avec kilométrage,Manuelle,2014.0,Inconnu,Mazda,2,,Inconnu,Essence,260000.0,220000.0,12.0,0
+6ae31d5e28cf9f77de84c67f,2026-11-26T00:50:35.302559+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2016.0,Inconnu,Peugeot,208,5.0,Compacte,Essence,30000.0,147000.0,10.0,0
+6ae30ca128cf9f77de84b831,2026-11-26T00:51:12.008130+00:00,tunis,Rouge,Avec kilométrage,Automatique,2014.0,2.0L,Ssangyong,Korando,11.0,4 x 4,Diesel,36000.0,150000.0,12.0,0
+6ae3006c28cf9f77de84accf,2026-11-26T00:51:32.615659+00:00,monastir,Blanc,Avec kilométrage,Manuelle,2023.0,Inconnu,Hyundai,I 10,5.0,Autres,Essence,38000.0,143000.0,3.0,0
+6ae2f74293934e16d5a98ae2,2026-11-26T00:51:52.957289+00:00,gafsa,Noir,Avec kilométrage,Manuelle,2001.0,>4.0L,Peugeot,206,,Inconnu,Essence,18000.0,,25.0,0
+6ae2f5d028cf9f77de84a716,2026-11-26T00:52:03.134308+00:00,tunis,Noir,Nouveau,Automatique,2023.0,1.5L,MG,GT,7.0,Berline,Essence,69000.0,34000.0,3.0,0
+6ae2f35428cf9f77de84a624,2026-11-26T00:52:13.297589+00:00,nabeul,Noir,Avec kilométrage,Automatique,2020.0,<1.0L,Ford,ECOSPORT,7.0,Inconnu,Essence,45000.0,132990.0,6.0,0
+6ae2f06a28cf9f77de84a53f,2026-11-26T00:52:23.466956+00:00,ariana,Blanc,Avec kilométrage,Automatique,2024.0,1.4L,Audi,A3,8.0,Berline,Essence,93000.0,99500.0,2.0,0
+6ae2edea93934e16d5a98708,2026-11-26T00:52:33.751504+00:00,mdenine,Beige,Nouveau,Manuelle,1987.0,1.6L,Peugeot,104,4.0,Compacte,Essence,9000.0,0.0,39.0,0
+6ae2ed0193934e16d5a9867a,2026-11-26T00:52:43.920885+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2017.0,1.6L,Seat,Altea,5.0,Monospace,Diesel,34000.0,,9.0,0
+6ae2762628cf9f77de848bb6,2026-11-26T00:52:54.083915+00:00,ben-arous,Gris,Avec kilométrage,Manuelle,2014.0,1.2L,Volkswagen,Golf,5.0,Compacte,Essence,41000.0,245000.0,12.0,0
+6ae2716893934e16d5a96ddd,2026-11-26T00:53:04.274423+00:00,sfax,Argent,Avec kilométrage,Manuelle,2017.0,1.5L,Mazda,E2000,6.0,Berline,Essence,40000.0,90000.0,9.0,0
+6ae26b1b93934e16d5a96b05,2026-11-26T00:53:24.799736+00:00,nabeul,Noir,Avec kilométrage,Manuelle,2024.0,Inconnu,Citroen,C3,,Compacte,Essence,37000.0,,2.0,0
+6ae2666f28cf9f77de848569,2026-11-26T00:53:35.050584+00:00,ariana,Noir,Avec kilométrage,Automatique,2022.0,1.6L,Peugeot,3008,10.0,Autres,Hybride essence,94990.0,44000.0,4.0,0
+6ae256e093934e16d5a9614a,2026-11-26T00:53:55.662578+00:00,mahdia,Bleu,Nouveau,Manuelle,2022.0,<1.0L,Skoda,Fabia,5.0,Compacte,Essence,47500.0,56000.0,4.0,0
+6ae2538f28cf9f77de847c0e,2026-11-26T00:54:05.902104+00:00,ben-arous,Noir,Nouveau,Manuelle,2014.0,1.6L,Ford,Mondeo,7.0,Berline,Essence,39000.0,,12.0,0
+6ae2524f93934e16d5a95f27,2026-11-26T00:54:16.128411+00:00,bizerte,Vert,Avec kilométrage,Manuelle,1998.0,>4.0L,Renault,Clio,5.0,Autres,Essence,16500.0,284000.0,28.0,0
+6ae23f2028cf9f77de847181,2026-11-26T00:54:53.263174+00:00,ariana,Gris,Avec kilométrage,Manuelle,2020.0,1.2L,Citroen,C35,4.0,Compacte,Essence,30000.0,100800.0,6.0,0
+6ae23b0428cf9f77de846efa,2026-11-26T00:55:03.558008+00:00,ben-arous,Autre,Nouveau,Automatique,2026.0,<1.0L,Chery,Tiggo,4.0,4 x 4,Essence,3000.0,0.0,0.0,0
+6ae2299093934e16d5a9494d,2026-11-26T00:55:48.102039+00:00,ben-arous,Gris,Avec kilométrage,Automatique,2012.0,1.2L,Mercedes-Benz,Classe C Coupe,9.0,Cabriolet,Diesel,55000.0,295000.0,14.0,0
+6ae225fe28cf9f77de8463aa,2026-11-26T00:55:58.579710+00:00,monastir,Blanc,Avec kilométrage,Automatique,2025.0,1.5L,wallyscar,wolf,8.0,Pick up,Essence,93800.0,20000.0,1.0,0
+6ae223ae93934e16d5a946bd,2026-11-26T00:56:42.738966+00:00,sfax,Blanc,Avec kilométrage,Manuelle,2017.0,1.2L,Citroen,Nemo,4.0,Utilitaire,Diesel,23000.0,60000.0,9.0,0
+6ae222cf28cf9f77de846228,2026-11-26T00:56:53.003546+00:00,ariana,Noir,Avec kilométrage,Manuelle,2012.0,2.0L,Volkswagen,Passat CC,8.0,Berline,Diesel,37900.0,301000.0,14.0,0
+6ae221f793934e16d5a945ea,2026-11-26T00:57:03.339909+00:00,monastir,Blanc,Avec kilométrage,Manuelle,2020.0,1.6L,Peugeot,Partner,5.0,Utilitaire,Diesel,39800.0,290000.0,6.0,0
+6ae2210e28cf9f77de846135,2026-11-26T00:57:13.966118+00:00,ariana,Marron,Avec kilométrage,Manuelle,2012.0,2.0L,Volkswagen,Tiguan,11.0,4 x 4,Essence,39900.0,217000.0,14.0,0
+6ae2178828cf9f77de845bc6,2026-11-26T00:57:34.484248+00:00,ariana,Gris,Avec kilométrage,Manuelle,2010.0,<1.0L,Fiat,Palio,4.0,Compacte,Essence,23900.0,172000.0,16.0,0
+6ae1eec393934e16d5a928f7,2026-11-26T00:59:14.132863+00:00,monastir,Noir,Avec kilométrage,Manuelle,2012.0,2.0L,Mercedes-Benz,Classe C Coupe,7.0,Compacte,Diesel,49000.0,230000.0,14.0,0
+6ae1e8a593934e16d5a9259d,2026-11-26T00:59:45.405788+00:00,tunis,Marron,Nouveau,Automatique,2014.0,1.6L,BMW,Serie 3,7.0,Berline,Essence,65000.0,174000.0,12.0,0
+6ae1e36293934e16d5a922be,2026-11-26T01:00:34.809811+00:00,bizerte,Blanc,Avec kilométrage,Automatique,,2.0L,Audi,Q3,11.0,4 x 4,Essence,145000.0,21000.0,,0
+6ae1e31793934e16d5a922a2,2026-11-26T01:00:45.495689+00:00,tunis,Noir,Avec kilométrage,Automatique,2014.0,1.6L,BMW,Serie 3,7.0,Berline,Essence,66000.0,146000.0,12.0,0
+6ae1da7c93934e16d5a91ddb,2026-11-26T01:01:24.820649+00:00,tunis,Gris,Avec kilométrage,Manuelle,1996.0,2.8L,Mitsubishi,Pajero,11.0,4 x 4,Diesel,37000.0,,30.0,0
+6ae1d14793934e16d5a917e1,2026-11-26T01:02:12.082893+00:00,tunis,Gris,Avec kilométrage,Manuelle,2004.0,1.4L,Peugeot,307,5.0,Autres,Essence,19000.0,303500.0,22.0,0
+6ae1ce5528cf9f77de8431be,2026-11-26T01:02:22.328270+00:00,tunis,Gris,Inconnu,Inconnu,2017.0,<1.0L,Renault,Clio,4.0,Berline,Essence,34000.0,,9.0,0
+6ae1cbcc93934e16d5a91440,2026-11-26T01:02:32.592896+00:00,sousse,Noir,Avec kilométrage,Manuelle,2006.0,1.2L,Renault,Megane,6.0,Berline,Essence,25000.0,359000.0,20.0,0
+6ae1b5a093934e16d5a90760,2026-11-26T01:04:10.278098+00:00,tunis,Noir,Nouveau,Automatique,2026.0,1.3L,Mercedes-Benz,Classe GLA,,Autres,Hybride essence,179000.0,9500.0,0.0,0
+6ae1aa1828cf9f77de841d55,2026-11-26T01:05:04.551062+00:00,sousse,Rouge,Avec kilométrage,Manuelle,2014.0,1.2L,Renault,Clio,2.0,Compacte,Essence,35000.0,190000.0,12.0,0
+6ae17e7f28cf9f77de84139c,2026-11-26T09:28:43.173087+00:00,mdenine,Blanc,Nouveau,Automatique,2021.0,2.3L,Renault,Master,,Utilitaire,Diesel,54000.0,264500.0,5.0,0
+6ae134dd28cf9f77de8407eb,2026-11-26T09:29:44.124493+00:00,sousse,Doré,Avec kilométrage,Automatique,,1.5L,Haval,H6,8.0,Autres,Essence,96000.0,89000.0,,0
+6ae1287028cf9f77de84037f,2026-11-26T09:29:54.417345+00:00,nabeul,Blanc,Avec kilométrage,Automatique,2025.0,1.5L,Seat,Seat.Altea XL,8.0,Compacte,Essence,143000.0,44000.0,1.0,0
+6ae11b7d93934e16d5a8e3b8,2026-11-26T09:30:28.327358+00:00,monastir,Noir,Avec kilométrage,Automatique,2024.0,1.5L,MG,GT,10.0,Autres,Essence,58000.0,31000.0,2.0,0
+6ae111e993934e16d5a8df68,2026-11-26T09:30:38.590618+00:00,gabs,Inconnu,Inconnu,Manuelle,,Inconnu,Citroen,ZX,,Inconnu,Essence,9300.0,,,0
+6ae10f8d93934e16d5a8de17,2026-11-26T09:30:48.894351+00:00,siliana,Blanc,Avec kilométrage,Manuelle,2017.0,1.2L,Kia,Rio,5.0,Berline,Essence,41500.0,,9.0,0
+6ae0f8f328cf9f77de83ecf1,2026-11-26T09:31:09.733256+00:00,ariana,Autre,Avec kilométrage,Manuelle,2021.0,1.2L,Hyundai,I 10,5.0,Inconnu,Essence,38000.0,,5.0,0
+6ae0f82e28cf9f77de83ec89,2026-11-26T09:31:19.992072+00:00,sousse,Blanc,Avec kilométrage,Manuelle,2013.0,2.0L,Citroen,Berlingo,5.0,Compacte,Diesel,29900.0,15500.0,13.0,0
+6ae0f61a28cf9f77de83eb51,2026-11-26T09:31:30.242794+00:00,tunis,Noir,Avec kilométrage,Automatique,,3.2L,BMW,Serie 3,9.0,Berline,Diesel,35500.0,320000.0,,0
+6ae0f4ca93934e16d5a8cfce,2026-11-26T09:31:40.837636+00:00,ariana,Blanc,Avec kilométrage,Manuelle,2005.0,<1.0L,Opel,Corsa,4.0,Compacte,Essence,14800.0,247000.0,21.0,0
+6ae0ee4c93934e16d5a8cbfd,2026-11-26T09:32:04.441905+00:00,tunis,Gris,Avec kilométrage,Manuelle,2017.0,1.1L,Audi,A3,6.0,Compacte,Essence,65000.0,232209.0,9.0,0
+6ae0e34c93934e16d5a8c631,2026-11-26T09:32:24.917980+00:00,nabeul,Blanc,Avec kilométrage,Manuelle,2018.0,2.0L,Kia,Sportage,7.0,Monospace,Diesel,85000.0,,8.0,0
+6ae0e30193934e16d5a8c601,2026-11-26T09:32:35.155372+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2011.0,1.6L,Volkswagen,Passat,5.0,Berline,Diesel,41000.0,309000.0,15.0,0
+6ae0d47493934e16d5a8bece,2026-11-26T09:33:48.887731+00:00,la-manouba,Noir,Avec kilométrage,Automatique,2019.0,1.2L,Citroen,C35,6.0,Berline,Essence,40000.0,120000.0,7.0,0
+6ae0d36a93934e16d5a8be58,2026-11-26T09:33:59.115925+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2004.0,1.2L,Renault,Megane,5.0,Compacte,Diesel,20000.0,,22.0,0
+6ae0c46c93934e16d5a8b676,2026-11-26T09:34:53.351139+00:00,nabeul,Argent,Avec kilométrage,Manuelle,2010.0,1.3L,Peugeot,206+,5.0,Autres,Essence,19500.0,250000.0,16.0,0
+6ae0c30428cf9f77de83cff8,2026-11-26T09:35:03.560684+00:00,tunis,Rouge,Avec kilométrage,Automatique,2022.0,1.5L,Autres,Autres,7.0,Berline,Essence,55000.0,135000.0,4.0,0
+6ae0b73e93934e16d5a8aeb1,2026-11-26T09:35:13.788921+00:00,ariana,Gris,Avec kilométrage,Manuelle,,1.2L,Kia,Rio,5.0,Inconnu,Essence,32000.0,,,0
+6ae0a81293934e16d5a8a5e7,2026-11-26T09:35:50.513306+00:00,tunis,Noir,Nouveau,Manuelle,2004.0,1.6L,Volkswagen,New Beetle,6.0,Cabriolet,Essence,30000.0,115000.0,22.0,0
+6ae0a02593934e16d5a8a123,2026-11-26T10:03:53.758364+00:00,tunis,Blanc,Avec kilométrage,Manuelle,2023.0,<1.0L,Skoda,Fabia,4.0,Compacte,Essence,40900.0,120000.0,3.0,0
+6ae099e228cf9f77de83b80a,2026-11-26T10:04:18.139341+00:00,sousse,Noir,Avec kilométrage,Manuelle,2007.0,1.6L,Peugeot,407,6.0,Berline,Diesel,14500.0,305000.0,19.0,0
+6ae08b0f28cf9f77de83afdc,2026-11-26T10:05:06.761814+00:00,la-manouba,Bleu,Inconnu,Automatique,2005.0,Inconnu,BMW,Serie 5,11.0,Inconnu,Diesel,35000.0,376000.0,21.0,0
+6ae0887c93934e16d5a89431,2026-11-26T10:05:17.255664+00:00,tunis,Gris,Inconnu,Automatique,2008.0,Inconnu,Nissan,Qashqai,9.0,Inconnu,Essence,40000.0,130000.0,18.0,0
+6ae07ff228cf9f77de83a930,2026-11-26T10:06:02.728523+00:00,sfax,Gris,Avec kilométrage,Manuelle,2018.0,3.0L,Peugeot,Bipper,5.0,Inconnu,Diesel,24000.0,157000.0,8.0,0
+6ae0756928cf9f77de83a207,2026-11-26T10:14:42.732721+00:00,tunis,Noir,Avec kilométrage,Automatique,2000.0,Inconnu,Mercedes-Benz,Classe ML,13.0,4 x 4,Essence,19000.0,212000.0,26.0,0
+6ae0704728cf9f77de839ebc,2026-11-26T10:15:04.210662+00:00,tunis,Gris,Avec kilométrage,Automatique,2025.0,1.5L,MG,5,6.0,Berline,Essence,63000.0,25500.0,1.0,0
+6ae0678a28cf9f77de839929,2026-11-26T10:15:47.561793+00:00,ariana,Blanc,Avec kilométrage,Manuelle,2011.0,1.2L,Fiat,500,4.0,Compacte,Essence,26500.0,200000.0,15.0,0
+6ae051d828cf9f77de838fb0,2026-11-26T10:18:13.199894+00:00,nabeul,Noir,Avec kilométrage,Automatique,2013.0,2.0L,BMW,Serie 5,10.0,Berline,Essence,64800.0,,13.0,0
+6ae051a028cf9f77de838fa2,2026-11-26T10:18:23.748105+00:00,sidi-bouzid,Blanc,Non dédouanné,Automatique,2022.0,1.5L,Peugeot,Partner,5.0,Utilitaire,Diesel,35000.0,109000.0,4.0,0
+6adfd6b693934e16d5a85ebe,2026-11-26T10:18:55.451240+00:00,tunis,Gris,Avec kilométrage,Manuelle,2012.0,1.5L,Nissan,Juke,6.0,Berline,Diesel,32000.0,200000.0,14.0,0
+6adfc88828cf9f77de837226,2026-11-26T10:19:30.816120+00:00,tunis,Blanc,Avec kilométrage,Automatique,2016.0,1.6L,BMW,Serie 1,7.0,Compacte,Essence,56000.0,104000.0,10.0,0
+6adfbb4f93934e16d5a8517c,2026-11-26T10:20:15.977348+00:00,gabs,Gris,Avec kilométrage,Manuelle,2013.0,1.4L,Volkswagen,Polo,5.0,Berline,Essence,37500.0,244000.0,13.0,0
+6adfd49d93934e16d5a85df6,2026-11-26T10:52:55.083183+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2008.0,1.2L,Fiat,Grande Punto,5.0,Compacte,Essence,15300.0,300000.0,18.0,0
+6adfa49e93934e16d5a843d1,2026-11-26T10:54:12.725332+00:00,ariana,Noir,Avec kilométrage,Manuelle,2013.0,1.2L,Citroen,C-Elysée,5.0,Berline,Essence,22500.0,226000.0,13.0,0
+6adf902528cf9f77de8352e3,2026-11-26T10:56:04.502411+00:00,ben-arous,Blanc,Inconnu,Automatique,2015.0,2.0L,Hyundai,Ix 35,,4 x 4,Diesel,51000.0,278000.0,11.0,0
+6adf8d5093934e16d5a8376d,2026-11-26T10:56:14.774543+00:00,tunis,Noir,Avec kilométrage,Automatique,2010.0,2.0L,Audi,Q5,13.0,4 x 4,Essence,49000.0,209000.0,16.0,0
+6adf7d8c28cf9f77de834a41,2026-11-26T10:57:28.591281+00:00,gabs,Rouge,Avec kilométrage,Automatique,2021.0,1.6L,Kia,Rio,5.0,Berline,Essence,58000.0,71000.0,5.0,0
+6adf744c93934e16d5a82b3f,2026-11-26T10:58:02.586033+00:00,sousse,Noir,Nouveau,Automatique,2022.0,<1.0L,Ford,Puma,,Compacte,Hybride essence,222222.0,75000.0,4.0,0
+6adf734428cf9f77de83446d,2026-11-26T10:58:12.848443+00:00,ben-arous,Blanc,Avec kilométrage,Manuelle,2018.0,3.0L,Fiat,Fiorino,5.0,Utilitaire,Diesel,25000.0,,8.0,0
+6adf6bb593934e16d5a8264c,2026-11-26T10:59:33.543963+00:00,ariana,Noir,Avec kilométrage,Manuelle,,Inconnu,Volkswagen,Passat,,Inconnu,Diesel,15000.0,,,0
+6adf634a93934e16d5a82170,2026-11-26T10:59:57.064708+00:00,sousse,Blanc,Avec kilométrage,Manuelle,2017.0,Inconnu,Fiat,500,,Compacte,Essence,38900.0,102860.0,9.0,0
+6adf5f6793934e16d5a81f2a,2026-11-26T11:00:17.628561+00:00,ben-arous,Gris,Avec kilométrage,Automatique,2008.0,1.2L,Fiat,Punto,5.0,Compacte,Essence,16500.0,231000.0,18.0,0
+6adf55d528cf9f77de8332ab,2026-11-26T11:01:12.021531+00:00,monastir,Gris,Avec kilométrage,Manuelle,2016.0,1.5L,Citroen,Berlingo,5.0,Utilitaire,Diesel,38000.0,215000.0,10.0,0
+6adf553128cf9f77de833254,2026-11-26T11:01:22.275922+00:00,mdenine,Noir,Nouveau,Automatique,,2.0L,Mercedes-Benz,Classe C,9.0,Berline,Essence,62000.0,268000.0,,0
+6adf525628cf9f77de8330a8,2026-11-26T11:01:32.521365+00:00,sfax,Gris,Avec kilométrage,Manuelle,2013.0,1.2L,Volkswagen,Gol,5.0,Compacte,Essence,50000.0,146000.0,13.0,0
+6adf47da28cf9f77de832a9c,2026-11-26T11:01:42.896620+00:00,tunis,Gris,Avec kilométrage,Manuelle,2021.0,3.0L,Peugeot,Partner,5.0,Inconnu,Diesel,42000.0,217127.0,5.0,0
+6adf3f9c93934e16d5a80c28,2026-11-26T11:02:06.422558+00:00,gafsa,Noir,Avec kilométrage,Automatique,2007.0,1.9L,Audi,A3,7.0,Berline,Diesel,27900.0,384000.0,19.0,0
+6adf0ef993934e16d5a7eea7,2026-11-26T11:05:04.260394+00:00,tunis,Noir,Avec kilométrage,Manuelle,2013.0,Inconnu,Peugeot,508,,Inconnu,Essence,24000.0,226000.0,13.0,0
+6adf0c9c28cf9f77de8306d6,2026-11-26T11:05:24.800365+00:00,tunis,Noir,Avec kilométrage,Manuelle,2018.0,1.3L,Citroen,Nemo,5.0,Autres,Diesel,25000.0,205000.0,8.0,0
+6adf084893934e16d5a7eb9e,2026-11-26T11:05:45.211354+00:00,ben-arous,Vert,Avec kilométrage,Manuelle,,1.4L,Volkswagen,Polo,6.0,Berline,Essence,14000.0,,,0
+6ade7cd493934e16d5a7d1d5,2026-11-26T11:06:42.729805+00:00,ben-arous,Gris,Nouveau,Manuelle,2018.0,1.2L,Hyundai,I 10,4.0,Compacte,Essence,32000.0,145000.0,8.0,0
+6ade748a28cf9f77de82e7dc,2026-11-26T11:06:52.954975+00:00,nabeul,Gris,Avec kilométrage,Manuelle,2002.0,1.9L,Renault,Laguna,7.0,Autres,Diesel,14500.0,,24.0,0
+6ade702493934e16d5a7cb13,2026-11-26T11:07:26.778511+00:00,tunis,Blanc,Avec kilométrage,Automatique,2022.0,1.4L,Seat,Altea,8.0,Berline,Essence,85000.0,12100.0,4.0,0
+6ade6ebe28cf9f77de82e3c6,2026-11-26T11:07:37.012069+00:00,sfax,Blanc,Avec kilométrage,Automatique,1988.0,1.8L,Isuzu,Landwind,9.0,Compacte,Diesel,5000.0,,38.0,0
+6ade63df28cf9f77de82de7c,2026-11-26T11:14:55.462185+00:00,tunis,Noir,Avec kilométrage,Manuelle,2014.0,1.6L,Nissan,Juke,7.0,Inconnu,Essence,46000.0,169000.0,12.0,0
+6ade5ad893934e16d5a7bffa,2026-11-26T11:15:15.945138+00:00,ariana,Noir,Avec kilométrage,Manuelle,2022.0,Inconnu,Toyota,Corolla,6.0,Inconnu,Essence,71500.0,47000.0,4.0,0
+6ade519d28cf9f77de82d433,2026-11-26T11:16:03.046798+00:00,tunis,Multicolore,Nouveau,Manuelle,2025.0,1.2L,Hyundai,I 20,4.0,Compacte,Essence,67500.0,40000.0,1.0,0
+6ade45fa28cf9f77de82ce08,2026-11-26T11:17:10.475094+00:00,bizerte,Gris,Avec kilométrage,Manuelle,2008.0,2.0L,Renault,Koleos,9.0,4 x 4,Diesel,31800.0,312000.0,18.0,0
+6ade308a93934e16d5a7a9ad,2026-11-26T11:17:31.116968+00:00,ariana,Noir,Avec kilométrage,Automatique,2022.0,1.2L,Ford,ECOSPORT,7.0,Compacte,Essence,55000.0,,4.0,0
+6ade303a93934e16d5a7a984,2026-11-26T11:17:41.412014+00:00,sousse,Gris,Avec kilométrage,Manuelle,2004.0,1.2L,Renault,Clio,5.0,Berline,Essence,25500.0,377000.0,22.0,0
+6ade2d8493934e16d5a7a82b,2026-11-26T11:18:01.867494+00:00,nabeul,Noir,Avec kilométrage,Manuelle,2017.0,1.4L,Volkswagen,Polo,5.0,Berline,Essence,40000.0,160000.0,9.0,0
+6ade1d5828cf9f77de82b999,2026-11-26T11:18:12.103176+00:00,sousse,Gris,Avec kilométrage,Manuelle,2009.0,2.0L,BMW,Serie 1,7.0,Compacte,Diesel,31000.0,254400.0,17.0,0
+6addfb5428cf9f77de82a9c2,2026-11-26T11:20:36.840399+00:00,sfax,Gris,Avec kilométrage,Manuelle,2012.0,1.2L,Volkswagen,Polo,4.0,Compacte,Essence,32800.0,180000.0,14.0,0
+6addfa3c28cf9f77de82a939,2026-11-26T11:20:57.290829+00:00,gafsa,Gris,Avec kilométrage,Automatique,2019.0,1.2L,Citroen,Berlingo,7.0,Monospace,Essence,65000.0,194000.0,7.0,0
+6addebbe93934e16d5a78995,2026-11-26T11:21:28.169597+00:00,le-kef,Noir,Avec kilométrage,Manuelle,1990.0,1.4L,Volkswagen,Polo,5.0,Autres,Essence,5000.0,222222.0,36.0,0
+6adde06e28cf9f77de829dc9,2026-11-26T11:22:01.945625+00:00,ben-arous,Blanc,Inconnu,Manuelle,,Inconnu,Peugeot,Partner,6.0,Autres,Essence,29000.0,206000.0,,0
+6addd94c93934e16d5a78149,2026-11-26T11:22:35.726444+00:00,la-manouba,Bleu,Nouveau,Manuelle,2022.0,1.2L,Kia,Rio,5.0,Compacte,Essence,56000.0,100000.0,4.0,0
+6addd21228cf9f77de8296df,2026-11-26T11:23:06.482151+00:00,tataouine,Blanc,Avec kilométrage,Manuelle,2022.0,2.4L,Mercedes-Benz,Sprinter,7.0,Utilitaire,Diesel,80000.0,110000.0,4.0,0
+6addd16d93934e16d5a77dad,2026-11-26T11:23:16.718716+00:00,ben-arous,Noir,Avec kilométrage,Automatique,2009.0,2.0L,Mazda,6,,Inconnu,Essence,20000.0,90000.0,17.0,0
+6addcd0d93934e16d5a77bb9,2026-11-26T11:23:37.240147+00:00,sidi-bouzid,Blanc,Avec kilométrage,Manuelle,2018.0,1.6L,Peugeot,Expert,5.0,Monospace,Diesel,350000.0,,8.0,0
+6addcc8a93934e16d5a77b8a,2026-11-26T11:23:47.486414+00:00,sousse,Blanc,Avec kilométrage,Manuelle,1990.0,<1.0L,Renault,Express,11.0,Compacte,Diesel,5000.0,444444.0,36.0,0
+6addc18a28cf9f77de8290a2,2026-11-26T11:23:57.721241+00:00,ben-arous,Noir,Avec kilométrage,Manuelle,2015.0,<1.0L,Chevrolet,Spark,5.0,Autres,Essence,24000.0,196000.0,11.0,0
+6addb00628cf9f77de828bcf,2026-11-26T11:24:31.983828+00:00,tunis,Gris,Avec kilométrage,Manuelle,2021.0,1.2L,Kia,Picanto,5.0,Berline,Essence,41900.0,92000.0,5.0,0
+6add94e493934e16d5a76dcc,2026-11-26T11:24:52.472660+00:00,nabeul,Gris,Nouveau,Manuelle,2015.0,<1.0L,Volkswagen,Polo,4.0,Compacte,Essence,32000.0,218000.0,11.0,0
+6add3c6493934e16d5a7631a,2026-11-26T11:25:02.868541+00:00,ariana,Rouge,Avec kilométrage,Manuelle,2010.0,1.4L,Alfa Romeo,Mito,5.0,Compacte,Essence,22000.0,245000.0,16.0,0
+6add206993934e16d5a75b0c,2026-11-26T11:25:13.105028+00:00,sousse,Blanc,RS,Automatique,2020.0,1.5L,Peugeot,508,7.0,Berline,Diesel,80000.0,130000.0,6.0,0
+6add026c28cf9f77de8262f2,2026-11-26T11:25:54.081534+00:00,ben-arous,Blanc,Avec kilométrage,Automatique,2017.0,1.6L,Ssangyong,Tivoli,,Inconnu,Inconnu,55000.0,200000.0,9.0,0
+6adcfac093934e16d5a747b0,2026-11-26T11:26:35.089176+00:00,tunis,Bleu,Nouveau,Automatique,2013.0,2.0L,BMW,Serie 3,10.0,Berline,Essence,69500.0,171000.0,13.0,0
+6adcfa8528cf9f77de825f52,2026-11-26T11:26:45.314321+00:00,ariana,Multicolore,Avec kilométrage,Manuelle,,>4.0L,Mitsubishi,L200,10.0,4 x 4,Diesel,45000.0,,,0
+6adceba028cf9f77de825856,2026-11-26T11:27:05.987874+00:00,tunis,Beige,Nouveau,Automatique,2013.0,1.6L,Citroen,Grand C4 Picasso,7.0,Monospace,Diesel,45000.0,150000.0,13.0,0
+6adce1a493934e16d5a73c4a,2026-11-26T11:27:26.517013+00:00,tunis,Beige,Avec kilométrage,Automatique,2010.0,1.4L,Mercedes-Benz,190,,Berline,Essence,37000.0,240000.0,16.0,0
+6adcde9528cf9f77de825337,2026-11-26T11:27:36.751918+00:00,tunis,Blanc,Avec kilométrage,Automatique,2022.0,2.0L,Mercedes-Benz,Classe C Coupe,11.0,Berline,Hybride essence,170000.0,66000.0,4.0,0
+6adcd75f93934e16d5a738e4,2026-11-26T11:28:10.536516+00:00,nabeul,Blanc,Inconnu,Manuelle,2014.0,Inconnu,Ssangyong,Actyon,7.0,Inconnu,Diesel,37000.0,,12.0,0
+6adcd6de28cf9f77de82507d,2026-11-26T11:28:20.965045+00:00,tunis,Bleu,Avec kilométrage,Manuelle,2013.0,1.2L,Volkswagen,Golf,5.0,Compacte,Essence,39500.0,236000.0,13.0,0
+6adcd10793934e16d5a7364c,2026-11-26T11:28:42.006995+00:00,kairouan,Noir,Avec kilométrage,Manuelle,2006.0,1.6L,Renault,Megane,,Compacte,Essence,21000.0,200000.0,20.0,0
+6adccf4a93934e16d5a7358d,2026-11-26T11:28:52.303767+00:00,ben-arous,Blanc,Avec kilométrage,Manuelle,2016.0,2.0L,Kia,Optima,,Berline,Essence,42000.0,250000.0,10.0,0
+6adcacf728cf9f77de823f88,2026-11-26T11:30:02.864465+00:00,mdenine,Noir,Avec kilométrage,Automatique,,Inconnu,Audi,Q3,8.0,Inconnu,Hybride essence,115000.0,132000.0,,0
+6adca38e28cf9f77de823ba5,2026-11-26T11:30:23.446913+00:00,bizerte,Noir,Avec kilométrage,Automatique,2018.0,1.2L,Fiat,Panda,,Autres,Essence,28000.0,,8.0,0
+6adc988a93934e16d5a71f12,2026-11-26T11:30:54.158343+00:00,nabeul,Noir,Avec kilométrage,Manuelle,2016.0,1.6L,Fiat,Doblo,5.0,Utilitaire,Essence,32000.0,220000.0,10.0,0
+6adc97e128cf9f77de8236c0,2026-11-26T11:31:04.380303+00:00,tunis,Rouge,Nouveau,Manuelle,2008.0,1.4L,Peugeot,207,6.0,Compacte,Essence,21500.0,,18.0,0
+6adc972493934e16d5a71e6e,2026-11-26T11:31:14.601546+00:00,tunis,Gris,Avec kilométrage,Manuelle,2017.0,<1.0L,Ford,Fiesta,5.0,Autres,Essence,38500.0,119000.0,9.0,0

@@ -1,0 +1,11 @@
+version,model,fold,MAE,RMSE,R2
+train_v1,Voting,0,13646.727,32736.724,0.397
+train_v1,Voting,1,11950.234,32461.382,0.463
+train_v1,Voting,2,8900.339,13896.461,0.825
+train_v1,Voting,3,9825.284,18286.373,0.664
+train_v1,Voting,4,11911.908,26911.329,0.521
+train_v1,Stacking,0,13170.032,32346.345,0.411
+train_v1,Stacking,1,11953.414,32367.75,0.466
+train_v1,Stacking,2,8810.198,13825.174,0.827
+train_v1,Stacking,3,9938.183,18849.387,0.643
+train_v1,Stacking,4,11868.297,26956.42,0.519

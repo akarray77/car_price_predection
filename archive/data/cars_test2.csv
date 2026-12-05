@@ -1,0 +1,3 @@
+﻿listing_id,scraped_at_utc,region,price_raw_tnd,mileage_raw,color,condition,transmission,year,engine_size,brand,model,fiscal_power,body_type,fuel
+6ad8d81aedf59475163dba39,2026-11-24T17:15:12.465501+00:00,nabeul,47500,280000,Noir,Avec kilométrage,Manuelle,2013,1.6L,Mercedes-Benz,Classe A,5,Compacte,Diesel
+6b049e8f28cf9f77de93b2bb,2026-11-24T17:15:44.876198+00:00,gabs,139000,123000,Noir,Avec kilométrage,Automatique,2020,1.9L,Mercedes-Benz,Classe GLC,12,Berline,Hybride essence

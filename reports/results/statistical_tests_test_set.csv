@@ -1,0 +1,10 @@
+family,comparison,MAE_diff_A_minus_B,p_value,p_holm,significant_5pct
+models (V1),XGBoost vs Ridge,-645.9186,0.0023,0.0091,True
+models (V1),XGBoost vs RandomForest,-411.1771,0.0914,0.1764,False
+models (V1),XGBoost vs MLP_64_32,-408.4329,0.0349,0.1048,False
+models (V1),XGBoost vs MLP_128_64,-280.8007,0.0882,0.1764,False
+V2 vs V1,Ridge: V2 vs V1,-313.7976,0.0005,0.0023,True
+V2 vs V1,RandomForest: V2 vs V1,-105.1291,0.2224,0.8897,False
+V2 vs V1,XGBoost: V2 vs V1,11.7885,0.6122,1.0,False
+V2 vs V1,MLP_64_32: V2 vs V1,-192.2736,0.6467,1.0,False
+V2 vs V1,MLP_128_64: V2 vs V1,-308.246,0.6536,1.0,False

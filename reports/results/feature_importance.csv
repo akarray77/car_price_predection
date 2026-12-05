@@ -1,0 +1,15 @@
+feature,MAE_increase_DT,std_DT
+vehicle_age,7591.7,491.6
+model,2372.0,298.4
+fiscal_power,2286.5,284.2
+mileage_km,1639.8,231.2
+brand,1044.9,253.4
+transmission,999.7,225.2
+is_luxury,964.1,152.8
+fuel,606.7,194.6
+body_type,519.1,119.8
+engine_l,416.8,106.8
+region,149.9,163.2
+color,143.8,87.1
+condition,24.3,94.9
+km_per_year,-129.3,114.9

@@ -1,0 +1,11 @@
+﻿listing_id,scraped_at_utc,region,price_raw_tnd,mileage_raw,color,condition,transmission,year,engine_size,brand,model,fiscal_power,body_type,fuel
+6ad8d81aedf59475163dba39,2026-11-24T23:14:37.980050+00:00,nabeul,47500,280000,Noir,Avec kilométrage,Manuelle,2013,1.6L,Mercedes-Benz,Classe A,5,Compacte,Diesel
+6b049e8f28cf9f77de93b2bb,2026-11-24T23:14:46.176712+00:00,gabs,139000,123000,Noir,Avec kilométrage,Automatique,2020,1.9L,Mercedes-Benz,Classe GLC,12,Berline,Hybride essence
+6ab9115892f69e6be24c1b40,2026-11-24T23:14:55.942765+00:00,tunis,145000,70000,Gris,Avec kilométrage,Automatique,2021,1.6L,BMW,Serie 3,9,Berline,Essence
+6b02ebf928cf9f77de92e300,2026-11-24T23:15:10.262299+00:00,ben-arous,1243,55000,Blanc,Avec kilométrage,Automatique,2022,1.5L,Volkswagen,T-ROC,8,Berline,Essence
+6af6d23093934e16d5b2ac2b,2026-11-24T23:15:21.441778+00:00,tunis,36000,122000,Corail,Avec kilométrage,Manuelle,2018,<1.0L,Seat,Ibiza,4,Berline,Essence
+6ac808f1cdf7e8adb5f07fc1,2026-11-24T23:15:30.171431+00:00,tunis,100000,174,Blanc,Avec kilométrage,Automatique,2012,3.0L,Porsche,Cayenne,15,4 x 4,Diesel
+6b0029cc856ce79226c0cfbd,2026-11-24T23:15:38.957346+00:00,tunis,139000,50000,Blanc,Avec kilométrage,Automatique,2024,2.0L,Kia,Sportage,10,4 x 4,Hybride essence
+6afeb0ca93934e16d5b63516,2026-11-24T23:15:46.262027+00:00,tunis,51500,120000,Noir,Avec kilométrage,Manuelle,2013,1.8L,Mercedes-Benz,Classe A,7,Berline,Essence
+6b06194a93934e16d5b94900,2026-11-24T23:15:52.132820+00:00,mdenine,155000,135000,Blanc,Avec kilométrage,Automatique,2023,2.5L,Mercedes-Benz,Classe GLC,12,Berline,Hybride essence
+6b04c62b28cf9f77de93c5dd,2026-11-24T23:15:58.529371+00:00,tunis,135000,13000,Gris,Nouveau,Automatique,2026,1.6L,Hyundai,Tucson,10,4 x 4,Essence

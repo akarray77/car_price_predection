@@ -1,0 +1,5 @@
+comparison,mean_fold_MAE_diff,t,p_value,p_holm,significant_5pct
+XGBoost vs MLP_128_64,-334.9242,-1.5582,0.1942,0.7767,False
+XGBoost vs MLP_64_32,-261.394,-1.0098,0.3697,0.7969,False
+XGBoost vs RandomForest,-327.36,-0.9222,0.4086,0.7969,False
+XGBoost vs Ridge,-747.8982,-1.293,0.2656,0.7969,False
